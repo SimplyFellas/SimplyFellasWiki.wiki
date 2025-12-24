@@ -2,7 +2,7 @@
 
 <div class="wiki-content">
 
-<a href="../../WikiHomepage.md" class="nav-back">← Back to Wiki Home</a>
+<a href="Wiki Homepage" class="nav-back">← Back to Wiki Home</a>
 
 # Food
 
