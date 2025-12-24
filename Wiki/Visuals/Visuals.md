@@ -1,4 +1,4 @@
-<link rel="stylesheet" href="../../Styles/Stylesheet.css">
+<link rel="stylesheet" href="Styles/Stylesheet.css">
 
 <div class="wiki-content">
 
@@ -20,7 +20,7 @@ While this pack maintains the same vanilla world generation, we have worked hard
 
 The one and only shader mod for Minecraft intended to be compatible with OptiFine shaders. Use any OptiFine-compatible shader pack to dramatically enhance the game's visuals with realistic lighting, shadows, water effects, and more!
 
-<img src="Shaders.png" alt="Iris Shaders" class="inline-image">
+<img src="Wiki/Visuals/Shaders.png" alt="Iris Shaders" class="inline-image">
 
 ### Euphoria Patches
 
@@ -34,7 +34,7 @@ This mod patches the pre-included Complementary Shaders (as well as others that 
 
 This mod adds OptiFine's fancy and fast grass. Enhances grass rendering with better visual quality while maintaining good performance.
 
-<img src="BetterGrass.png" alt="BetterGrassify" class="inline-image">
+<img src="Wiki/Visuals/BetterGrass.png" alt="BetterGrassify" class="inline-image">
 
 ### Continuity
 
@@ -48,13 +48,13 @@ Alternative method for connected textures. Provides connected texture support th
 
 This mod adds falling leaves from trees. Watch leaves drift down from trees in forests, adding atmosphere and immersion to your world!
 
-<img src="FallingLeaves.gif" alt="Falling Leaves" class="inline-image">
+<img src="Wiki/Visuals/FallingLeaves.gif" alt="Falling Leaves" class="inline-image">
 
 ### Distant Horizons
 
 This mod expands your view distance beyond the vanilla render distance and allows you to see insanely far in your world. Experience breathtaking views with extended render distance capabilities!
 
-<img src="DistantHorizons.png" alt="Distant Horizons" class="inline-image">
+<img src="Wiki/Visuals/DistantHorizons.png" alt="Distant Horizons" class="inline-image">
 
 ---
 
@@ -72,7 +72,7 @@ Support for OptiFine custom, emissive, and varied mobs. Adds support for custom 
 
 This mod adds various third-person animations. Enhances character animations to make movement look more natural and dynamic.
 
-<img src="NotEnoughAnimations.png" alt="Not Enough Animations" class="inline-image">
+<img src="Wiki/Visuals/NotEnoughAnimations.png" alt="Not Enough Animations" class="inline-image">
 
 ---
 
@@ -120,8 +120,8 @@ This mod adds various furniture blocks to your world for decoration. Build cozy 
 
 The visual enhancements in SimplyFellas work together to create a stunning visual experience. From shader support to particle effects, every aspect of the game's visuals has been enhanced while maintaining performance.
 
-<img src="CherryForest.png" alt="Cherry Forest" class="inline-image">
-<img src="EndCity.png" alt="End City" class="inline-image">
+<img src="Wiki/Visuals/CherryForest.png" alt="Cherry Forest" class="inline-image">
+<img src="Wiki/Visuals/EndCity.png" alt="End City" class="inline-image">
 
 ---
 
@@ -129,25 +129,25 @@ The visual enhancements in SimplyFellas work together to create a stunning visua
 
 <div class="image-gallery">
     <div class="gallery-item">
-        <img src="BetterGrass.png" alt="BetterGrassify">
+        <img src="Wiki/Visuals/BetterGrass.png" alt="BetterGrassify">
     </div>
     <div class="gallery-item">
-        <img src="CherryForest.png" alt="Cherry Forest">
+        <img src="Wiki/Visuals/CherryForest.png" alt="Cherry Forest">
     </div>
     <div class="gallery-item">
-        <img src="DistantHorizons.png" alt="Distant Horizons">
+        <img src="Wiki/Visuals/DistantHorizons.png" alt="Distant Horizons">
     </div>
     <div class="gallery-item">
-        <img src="EndCity.png" alt="End City">
+        <img src="Wiki/Visuals/EndCity.png" alt="End City">
     </div>
     <div class="gallery-item">
-        <img src="FallingLeaves.gif" alt="Falling Leaves">
+        <img src="Wiki/Visuals/FallingLeaves.gif" alt="Falling Leaves">
     </div>
     <div class="gallery-item">
-        <img src="NotEnoughAnimations.png" alt="Not Enough Animations">
+        <img src="Wiki/Visuals/NotEnoughAnimations.png" alt="Not Enough Animations">
     </div>
     <div class="gallery-item">
-        <img src="Shaders.png" alt="Shaders">
+        <img src="Wiki/Visuals/Shaders.png" alt="Shaders">
     </div>
 </div>
 

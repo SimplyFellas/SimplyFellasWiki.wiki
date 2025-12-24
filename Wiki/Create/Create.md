@@ -1,4 +1,4 @@
-<link rel="stylesheet" href="../../Styles/Stylesheet.css">
+<link rel="stylesheet" href="Styles/Stylesheet.css">
 
 <div class="wiki-content">
 
@@ -22,10 +22,10 @@ The modpack includes over 30 Create-related mods covering automation, decoration
 
 Create is THE automation mod that fits the vanilla aesthetic of Minecraft! Craft your own factories using various methods of generating rotational power! You can even create self-sufficient train networks to transport your goods! The mod provides a comprehensive automation system built around rotational force, allowing you to build complex contraptions and automated systems.
 
-<img src="Create Automation.png" alt="Create Automation" class="inline-image">
-<img src="Trains.png" alt="Create Trains" class="inline-image">
-<img src="Steam Engine.png" alt="Create Steam Engine" class="inline-image">
-<img src="Tree Farm.png" alt="Create Tree Farm" class="inline-image">
+<img src="Wiki/Create/Create Automation.png" alt="Create Automation" class="inline-image">
+<img src="Wiki/Create/Trains.png" alt="Create Trains" class="inline-image">
+<img src="Wiki/Create/Steam Engine.png" alt="Create Steam Engine" class="inline-image">
+<img src="Wiki/Create/Tree Farm.png" alt="Create Tree Farm" class="inline-image">
 
 ---
 
@@ -35,7 +35,7 @@ Create is THE automation mod that fits the vanilla aesthetic of Minecraft! Craft
 
 Expands Create to the age of diesel and electricity with massive diesel engines, powerlines, oil refining, additional materials, and even more! This is one of the largest Create expansions, adding industrial-scale automation.
 
-<img src="Refinery.png" alt="Factory Must Grow Refinery" class="inline-image">
+<img src="Wiki/Create/Refinery.png" alt="Factory Must Grow Refinery" class="inline-image">
 
 ### Create: Diesel Generators
 
@@ -77,7 +77,7 @@ Further integrates Farmer's Delight as well as Extra Delight into even more auto
 
 Offers more processing methods with Create such as bulk coloring, freezing, ending, and sanding! Adds additional processing capabilities.
 
-<img src="Processing.png" alt="Create Processing" class="inline-image">
+<img src="Wiki/Create/Processing.png" alt="Create Processing" class="inline-image">
 
 ---
 
@@ -99,7 +99,7 @@ Allows you to use the backtank or jetpack from Stuff N' Additions with the back 
 
 Adds rotation-powered hypertubes to allow you to zip around your factory with ease! You can even use it to suck in fish or villagers!
 
-<img src="Fish Hypertube.gif" alt="Create Hypertubes" class="inline-image">
+<img src="Wiki/Create/Fish Hypertube.gif" alt="Create Hypertubes" class="inline-image">
 
 ### Create: Power Loader
 
@@ -145,7 +145,7 @@ Adds a breaking bad aspect to Create! Yes, you heard me right! You can use vario
 
 Brings tons more copycat blocks to the Create mod which allows you to create essentially any variant of any block you can imagine! Get ready to build away!
 
-<img src="Copycats.png" alt="Create Copycats" class="inline-image">
+<img src="Wiki/Create/Copycats.png" alt="Create Copycats" class="inline-image">
 
 ### Create: Bells & Whistles
 
@@ -213,28 +213,28 @@ Allows you to directly pump liquid fuel into blaze burners.
 
 <div class="image-gallery">
     <div class="gallery-item">
-        <img src="Copycats.png" alt="Copycats">
+        <img src="Wiki/Create/Copycats.png" alt="Copycats">
     </div>
     <div class="gallery-item">
-        <img src="Create Automation.png" alt="Create Automation">
+        <img src="Wiki/Create/Create Automation.png" alt="Create Automation">
     </div>
     <div class="gallery-item">
-        <img src="Fish Hypertube.gif" alt="Hypertubes">
+        <img src="Wiki/Create/Fish Hypertube.gif" alt="Hypertubes">
     </div>
     <div class="gallery-item">
-        <img src="Processing.png" alt="Processing">
+        <img src="Wiki/Create/Processing.png" alt="Processing">
     </div>
     <div class="gallery-item">
-        <img src="Refinery.png" alt="Refinery">
+        <img src="Wiki/Create/Refinery.png" alt="Refinery">
     </div>
     <div class="gallery-item">
-        <img src="Steam Engine.png" alt="Steam Engine">
+        <img src="Wiki/Create/Steam Engine.png" alt="Steam Engine">
     </div>
     <div class="gallery-item">
-        <img src="Trains.png" alt="Trains">
+        <img src="Wiki/Create/Trains.png" alt="Trains">
     </div>
     <div class="gallery-item">
-        <img src="Tree Farm.png" alt="Tree Farm">
+        <img src="Wiki/Create/Tree Farm.png" alt="Tree Farm">
     </div>
 </div>
 

@@ -1,4 +1,4 @@
-<link rel="stylesheet" href="../../Styles/Stylesheet.css">
+<link rel="stylesheet" href="Styles/Stylesheet.css">
 
 <div class="wiki-content">
 
@@ -46,7 +46,7 @@ Chase the Skies adds content related to the sky and air, including new blocks, i
 
 The Copper Age update introduces extensive copper-related content. This includes new copper blocks, decorative variants, and copper-based mechanics that expand building and crafting options.
 
-<img src="Copper Age.png" alt="Copper Age Backport" class="inline-image">
+<img src="Wiki/Backports/Copper Age.png" alt="Copper Age Backport" class="inline-image">
 
 ---
 
@@ -70,19 +70,19 @@ Introduces new animal variants that add variety to the mobs you encounter in you
 
 <div class="image-gallery">
     <div class="gallery-item">
-        <img src="Bundles of Bravery.png" alt="Bundles of Bravery">
+        <img src="Wiki/Backports/Bundles of Bravery.png" alt="Bundles of Bravery">
     </div>
     <div class="gallery-item">
-        <img src="Chase the Skies.png" alt="Chase the Skies">
+        <img src="Wiki/Backports/Chase the Skies.png" alt="Chase the Skies">
     </div>
     <div class="gallery-item">
-        <img src="Copper Age.png" alt="Copper Age">
+        <img src="Wiki/Backports/Copper Age.png" alt="Copper Age">
     </div>
     <div class="gallery-item">
-        <img src="Spring to Life.png" alt="Spring to Life">
+        <img src="Wiki/Backports/Spring to Life.png" alt="Spring to Life">
     </div>
     <div class="gallery-item">
-        <img src="The Garden Awakens.png" alt="The Garden Awakens">
+        <img src="Wiki/Backports/The Garden Awakens.png" alt="The Garden Awakens">
     </div>
 </div>
 

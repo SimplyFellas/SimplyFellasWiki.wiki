@@ -1,4 +1,4 @@
-<link rel="stylesheet" href="../../Styles/Stylesheet.css">
+<link rel="stylesheet" href="Styles/Stylesheet.css">
 
 <div class="wiki-content">
 
@@ -20,7 +20,7 @@ There are several mods that reduce memory usage such as FerriteCore, Fix GPU Mem
 
 Most compatible rendering optimization mod which greatly improves frame rates and micro-stutter. Sodium is the cornerstone of rendering performance, providing significant FPS improvements while maintaining full compatibility with other mods.
 
-<img src="Sodium.png" alt="Sodium" class="inline-image">
+<img src="Wiki/Optimization/Sodium.png" alt="Sodium" class="inline-image">
 
 ### Sodium Extra
 
@@ -38,7 +38,7 @@ Reintroduces vanilla-like smooth lighting to non-full blocks such as dirt paths,
 
 This mod culls out (unrenders) entities that you cannot see. Uses async path tracing to hide tiles/entities for better performance. Essential for maintaining good FPS when there are many entities nearby.
 
-<img src="EntityCulling.png" alt="Entity Culling" class="inline-image">
+<img src="Wiki/Optimization/EntityCulling.png" alt="Entity Culling" class="inline-image">
 
 ### ImmediatelyFast
 
@@ -48,9 +48,9 @@ Speeds up the immediate rendering mode in Minecraft. Optimizes all immediate ren
 
 Colorwheel optimizes Iris shaders with Flywheel (Create's backend mod). Colorwheel Patcher patches various shader packs to work with Flywheel, ensuring shader compatibility with Create mod.
 
-<img src="CreateFPS.png" alt="Create Better FPS" class="inline-image">
-<img src="CreateShaders.png" alt="Create Shaders" class="inline-image">
-<img src="CreateShaders2.png" alt="Create Shaders 2" class="inline-image">
+<img src="Wiki/Optimization/CreateFPS.png" alt="Create Better FPS" class="inline-image">
+<img src="Wiki/Optimization/CreateShaders.png" alt="Create Shaders" class="inline-image">
+<img src="Wiki/Optimization/CreateShaders2.png" alt="Create Shaders 2" class="inline-image">
 
 ---
 
@@ -64,7 +64,7 @@ This mod improves your FPS with Create while using shader packs. Essential for m
 
 Improves the Create mod's entity render bounds, providing better performance while rendering multiple contraptions. Optimizes Create's rendering to reduce performance impact.
 
-<img src="SmartBounds.png" alt="Create Smart Bounds" class="inline-image">
+<img src="Wiki/Optimization/SmartBounds.png" alt="Create Smart Bounds" class="inline-image">
 
 ---
 
@@ -90,7 +90,7 @@ Fixes memory leaks on the client such as GL_OUT_OF_MEMORY, GL_FRAMEBUFFER_INCOMP
 
 This mod improves the chunk performance of Minecraft by better threading and scaling the workload of vanilla chunk generation. Dramatically improves world generation and chunk loading performance.
 
-<img src="C2ME.png" alt="C2ME" class="inline-image">
+<img src="Wiki/Optimization/C2ME.png" alt="C2ME" class="inline-image">
 
 ### Smooth Chunk Save
 
@@ -120,7 +120,7 @@ Improves a number of systems such as physics, AI, block ticking, etc. without ch
 
 Optimizes the entire Minecraft networking stack. Implements RecastLib and optimizes client/server networking. Essential for smooth multiplayer performance.
 
-<img src="Krypton.png" alt="Krypton" class="inline-image">
+<img src="Wiki/Optimization/Krypton.png" alt="Krypton" class="inline-image">
 
 ### Disconnect Packet Fix
 
@@ -142,7 +142,7 @@ This mod allows your game to run in an optimized borderless fullscreen mode. Pro
 
 Makes the chat unreportable which removes Microsoft's ability to track and moderate you. Also provides a small performance benefit by reducing chat processing overhead.
 
-<img src="NoChatReports.png" alt="NoChatReports" class="inline-image">
+<img src="Wiki/Optimization/NoChatReports.png" alt="NoChatReports" class="inline-image">
 
 ### Too Fast
 
@@ -154,7 +154,7 @@ Removes the console log spam about players moving too fast. Prevents console spa
 
 With all these optimization mods working together, SimplyFellas delivers excellent performance even with nearly 200 mods installed. You can expect smooth gameplay, high frame rates, and efficient memory usage.
 
-<img src="FPSExample.png" alt="FPS Performance Example" class="inline-image">
+<img src="Wiki/Optimization/FPSExample.png" alt="FPS Performance Example" class="inline-image">
 
 ---
 
@@ -162,34 +162,34 @@ With all these optimization mods working together, SimplyFellas delivers excelle
 
 <div class="image-gallery">
     <div class="gallery-item">
-        <img src="C2ME.png" alt="C2ME">
+        <img src="Wiki/Optimization/C2ME.png" alt="C2ME">
     </div>
     <div class="gallery-item">
-        <img src="CreateFPS.png" alt="Create Better FPS">
+        <img src="Wiki/Optimization/CreateFPS.png" alt="Create Better FPS">
     </div>
     <div class="gallery-item">
-        <img src="CreateShaders.png" alt="Create Shaders">
+        <img src="Wiki/Optimization/CreateShaders.png" alt="Create Shaders">
     </div>
     <div class="gallery-item">
-        <img src="CreateShaders2.png" alt="Create Shaders 2">
+        <img src="Wiki/Optimization/CreateShaders2.png" alt="Create Shaders 2">
     </div>
     <div class="gallery-item">
-        <img src="EntityCulling.png" alt="Entity Culling">
+        <img src="Wiki/Optimization/EntityCulling.png" alt="Entity Culling">
     </div>
     <div class="gallery-item">
-        <img src="FPSExample.png" alt="FPS Example">
+        <img src="Wiki/Optimization/FPSExample.png" alt="FPS Example">
     </div>
     <div class="gallery-item">
-        <img src="Krypton.png" alt="Krypton">
+        <img src="Wiki/Optimization/Krypton.png" alt="Krypton">
     </div>
     <div class="gallery-item">
-        <img src="NoChatReports.png" alt="NoChatReports">
+        <img src="Wiki/Optimization/NoChatReports.png" alt="NoChatReports">
     </div>
     <div class="gallery-item">
-        <img src="SmartBounds.png" alt="Smart Bounds">
+        <img src="Wiki/Optimization/SmartBounds.png" alt="Smart Bounds">
     </div>
     <div class="gallery-item">
-        <img src="Sodium.png" alt="Sodium">
+        <img src="Wiki/Optimization/Sodium.png" alt="Sodium">
     </div>
 </div>
 

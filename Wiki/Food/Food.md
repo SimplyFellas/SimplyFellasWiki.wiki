@@ -1,4 +1,4 @@
-<link rel="stylesheet" href="../../Styles/Stylesheet.css">
+<link rel="stylesheet" href="Styles/Stylesheet.css">
 
 <div class="wiki-content">
 
@@ -20,26 +20,26 @@ There are tons of mods that add different foods like Farmer's Delight, Extra Del
 
 The original Minecraft food mod, adds tons of farmable foods and ingredients to use! Farmer's Delight provides a comprehensive cooking system with new crops, cooking tools, and delicious meals. Build kitchens and create gourmet meals!
 
-<img src="FarmersDelight.png" alt="Farmer's Delight" class="inline-image">
-<img src="FarmersDelightCrops.png" alt="Farmer's Delight Crops" class="inline-image">
+<img src="Wiki/Food/FarmersDelight.png" alt="Farmer's Delight" class="inline-image">
+<img src="Wiki/Food/FarmersDelightCrops.png" alt="Farmer's Delight Crops" class="inline-image">
 
 ### Extra Delight
 
 This mod expands upon Farmer's Delight and expands upon cooking. Adds even more recipes, ingredients, and cooking methods to create an even more diverse culinary experience!
 
-<img src="ExtraDelight.png" alt="Extra Delight" class="inline-image">
+<img src="Wiki/Food/ExtraDelight.png" alt="Extra Delight" class="inline-image">
 
 ### Butchercraft
 
 This mod adds butchering to Minecraft. There are meat hooks, cleavers, and ways to turn mobs into various different foods. Butchercraft adds depth to meat preparation and provides new ways to process animal products into delicious meals!
 
-<img src="Butchercraft.png" alt="Butchercraft" class="inline-image">
+<img src="Wiki/Food/Butchercraft.png" alt="Butchercraft" class="inline-image">
 
 ### Tide
 
 This mod heavily expands upon fishing, offering 60+ new types of fish as well as bait and bobbers. Fishing becomes a major source of food variety, with dozens of new fish types to catch and cook!
 
-<img src="Tide.png" alt="Tide Fishing" class="inline-image">
+<img src="Wiki/Food/Tide.png" alt="Tide Fishing" class="inline-image">
 
 ---
 
@@ -49,19 +49,19 @@ This mod heavily expands upon fishing, offering 60+ new types of fish as well as
 
 Adds tons of different types of foods and fluids, all automatable with Create! Build automated food production lines using Create contraptions to process ingredients and create meals automatically.
 
-<img src="CreateFood.png" alt="Create Food" class="inline-image">
+<img src="Wiki/Food/CreateFood.png" alt="Create Food" class="inline-image">
 
 ### Create: Confectionary
 
 This mod allows you to create your own chocolate factory! Adds cocoa, butter, cocoa powder, chocolate, marshmallow, and more. Perfect for building automated confectionary production systems with Create!
 
-<img src="CreateConfectionary.png" alt="Create Confectionary" class="inline-image">
+<img src="Wiki/Food/CreateConfectionary.png" alt="Create Confectionary" class="inline-image">
 
 ### Create: Slice & Dice
 
 This mod integrates Farmer's Delight and Create with all new Create recipes. Automate food processing from Farmer's Delight using Create machinery!
 
-<img src="SliceAndDice.png" alt="Create Slice & Dice" class="inline-image">
+<img src="Wiki/Food/SliceAndDice.png" alt="Create Slice & Dice" class="inline-image">
 
 ### Create: Central Kitchen
 
@@ -79,28 +79,28 @@ With the combination of Farmer's Delight, Extra Delight, Create: Food, Create: C
 
 <div class="image-gallery">
     <div class="gallery-item">
-        <img src="Butchercraft.png" alt="Butchercraft">
+        <img src="Wiki/Food/Butchercraft.png" alt="Butchercraft">
     </div>
     <div class="gallery-item">
-        <img src="CreateConfectionary.png" alt="Create Confectionary">
+        <img src="Wiki/Food/CreateConfectionary.png" alt="Create Confectionary">
     </div>
     <div class="gallery-item">
-        <img src="CreateFood.png" alt="Create Food">
+        <img src="Wiki/Food/CreateFood.png" alt="Create Food">
     </div>
     <div class="gallery-item">
-        <img src="ExtraDelight.png" alt="Extra Delight">
+        <img src="Wiki/Food/ExtraDelight.png" alt="Extra Delight">
     </div>
     <div class="gallery-item">
-        <img src="FarmersDelight.png" alt="Farmer's Delight">
+        <img src="Wiki/Food/FarmersDelight.png" alt="Farmer's Delight">
     </div>
     <div class="gallery-item">
-        <img src="FarmersDelightCrops.png" alt="Farmer's Delight Crops">
+        <img src="Wiki/Food/FarmersDelightCrops.png" alt="Farmer's Delight Crops">
     </div>
     <div class="gallery-item">
-        <img src="SliceAndDice.png" alt="Slice & Dice">
+        <img src="Wiki/Food/SliceAndDice.png" alt="Slice & Dice">
     </div>
     <div class="gallery-item">
-        <img src="Tide.png" alt="Tide">
+        <img src="Wiki/Food/Tide.png" alt="Tide">
     </div>
 </div>
 

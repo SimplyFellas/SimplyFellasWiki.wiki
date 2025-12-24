@@ -1,4 +1,4 @@
-<link rel="stylesheet" href="../../Styles/Stylesheet.css">
+<link rel="stylesheet" href="Styles/Stylesheet.css">
 
 <div class="wiki-content">
 
@@ -20,7 +20,7 @@ The following mods further enhance the modpack by adding alloy forging, computer
 
 Adds different variations of alloy forges that allow you to achieve basic ore duplication. This provides an early-game method for increasing your ore yields through alloy smelting.
 
-<img src="Alloy Forging.png" alt="Alloy Forgery" class="inline-image">
+<img src="Wiki/Factory Additions/Alloy Forging.png" alt="Alloy Forgery" class="inline-image">
 
 ### Modular Routers
 
@@ -38,7 +38,7 @@ Allows you to pick up spawners with silk touch, adds a new enchantment to drop m
 
 ComputerCraft is a mod that adds various computers and blocks such as turtles that can be programmed in Lua. Build automated systems using code, create programmable robots, and automate complex tasks through programming.
 
-<img src="ComputerCraft.png" alt="ComputerCraft" class="inline-image">
+<img src="Wiki/Factory Additions/ComputerCraft.png" alt="ComputerCraft" class="inline-image">
 
 ---
 
@@ -48,7 +48,7 @@ ComputerCraft is a mod that adds various computers and blocks such as turtles th
 
 Adds chisels that you can use to chisel a variety of blocks into many different decorative options. Rechiseled: Create integrates the rechiseled mod into the Create blocks for even more decorative options. Perfect for adding detail and variety to your builds!
 
-<img src="Rechiseled.png" alt="Rechiseled" class="inline-image">
+<img src="Wiki/Factory Additions/Rechiseled.png" alt="Rechiseled" class="inline-image">
 
 ### Construction Wands: Revived
 
@@ -66,13 +66,13 @@ A craftable utility tool that places pipes from any mod given a starting and end
 
 A utility wand that you can use to manage villagers such as resetting their profession, having them follow you, or freezing them in place. Essential for villager trading setups!
 
-<img src="VillagersWand.png" alt="Villagers Wand" class="inline-image">
+<img src="Wiki/Factory Additions/VillagersWand.png" alt="Villagers Wand" class="inline-image">
 
 ### Zipline
 
 A tool like the Satisfactory zipline that allows you to zip around on your electricity wires. Provides fast transportation across your factory!
 
-<img src="Zipline.png" alt="Zipline" class="inline-image">
+<img src="Wiki/Factory Additions/Zipline.png" alt="Zipline" class="inline-image">
 
 ---
 
@@ -80,19 +80,19 @@ A tool like the Satisfactory zipline that allows you to zip around on your elect
 
 <div class="image-gallery">
     <div class="gallery-item">
-        <img src="Alloy Forging.png" alt="Alloy Forgery">
+        <img src="Wiki/Factory Additions/Alloy Forging.png" alt="Alloy Forgery">
     </div>
     <div class="gallery-item">
-        <img src="ComputerCraft.png" alt="ComputerCraft">
+        <img src="Wiki/Factory Additions/ComputerCraft.png" alt="ComputerCraft">
     </div>
     <div class="gallery-item">
-        <img src="Rechiseled.png" alt="Rechiseled">
+        <img src="Wiki/Factory Additions/Rechiseled.png" alt="Rechiseled">
     </div>
     <div class="gallery-item">
-        <img src="VillagersWand.png" alt="Villagers Wand">
+        <img src="Wiki/Factory Additions/VillagersWand.png" alt="Villagers Wand">
     </div>
     <div class="gallery-item">
-        <img src="Zipline.png" alt="Zipline">
+        <img src="Wiki/Factory Additions/Zipline.png" alt="Zipline">
     </div>
 </div>
 

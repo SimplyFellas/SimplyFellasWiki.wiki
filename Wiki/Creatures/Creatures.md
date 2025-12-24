@@ -1,4 +1,4 @@
-<link rel="stylesheet" href="../../Styles/Stylesheet.css">
+<link rel="stylesheet" href="Styles/Stylesheet.css">
 
 <div class="wiki-content">
 
@@ -20,20 +20,20 @@ This modpack includes various useful mods such as Butchercraft and Tide, which p
 
 This mod adds various different creatures to your world such as otters, koi fish, red pandas, and more! These friendly creatures add life and charm to your world.
 
-<img src="Otters.png" alt="Otters" class="inline-image">
-<img src="Koi.png" alt="Koi Fish" class="inline-image">
+<img src="Wiki/Creatures/Otters.png" alt="Otters" class="inline-image">
+<img src="Wiki/Creatures/Koi.png" alt="Koi Fish" class="inline-image">
 
 ### Adorable Hamster Pets
 
 Adds hamsters you can tame with sliced cucumbers. Hamsters can forage for diamonds and more, making them both cute and useful companions!
 
-<img src="HamsterPets.png" alt="Hamster Pets" class="inline-image">
+<img src="Wiki/Creatures/HamsterPets.png" alt="Hamster Pets" class="inline-image">
 
 ### Ribbits
 
 This mod adds new frog villages in the swamp biomes with their own frog villagers. Explore swamp biomes to find these unique settlements!
 
-<img src="Ribbits.png" alt="Ribbits" class="inline-image">
+<img src="Wiki/Creatures/Ribbits.png" alt="Ribbits" class="inline-image">
 
 ### Wandering Ribbit
 
@@ -47,7 +47,7 @@ Adds a new wandering ribbit trader that you can encounter while exploring, offer
 
 This mod overhauls the vanilla creepers to have various different types and effects. Different biomes spawn different creeper variants, each with unique behaviors and appearances!
 
-<img src="OceanCreeper.png" alt="Ocean Creeper" class="inline-image">
+<img src="Wiki/Creatures/OceanCreeper.png" alt="Ocean Creeper" class="inline-image">
 
 ### More Axolotl Variants
 
@@ -61,8 +61,8 @@ This mod overhauls the vanilla axolotls to have various different types. Discove
 
 This mod heavily expands upon fishing, offering 60+ new types of fish as well as bait and bobbers. Fishing becomes a much more diverse and rewarding activity with tons of new catches!
 
-<img src="Angelfish.png" alt="Angelfish" class="inline-image">
-<img src="FishingInCave.png" alt="Cave Fishing" class="inline-image">
+<img src="Wiki/Creatures/Angelfish.png" alt="Angelfish" class="inline-image">
+<img src="Wiki/Creatures/FishingInCave.png" alt="Cave Fishing" class="inline-image">
 
 ---
 
@@ -72,8 +72,8 @@ This mod heavily expands upon fishing, offering 60+ new types of fish as well as
 
 This mod adds various new structures and boss mobs. Encounter powerful new bosses and explore unique structures as you adventure through your world.
 
-<img src="Sculptor.png" alt="Sculptor" class="inline-image">
-<img src="Bluffs.png" alt="Bluffs" class="inline-image">
+<img src="Wiki/Creatures/Sculptor.png" alt="Sculptor" class="inline-image">
+<img src="Wiki/Creatures/Bluffs.png" alt="Bluffs" class="inline-image">
 
 ---
 
@@ -83,7 +83,7 @@ This mod adds various new structures and boss mobs. Encounter powerful new bosse
 
 This mod adds goblin traders you can find underground or in the nether. These unique traders offer interesting items and provide new trading opportunities in unexpected locations!
 
-<img src="GoblinTraders.png" alt="Goblin Traders" class="inline-image">
+<img src="Wiki/Creatures/GoblinTraders.png" alt="Goblin Traders" class="inline-image">
 
 ---
 
@@ -93,7 +93,7 @@ This mod adds goblin traders you can find underground or in the nether. These un
 
 This mod adds butchering to Minecraft. There are meat hooks, cleavers, and ways to turn mobs into various different foods. This adds depth to food preparation and makes mob drops more useful!
 
-<img src="Butchercraft.png" alt="Butchercraft" class="inline-image">
+<img src="Wiki/Creatures/Butchercraft.png" alt="Butchercraft" class="inline-image">
 
 ---
 
@@ -103,7 +103,7 @@ This mod adds butchering to Minecraft. There are meat hooks, cleavers, and ways 
 
 This mod alters the vanilla loot tables for both spawned mobs and generated loot to include pre-trimmed armors and tools. Find naturally trimmed equipment with unique appearances!
 
-<img src="Naturally Trimmed.png" alt="Naturally Trimmed" class="inline-image">
+<img src="Wiki/Creatures/Naturally Trimmed.png" alt="Naturally Trimmed" class="inline-image">
 
 ### More Dragon Eggs
 
@@ -115,40 +115,40 @@ This mod changes the ender dragon to drop a dragon egg upon every death, instead
 
 <div class="image-gallery">
     <div class="gallery-item">
-        <img src="Angelfish.png" alt="Angelfish">
+        <img src="Wiki/Creatures/Angelfish.png" alt="Angelfish">
     </div>
     <div class="gallery-item">
-        <img src="Bluffs.png" alt="Bluffs">
+        <img src="Wiki/Creatures/Bluffs.png" alt="Bluffs">
     </div>
     <div class="gallery-item">
-        <img src="Butchercraft.png" alt="Butchercraft">
+        <img src="Wiki/Creatures/Butchercraft.png" alt="Butchercraft">
     </div>
     <div class="gallery-item">
-        <img src="FishingInCave.png" alt="Fishing in Cave">
+        <img src="Wiki/Creatures/FishingInCave.png" alt="Fishing in Cave">
     </div>
     <div class="gallery-item">
-        <img src="GoblinTraders.png" alt="Goblin Traders">
+        <img src="Wiki/Creatures/GoblinTraders.png" alt="Goblin Traders">
     </div>
     <div class="gallery-item">
-        <img src="HamsterPets.png" alt="Hamster Pets">
+        <img src="Wiki/Creatures/HamsterPets.png" alt="Hamster Pets">
     </div>
     <div class="gallery-item">
-        <img src="Koi.png" alt="Koi">
+        <img src="Wiki/Creatures/Koi.png" alt="Koi">
     </div>
     <div class="gallery-item">
-        <img src="Naturally Trimmed.png" alt="Naturally Trimmed">
+        <img src="Wiki/Creatures/Naturally Trimmed.png" alt="Naturally Trimmed">
     </div>
     <div class="gallery-item">
-        <img src="OceanCreeper.png" alt="Ocean Creeper">
+        <img src="Wiki/Creatures/OceanCreeper.png" alt="Ocean Creeper">
     </div>
     <div class="gallery-item">
-        <img src="Otters.png" alt="Otters">
+        <img src="Wiki/Creatures/Otters.png" alt="Otters">
     </div>
     <div class="gallery-item">
-        <img src="Ribbits.png" alt="Ribbits">
+        <img src="Wiki/Creatures/Ribbits.png" alt="Ribbits">
     </div>
     <div class="gallery-item">
-        <img src="Sculptor.png" alt="Sculptor">
+        <img src="Wiki/Creatures/Sculptor.png" alt="Sculptor">
     </div>
 </div>
 

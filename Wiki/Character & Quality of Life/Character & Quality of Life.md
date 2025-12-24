@@ -1,4 +1,4 @@
-<link rel="stylesheet" href="../../Styles/Stylesheet.css">
+<link rel="stylesheet" href="Styles/Stylesheet.css">
 
 <div class="wiki-content">
 
@@ -20,13 +20,13 @@ SimplyFellas features nearly 40 quality of life mods that work together to creat
 
 The classic ultimine mod that allows you to mine up to 64 of the same block type using the tilde key (~). This dramatically speeds up mining operations, allowing you to clear large areas efficiently. Simply hold the tilde key while mining and you'll mine a 3x3 area (or larger, depending on configuration) of the same block type.
 
-<img src="Ultimine.png" alt="FTB Ultimine" class="inline-image">
+<img src="Wiki/Character & Quality of Life/Ultimine.png" alt="FTB Ultimine" class="inline-image">
 
 ### Tool Trims Mod
 
 This mod adds 4 new tool trims that can be applied to any tool, allowing for customization and personalization of your equipment. These trims can also be found naturally in the world thanks to the Naturally Trimmed mod integration.
 
-<img src="ToolTrims.png" alt="Tool Trims" class="inline-image">
+<img src="Wiki/Character & Quality of Life/ToolTrims.png" alt="Tool Trims" class="inline-image">
 
 ---
 
@@ -64,7 +64,7 @@ The classic inventory recipe mod that you know and love for making use of your m
 
 A premium enhancement for Just Enough Items that provides way more keybinds, configurations, and a much cleaner user interface. EMI offers advanced filtering, bookmarking, and recipe viewing capabilities.
 
-<img src="EMI.png" alt="EMI Interface" class="inline-image">
+<img src="Wiki/Character & Quality of Life/EMI.png" alt="EMI Interface" class="inline-image">
 
 ### Jade & Jade Additions
 
@@ -74,7 +74,7 @@ Jade is like the classic HWYLA (Here's What You're Looking At) mod. It adds a UI
 
 Overhauls the advancements menu with an updated, modern theme that makes tracking your progress much more enjoyable.
 
-<img src="BetterAdvancements.png" alt="Better Advancements" class="inline-image">
+<img src="Wiki/Character & Quality of Life/BetterAdvancements.png" alt="Better Advancements" class="inline-image">
 
 ### BetterF3
 
@@ -88,7 +88,7 @@ Adds a comprehensive map, minimap, and waypoint marker system to the modpack. Pe
 
 Visualizes food saturation, exhaustion, and much more information about food items. Shows exactly how much hunger and saturation each food item provides.
 
-<img src="AppleSkin.gif" alt="AppleSkin Food Display" class="inline-image">
+<img src="Wiki/Character & Quality of Life/AppleSkin.gif" alt="AppleSkin Food Display" class="inline-image">
 
 ### Durability Tooltip
 
@@ -134,7 +134,7 @@ Adds information about mob drops, ore generation, and other world generation det
 
 Allows you to use armor trims on your elytra! Customize your elytra appearance just like you can with armor.
 
-<img src="ElytraTrims.png" alt="Elytra Trims" class="inline-image">
+<img src="Wiki/Character & Quality of Life/ElytraTrims.png" alt="Elytra Trims" class="inline-image">
 
 ### Elytra Slot
 
@@ -221,22 +221,22 @@ Keeps automatic backups of your world, protecting against data loss.
 
 <div class="image-gallery">
     <div class="gallery-item">
-        <img src="AppleSkin.gif" alt="AppleSkin">
+        <img src="Wiki/Character & Quality of Life/AppleSkin.gif" alt="AppleSkin">
     </div>
     <div class="gallery-item">
-        <img src="BetterAdvancements.png" alt="Better Advancements">
+        <img src="Wiki/Character & Quality of Life/BetterAdvancements.png" alt="Better Advancements">
     </div>
     <div class="gallery-item">
-        <img src="ElytraTrims.png" alt="Elytra Trims">
+        <img src="Wiki/Character & Quality of Life/ElytraTrims.png" alt="Elytra Trims">
     </div>
     <div class="gallery-item">
-        <img src="EMI.png" alt="EMI">
+        <img src="Wiki/Character & Quality of Life/EMI.png" alt="EMI">
     </div>
     <div class="gallery-item">
-        <img src="ToolTrims.png" alt="Tool Trims">
+        <img src="Wiki/Character & Quality of Life/ToolTrims.png" alt="Tool Trims">
     </div>
     <div class="gallery-item">
-        <img src="Ultimine.png" alt="Ultimine">
+        <img src="Wiki/Character & Quality of Life/Ultimine.png" alt="Ultimine">
     </div>
 </div>
 

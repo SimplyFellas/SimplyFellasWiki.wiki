@@ -1,4 +1,4 @@
-<link rel="stylesheet" href="../../Styles/Stylesheet.css">
+<link rel="stylesheet" href="Styles/Stylesheet.css">
 
 <div class="wiki-content">
 
@@ -26,20 +26,20 @@ Moog's Voyager Structures adds over 130 vanilla-style structures to the Overworl
 
 Adds floating islands with unique buildings scattered across the sky. These structures feature unique designs, valuable loot, and enemies that guard them. Perfect for players who enjoy vertical exploration and sky-based adventures.
 
-<img src="Floating Island.png" alt="Moog's Soaring Structures - Floating Island" class="inline-image">
+<img src="Wiki/Structures/Floating Island.png" alt="Moog's Soaring Structures - Floating Island" class="inline-image">
 
 ### Moog's End Structures
 
 Enhances the End dimension with new structures that add depth and variety to this otherworldly dimension. Discover new challenges, unique loot, and architectural wonders as you explore the End.
 
-<img src="End Structure.png" alt="Moog's End Structures" class="inline-image">
-<img src="End Pirate Ship.png" alt="Moog's End Structures - End Pirate Ship" class="inline-image">
+<img src="Wiki/Structures/End Structure.png" alt="Moog's End Structures" class="inline-image">
+<img src="Wiki/Structures/End Pirate Ship.png" alt="Moog's End Structures - End Pirate Ship" class="inline-image">
 
 ### Moog's Nether Structures
 
 Introduces new structures in the Nether, including mansions, graveyards, altars, and more. Each structure comes with associated loot and mobs, making Nether exploration more diverse and rewarding.
 
-<img src="Nether Graveyard.png" alt="Moog's Nether Structures - Nether Graveyard" class="inline-image">
+<img src="Wiki/Structures/Nether Graveyard.png" alt="Moog's Nether Structures - Nether Graveyard" class="inline-image">
 
 ---
 
@@ -53,57 +53,57 @@ YUNG's Better Structures is a massive pack of overhaul mods that enhance the van
 
 Completely overhauls vanilla dungeons to be much more complex and engaging. These enhanced dungeons feature multiple rooms, varied layouts, better loot distribution, and more challenging encounters. Each dungeon is now a proper adventure worth exploring!
 
-<img src="Dungeon.png" alt="YUNG's Better Dungeons" class="inline-image">
+<img src="Wiki/Structures/Dungeon.png" alt="YUNG's Better Dungeons" class="inline-image">
 
 #### YUNG's Better Mineshafts
 
 Improves mineshafts with new layouts, better tunnel systems, more variety in room types, and enhanced loot opportunities. Mining adventures become much more interesting with these overhauled mineshafts.
 
-<img src="Mineshaft.png" alt="YUNG's Better Mineshafts" class="inline-image">
+<img src="Wiki/Structures/Mineshaft.png" alt="YUNG's Better Mineshafts" class="inline-image">
 
 #### YUNG's Better Strongholds
 
 Redesigns strongholds with over 15 new room types, improved tunnels, staircases, traps, and hidden areas. Strongholds are now sprawling underground complexes that provide much more content and exploration value. The enhanced layout makes finding the End Portal a more engaging experience.
 
-<img src="Stronghold.png" alt="YUNG's Better Strongholds" class="inline-image">
-<img src="End Portal.png" alt="YUNG's Better End Portals" class="inline-image">
+<img src="Wiki/Structures/Stronghold.png" alt="YUNG's Better Strongholds" class="inline-image">
+<img src="Wiki/Structures/End Portal.png" alt="YUNG's Better End Portals" class="inline-image">
 
 #### YUNG's Better Desert Temples
 
 Transforms desert temples into more elaborate structures with better puzzles, improved loot, and more interesting architecture. The enhanced temples provide a more satisfying adventure experience.
 
-<img src="Desert Temple.png" alt="YUNG's Better Desert Temples" class="inline-image">
-<img src="Desert Cave.png" alt="YUNG's Better Desert Caves" class="inline-image">
+<img src="Wiki/Structures/Desert Temple.png" alt="YUNG's Better Desert Temples" class="inline-image">
+<img src="Wiki/Structures/Desert Cave.png" alt="YUNG's Better Desert Caves" class="inline-image">
 
 #### YUNG's Better Jungle Temples
 
 Enhances jungle temples with better traps, improved layouts, more secrets, and better rewards. These temples now provide a more challenging and rewarding exploration experience.
 
-<img src="Jungle Temple.png" alt="YUNG's Better Jungle Temples" class="inline-image">
+<img src="Wiki/Structures/Jungle Temple.png" alt="YUNG's Better Jungle Temples" class="inline-image">
 
 #### YUNG's Better Ocean Monuments
 
 Overhauls ocean monuments to be larger, more complex, and more interesting. The enhanced monuments feature better room layouts and improved exploration value.
 
-<img src="Ocean Monument.png" alt="YUNG's Better Ocean Monuments" class="inline-image">
+<img src="Wiki/Structures/Ocean Monument.png" alt="YUNG's Better Ocean Monuments" class="inline-image">
 
 #### YUNG's Bridges
 
 Adds naturally generated bridges throughout the Overworld. These bridges connect different terrain features and add visual interest to the landscape while providing useful pathways for travel.
 
-<img src="Bridge.png" alt="YUNG's Bridges" class="inline-image">
+<img src="Wiki/Structures/Bridge.png" alt="YUNG's Bridges" class="inline-image">
 
 #### YUNG's Better Caves
 
 Enhances cave generation with more interesting layouts, better connections, and improved exploration value. Caves become more varied and exciting to explore.
 
-<img src="Cave.png" alt="YUNG's Better Caves" class="inline-image">
+<img src="Wiki/Structures/Cave.png" alt="YUNG's Better Caves" class="inline-image">
 
 #### YUNG's Cave Biomes
 
 Adds cave-specific biomes that make underground exploration more diverse and interesting. Each biome has unique characteristics and visual features.
 
-<img src="Ice Cave.png" alt="YUNG's Better Ice Caves" class="inline-image">
+<img src="Wiki/Structures/Ice Cave.png" alt="YUNG's Better Ice Caves" class="inline-image">
 
 #### YUNG's Extras
 
@@ -117,7 +117,7 @@ Adds various additional structure enhancements and improvements to complement th
 
 Completely redesigns Nether fortresses to be larger, more complex, and more rewarding. The enhanced fortresses feature better room layouts, improved mob spawning, and better loot distribution.
 
-<img src="Nether Fortress.png" alt="YUNG's Better Nether Fortresses" class="inline-image">
+<img src="Wiki/Structures/Nether Fortress.png" alt="YUNG's Better Nether Fortresses" class="inline-image">
 
 ### End Structures
 
@@ -125,8 +125,8 @@ Completely redesigns Nether fortresses to be larger, more complex, and more rewa
 
 Enhances the main End island where you fight the Ender Dragon. The island features improved terrain generation and better integration with End structures.
 
-<img src="End Island.png" alt="YUNG's Better End Island" class="inline-image">
-<img src="End Gateway.png" alt="YUNG's Better End Gateways" class="inline-image">
+<img src="Wiki/Structures/End Island.png" alt="YUNG's Better End Island" class="inline-image">
+<img src="Wiki/Structures/End Gateway.png" alt="YUNG's Better End Gateways" class="inline-image">
 
 ---
 
@@ -161,64 +161,64 @@ Together, they ensure that exploration remains exciting and rewarding throughout
 
 <div class="image-gallery">
     <div class="gallery-item">
-        <img src="Bridged Tower.png" alt="Bridged Tower">
+        <img src="Wiki/Structures/Bridged Tower.png" alt="Bridged Tower">
     </div>
     <div class="gallery-item">
-        <img src="Desert Island.png" alt="Desert Island">
+        <img src="Wiki/Structures/Desert Island.png" alt="Desert Island">
     </div>
     <div class="gallery-item">
-        <img src="End Pirate Ship.png" alt="End Pirate Ship">
+        <img src="Wiki/Structures/End Pirate Ship.png" alt="End Pirate Ship">
     </div>
     <div class="gallery-item">
-        <img src="End Structure.png" alt="End Structure">
+        <img src="Wiki/Structures/End Structure.png" alt="End Structure">
     </div>
     <div class="gallery-item">
-        <img src="Floating Island.png" alt="Floating Island">
+        <img src="Wiki/Structures/Floating Island.png" alt="Floating Island">
     </div>
     <div class="gallery-item">
-        <img src="Nether Graveyard.png" alt="Nether Graveyard">
+        <img src="Wiki/Structures/Nether Graveyard.png" alt="Nether Graveyard">
     </div>
     <div class="gallery-item">
-        <img src="Bridge.png" alt="Bridge">
+        <img src="Wiki/Structures/Bridge.png" alt="Bridge">
     </div>
     <div class="gallery-item">
-        <img src="Cave.png" alt="Cave">
+        <img src="Wiki/Structures/Cave.png" alt="Cave">
     </div>
     <div class="gallery-item">
-        <img src="Desert Cave.png" alt="Desert Cave">
+        <img src="Wiki/Structures/Desert Cave.png" alt="Desert Cave">
     </div>
     <div class="gallery-item">
-        <img src="Desert Temple.png" alt="Desert Temple">
+        <img src="Wiki/Structures/Desert Temple.png" alt="Desert Temple">
     </div>
     <div class="gallery-item">
-        <img src="Dungeon.png" alt="Dungeon">
+        <img src="Wiki/Structures/Dungeon.png" alt="Dungeon">
     </div>
     <div class="gallery-item">
-        <img src="End Gateway.png" alt="End Gateway">
+        <img src="Wiki/Structures/End Gateway.png" alt="End Gateway">
     </div>
     <div class="gallery-item">
-        <img src="End Island.png" alt="End Island">
+        <img src="Wiki/Structures/End Island.png" alt="End Island">
     </div>
     <div class="gallery-item">
-        <img src="End Portal.png" alt="End Portal">
+        <img src="Wiki/Structures/End Portal.png" alt="End Portal">
     </div>
     <div class="gallery-item">
-        <img src="Ice Cave.png" alt="Ice Cave">
+        <img src="Wiki/Structures/Ice Cave.png" alt="Ice Cave">
     </div>
     <div class="gallery-item">
-        <img src="Jungle Temple.png" alt="Jungle Temple">
+        <img src="Wiki/Structures/Jungle Temple.png" alt="Jungle Temple">
     </div>
     <div class="gallery-item">
-        <img src="Mineshaft.png" alt="Mineshaft">
+        <img src="Wiki/Structures/Mineshaft.png" alt="Mineshaft">
     </div>
     <div class="gallery-item">
-        <img src="Nether Fortress.png" alt="Nether Fortress">
+        <img src="Wiki/Structures/Nether Fortress.png" alt="Nether Fortress">
     </div>
     <div class="gallery-item">
-        <img src="Ocean Monument.png" alt="Ocean Monument">
+        <img src="Wiki/Structures/Ocean Monument.png" alt="Ocean Monument">
     </div>
     <div class="gallery-item">
-        <img src="Stronghold.png" alt="Stronghold">
+        <img src="Wiki/Structures/Stronghold.png" alt="Stronghold">
     </div>
     <div class="gallery-item">
         <img src="Well.png" alt="Well">

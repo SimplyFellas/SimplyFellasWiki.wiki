@@ -1,4 +1,4 @@
-<link rel="stylesheet" href="../../Styles/Stylesheet.css">
+<link rel="stylesheet" href="Styles/Stylesheet.css">
 
 <div class="wiki-content">
 
@@ -20,7 +20,7 @@ There are several mods that add new storage capabilities such as Tom's Storage w
 
 This mod adds simple AE2-like storage terminals. The wireless terminals can be accessed at further distances according to beacon strength, with the best being powered by a level 4 beacon nearby. Create a centralized storage network that allows you to access all your items from anywhere!
 
-<img src="TomsSimpleStorage.png" alt="Tom's Simple Storage" class="inline-image">
+<img src="Wiki/Storage/TomsSimpleStorage.png" alt="Tom's Simple Storage" class="inline-image">
 
 ---
 
@@ -30,7 +30,7 @@ This mod adds simple AE2-like storage terminals. The wireless terminals can be a
 
 Adds various drawers as well as drawer upgrades and other useful capabilities. Drawers provide efficient bulk storage for items, with visual displays showing item counts and easy access. Perfect for organizing your resources!
 
-<img src="FunctionalStorage.png" alt="Functional Storage" class="inline-image">
+<img src="Wiki/Storage/FunctionalStorage.png" alt="Functional Storage" class="inline-image">
 
 ---
 
@@ -40,7 +40,7 @@ Adds various drawers as well as drawer upgrades and other useful capabilities. D
 
 This mod adds various types of backpacks, as well as backpack upgrades. These are super useful for mining or holding items you want to access easily if you don't have a wireless terminal yet. These can also be used with magnet upgrades while placed down for mob farms. Upgrade your backpacks with filters, auto-pickup, and more!
 
-<img src="SophisticatedBackpacks.png" alt="Sophisticated Backpacks" class="inline-image">
+<img src="Wiki/Storage/SophisticatedBackpacks.png" alt="Sophisticated Backpacks" class="inline-image">
 
 ### Sophisticated Backpacks Create Integration
 
@@ -58,7 +58,7 @@ This mod allows you to right-click and instantly open a shulker box. You can cro
 
 This mod allows you to pick up any storage block (such as chests) by crouching and right-clicking with both empty hands to pick it up. This also works on any mob and also your friends! Perfect for moving chests and storage around your base.
 
-<img src="CarryOn.png" alt="Carry On" class="inline-image">
+<img src="Wiki/Storage/CarryOn.png" alt="Carry On" class="inline-image">
 
 ### Carry On Extend
 
@@ -68,7 +68,7 @@ This mod allows you to crouch and press Q to throw anything you're holding. You 
 
 Adds trash cans which can be used to void items, liquids, and energy! Perfect for cleaning up unwanted items and managing factory waste streams.
 
-<img src="TrashCans.png" alt="Trash Cans" class="inline-image">
+<img src="Wiki/Storage/TrashCans.png" alt="Trash Cans" class="inline-image">
 
 ---
 
@@ -90,19 +90,19 @@ With Tom's Simple Storage for centralized access, Functional Storage drawers for
 
 <div class="image-gallery">
     <div class="gallery-item">
-        <img src="CarryOn.png" alt="Carry On">
+        <img src="Wiki/Storage/CarryOn.png" alt="Carry On">
     </div>
     <div class="gallery-item">
-        <img src="FunctionalStorage.png" alt="Functional Storage">
+        <img src="Wiki/Storage/FunctionalStorage.png" alt="Functional Storage">
     </div>
     <div class="gallery-item">
-        <img src="SophisticatedBackpacks.png" alt="Sophisticated Backpacks">
+        <img src="Wiki/Storage/SophisticatedBackpacks.png" alt="Sophisticated Backpacks">
     </div>
     <div class="gallery-item">
-        <img src="TomsSimpleStorage.png" alt="Tom's Simple Storage">
+        <img src="Wiki/Storage/TomsSimpleStorage.png" alt="Tom's Simple Storage">
     </div>
     <div class="gallery-item">
-        <img src="TrashCans.png" alt="Trash Cans">
+        <img src="Wiki/Storage/TrashCans.png" alt="Trash Cans">
     </div>
 </div>
 

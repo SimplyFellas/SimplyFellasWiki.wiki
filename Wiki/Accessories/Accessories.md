@@ -1,4 +1,4 @@
-<link rel="stylesheet" href="../../Styles/Stylesheet.css">
+<link rel="stylesheet" href="Styles/Stylesheet.css">
 
 <div class="wiki-content">
 
@@ -35,7 +35,7 @@ Curios API is the more comprehensive system, providing a framework that other mo
 
 The Elytra Slot mod adds a dedicated back slot specifically for elytra. This allows you to equip your elytra without using your chestplate slot, so you can fly while still wearing full armor!
 
-<img src="Accessories.png" alt="Accessories System" class="inline-image">
+<img src="Wiki/Accessories/Accessories.png" alt="Accessories System" class="inline-image">
 
 ### Create Integration
 
