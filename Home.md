@@ -1,61 +1,83 @@
 <link rel="stylesheet" href="Styles/Stylesheet.css">
 
-<div class="wiki-content">
+<a href="https://wabbanode.com/affiliate/simplyfellas">
+    <img src="Banners/SimplyFellas_400x.png" alt="Check out the SimplyFellas modpack!" class="simplyfellas-logo">
+</a>
 
-<a href="README.md" class="nav-back">← Back to Main Page</a>
+---
 
 <img src="Banners/WelcomeBanner.png" alt="Welcome to SimplyFellas!">
 
-Welcome to the SimplyFellas wiki! This comprehensive guide covers all aspects of the modpack, from automation and quality of life improvements to structures, creatures, and visual enhancements.
+SimplyFellas is a Vanilla+ modpack for Minecraft 1.21.1. The pack is centered around the Create mod, along with backports from newer versions and other quality of life mods that fit the general aesthetic of Minecraft. Here you will find the full SimplyFellas wiki with tons of information about the pack!
 
 ---
 
 <img src="Banners/InformationBanner.png" alt="Information" class="banner-image">
 
-This wiki is designed to provide comprehensive information about all the mods and features included in the SimplyFellas modpack. Each category page includes:
+SimplyFellas is a carefully curated modpack that combines the automation power of Create with extensive quality of life improvements, visual enhancements, and content additions. The pack maintains the vanilla Minecraft aesthetic while dramatically expanding gameplay possibilities through automation, exploration, and customization.
 
-- Detailed descriptions of mods and features
-- Visual showcases with images and galleries
-- Usage tips and gameplay information
-- Complete credits and attributions
+---
+
+<img src="Banners/FeaturesBanner.png" alt="Features" class="banner-image">
+
+This project is maintained and updated almost daily for the users of the SimplyFellas! The modpack represents a commitment to quality, performance, and an enjoyable Minecraft experience.
+
+* **Fully Optimized**: Optimized from the ground-up to meet all expectations! The pack includes comprehensive performance optimizations ensuring smooth gameplay even with nearly 200 mods.
+* **Kitchen-Sink Aesthetic**: Kitchen-sink aesthetic with all the configurations you'll need to get started! Every aspect has been carefully tuned for the best experience.
+* **Extensive Mod Selection**: Almost 200 mods centered around quality of life, automation, and vanilla-friendly content additions.
+* **Enhanced World Generation**: Enhanced generation for almost every structure, including all new additions for the Create mod! Explore a world filled with interesting structures and discoveries.
+* **Create Automation**: TONS of Create content centered around automation! Build complex factories and automated systems with an extensive Create ecosystem.
+* **Regularly Updated**: Regularly updated for 1.21.1 and constantly maintained! The pack receives frequent updates to keep content fresh and compatible.
+* **Classic Soundtracks**: Classic Alpha/Beta Minecraft soundtracks for a nostalgic audio experience!
+* **Universal Compatibility**: Compatible with all of your favorite CurseForge launchers!
+
+---
+
+<img src="Banners/BackportsBanner.png" alt="Backports" class="banner-image">
+
+SimplyFellas includes extensive backports from newer Minecraft versions, bringing you features from future updates:
+
+* **Bundles of Bravery** - New progression systems and challenges
+* **The Garden Awakens** - Extensive gardening and nature content
+* **Spring to Life** - New life-related content and mobs
+* **Chase the Skies** - Sky and air-based content
+* **Copper Age** - Comprehensive copper content and mechanics
+* **Backported Minecart Mechanics** - Enhanced minecart functionality
+* **Backported Enderpearl Mechanics** - Improved enderpearl usage
+* **Backported Animal Variants** - New animal variations
 
 ---
 
 <img src="Banners/WikiBanner.png" alt="Wiki Categories" class="banner-image">
 
-Explore the comprehensive SimplyFellas wiki organized by category:
+Explore the comprehensive SimplyFellas wiki organized by category. Click the link below to access the full wiki homepage with all category links:
 
-### [Accessories](Wiki/Accessories/Accessories.md)
-Additional equipment slots for elytra, backtanks, backpacks, and more
+**[View Full Wiki →](WikiHomepage.md)**
 
-### [Backports](Wiki/Backports/Backports.md)
-Features from newer Minecraft versions backported to 1.21.1
+---
 
-### [Character & Quality of Life](Wiki/Character%20%26%20Quality%20of%20Life/Character%20%26%20Quality%20of%20Life.md)
-UI improvements, inventory enhancements, and gameplay tweaks
+<img src="Banners/GettingStartedBanner.png" alt="Getting Started" class="banner-image">
 
-### [Create](Wiki/Create/Create.md)
-The comprehensive Create automation ecosystem with 30+ mods
+1. **Install the Pack**: Download SimplyFellas from CurseForge using your preferred launcher (Prism, CurseForge App, Modrinth, etc.)
+2. **Allocate RAM**: Ensure you have at least 6-8GB of RAM allocated for optimal performance
+3. **Explore the Wiki**: Use the wiki directory above to learn about all the mods and features included
 
-### [Creatures](Wiki/Creatures/Creatures.md)
-New animals, mob overhauls, and creature enhancements
+---
 
-### [Factory Additions](Wiki/Factory%20Additions/Factory%20Additions.md)
-Additional automation tools, computers, and building utilities
+<img src="Banners/VersionBanner.png" alt="Version" class="banner-image">
 
-### [Food](Wiki/Food/Food.md)
-Comprehensive food mods with hundreds of recipes and ingredients
+* **Minecraft Version**: 1.21.1
+* **Modpack Version**: 1.3.4
+* **Modloader**: NeoForge
+* **Mod Count**: ~200 mods
+* **Wiki Last Updated**: 12/24/2025
 
-### [Structures](Wiki/Structures/Structures.md)
-Enhanced world generation with new and improved structures
+---
 
-### [Optimization](Wiki/Optimization/Optimization.md)
-Performance mods ensuring smooth gameplay with 200 mods
+<img src="Banners/PartnershipBanner.png" alt="Partnership" class="banner-image">
 
-### [Storage](Wiki/Storage/Storage.md)
-Storage networks, drawers, backpacks, and item management
+Now officially partnered with Wabbanode! Please use the code **[SMPFELLAS](https://wabbanode.com/affiliate/simplyfellas)** to earn 25% off the Wabbanode hosting service!
 
-### [Visuals](Wiki/Visuals/Visuals.md)
-Shaders, visual effects, furniture, and aesthetic enhancements
-
-</div>
+<a href="https://wabbanode.com/affiliate/simplyfellas">
+    <img src="Banners/Wabbanode_5x1.png" alt="Create a SimplyFellas Wabbanode server!" class="wabbanode-banner">
+</a>
