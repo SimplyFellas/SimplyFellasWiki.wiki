@@ -10,62 +10,25 @@ SimplyFellas includes various mods that optimize the performance of your game an
 
 ## About
 
-There are several mods that reduce memory usage such as FerriteCore, Fix GPU Memory Leak, and ModernFix. There are several mods that improve rendering performance such as Sodium, Colorwheel, and ImmediatelyFast. There is also a ton of optimizations made to rendering by Smooth Chunk Save, Chunk Sending, and Concurrent Chunk Management. Together, these optimization mods ensure that SimplyFellas runs smoothly and efficiently.
+Performance mods for memory optimization (FerriteCore, ModernFix), rendering (Sodium, ImmediatelyFast), and chunk management (C2ME, Smooth Chunk Save).
 
 ---
 
-## Performance Tuning Guide
+## Performance Tuning
 
-### Optimizing Your Game
+**Memory:** Allocate 6-8GB minimum (8-10GB recommended). Don't exceed 75% of system RAM.
 
-**Memory Optimization:**
-- Allocate 6-8GB RAM minimum (8-10GB recommended)
-- Don't allocate more than 75% of total system RAM
-- Close unnecessary background applications
-- Use optimization mods (already included)
+**Rendering:** Render distance 8-12 chunks. Lower entity distance if needed. Disable shaders for better FPS.
 
-**Rendering Optimization:**
-- Adjust render distance (8-12 chunks recommended)
-- Lower entity render distance if needed
-- Disable shaders if experiencing low FPS
-- Use Sodium settings to optimize further
+**Chunk Loading:** C2ME, Smooth Chunk Save, and Chunk Sending work automatically.
 
-**Chunk Loading:**
-- C2ME optimizes chunk generation automatically
-- Smooth Chunk Save reduces lag spikes
-- Chunk Sending optimizes multiplayer performance
-- These work automatically - no configuration needed
-
-### Troubleshooting Performance
-
-**Low FPS:**
-1. Reduce render distance
-2. Disable shaders temporarily
-3. Lower entity render distance
-4. Check if optimization mods are active
-5. Update graphics drivers
-
-**Memory Issues:**
-1. Increase RAM allocation
-2. Close background programs
-3. Reduce render distance
-4. Check for memory leaks (Fix GPU Memory Leak should help)
-
-**Lag Spikes:**
-1. Smooth Chunk Save should help automatically
-2. Reduce render distance
-3. Limit active Create contraptions
-4. Check server performance (if multiplayer)
-
-For installation and system requirements, see the [Wiki Homepage](Wiki-Homepage).
+See [Wiki Homepage](Wiki-Homepage) for system requirements.
 
 ---
 
 ## Rendering Optimizations
 
-### Sodium
-
-Most compatible rendering optimization mod which greatly improves frame rates and micro-stutter. Sodium is the cornerstone of rendering performance, providing significant FPS improvements while maintaining full compatibility with other mods.
+**Sodium** - Major rendering optimization, improves FPS significantly.
 
 <img src="Wiki/Optimization/Sodium.png" alt="Sodium" class="inline-image">
 
@@ -103,13 +66,9 @@ Colorwheel optimizes Iris shaders with Flywheel (Create's backend mod). Colorwhe
 
 ## Create-Specific Optimizations
 
-### Create: Better FPS
+**Create: Better FPS** - Improves FPS with Create + shaders.
 
-This mod improves your FPS with Create while using shader packs. Essential for maintaining performance when using Create mods with shaders enabled.
-
-### Create: Smart Bounds
-
-Improves the Create mod's entity render bounds, providing better performance while rendering multiple contraptions. Optimizes Create's rendering to reduce performance impact.
+**Create: Smart Bounds** - Optimizes Create block rendering.
 
 <img src="Wiki/Optimization/SmartBounds.png" alt="Create Smart Bounds" class="inline-image">
 
@@ -117,17 +76,11 @@ Improves the Create mod's entity render bounds, providing better performance whi
 
 ## Memory Optimizations
 
-### FerriteCore
+**FerriteCore** - Major memory optimization.
 
-Optimizes memory usage by a ton. Useful for both client/server installations. Reduces memory footprint significantly, allowing you to run more mods or increase render distance.
+**ModernFix** - Reduces memory usage, fixes vanilla bugs.
 
-### ModernFix
-
-Reduces memory usage and fixes many vanilla Minecraft bugs. Provides general optimizations and bug fixes that improve overall game stability and performance.
-
-### Fix GPU Memory Leak
-
-Fixes memory leaks on the client such as GL_OUT_OF_MEMORY, GL_FRAMEBUFFER_INCOMPLETE_ATTACHMENT, and GL_INVALID_FRAMEBUFFER_OPERATION. Prevents GPU memory issues that can cause crashes or performance degradation.
+**Fix GPU Memory Leak** - Fixes GPU memory leaks.
 
 ---
 
@@ -151,13 +104,9 @@ This mod optimizes the chunk sending packets through sorting and distribution ov
 
 ## AI & Physics Optimizations
 
-### AI Improvements
+**AI Improvements** - Optimizes mob AI performance.
 
-This mod upgrades the logic of AI in favor of low-level modifications that provide extra performance. Improves mob AI performance without changing behavior, making the game run smoother with many entities.
-
-### Lithium
-
-Improves a number of systems such as physics, AI, block ticking, etc. without changing the behavior of the game. Provides comprehensive game engine optimizations.
+**Lithium** - Optimizes physics, AI, block ticking.
 
 ---
 
@@ -197,9 +146,6 @@ Removes the console log spam about players moving too fast. Prevents console spa
 
 ---
 
-## Performance Results
-
-With all these optimization mods working together, SimplyFellas delivers excellent performance even with nearly 200 mods installed. You can expect smooth gameplay, high frame rates, and efficient memory usage.
 
 <img src="Wiki/Optimization/FPSExample.png" alt="FPS Performance Example" class="inline-image">
 

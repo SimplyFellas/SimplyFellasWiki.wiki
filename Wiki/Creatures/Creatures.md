@@ -10,27 +10,13 @@ SimplyFellas integrates a wide variety of creature mods that add new animals, ov
 
 ## About
 
-This modpack includes various useful mods such as Butchercraft and Tide, which provide many kinds of foods and farming methods. This pack also has many mods that add additional creatures and bosses, making exploration more exciting and rewarding. From adorable pets to dangerous new mobs, the creature mods in SimplyFellas add depth and variety to your Minecraft experience.
+New creatures, mob overhauls, and creature enhancements. Adds new animals, bosses, and food sources.
 
 ---
 
 ## Getting Started with Creatures
 
-New to the creature mods? Here's what you need to know:
-
-**Essential Information:**
-- Many new creatures spawn naturally in the world
-- Some creatures can be tamed or interacted with
-- Creature mods add new food sources and farming methods
-- Exploration will reveal new creatures in different biomes
-
-**Quick Tips:**
-- Explore different biomes to find new creatures
-- Use JEI to learn about creature drops and uses
-- Some creatures can be tamed for pets or farming
-- Check creature tooltips with Jade for information
-
-For detailed creature information and farming guides, see the [Food & Cooking Guide](Food-&-Cooking) for food-related creatures.
+New creatures spawn naturally. Some can be tamed. Use JEI to learn about drops and uses. See [Food & Cooking Guide](Food-&-Cooking) for food-related creatures.
 
 ---
 
@@ -38,20 +24,20 @@ For detailed creature information and farming guides, see the [Food & Cooking Gu
 
 ### Critters and Companions
 
-This mod adds various different creatures to your world such as otters, koi fish, red pandas, and more! These friendly creatures add life and charm to your world.
+Adds otters, koi fish, red pandas, and more friendly creatures.
 
 <img src="Wiki/Creatures/Otters.png" alt="Otters" class="inline-image">
 <img src="Wiki/Creatures/Koi.png" alt="Koi Fish" class="inline-image">
 
 ### Adorable Hamster Pets
 
-Adds hamsters you can tame with sliced cucumbers. Hamsters can forage for diamonds and more, making them both cute and useful companions!
+Tame hamsters with sliced cucumbers. They can forage for diamonds.
 
 <img src="Wiki/Creatures/HamsterPets.png" alt="Hamster Pets" class="inline-image">
 
 ### Ribbits
 
-This mod adds new frog villages in the swamp biomes with their own frog villagers. Explore swamp biomes to find these unique settlements!
+Frog villages in swamps with frog villagers.
 
 <img src="Wiki/Creatures/Ribbits.png" alt="Ribbits" class="inline-image">
 
@@ -65,7 +51,7 @@ Adds a new wandering ribbit trader that you can encounter while exploring, offer
 
 ### Creeper Overhaul
 
-This mod overhauls the vanilla creepers to have various different types and effects. Different biomes spawn different creeper variants, each with unique behaviors and appearances!
+Different creeper variants per biome with unique behaviors.
 
 <img src="Wiki/Creatures/OceanCreeper.png" alt="Ocean Creeper" class="inline-image">
 
@@ -79,7 +65,7 @@ This mod overhauls the vanilla axolotls to have various different types. Discove
 
 ### Tide
 
-This mod heavily expands upon fishing, offering 60+ new types of fish as well as bait and bobbers. Fishing becomes a much more diverse and rewarding activity with tons of new catches!
+60+ new fish types, bait, and bobbers.
 
 <img src="Wiki/Creatures/Angelfish.png" alt="Angelfish" class="inline-image">
 <img src="Wiki/Creatures/FishingInCave.png" alt="Cave Fishing" class="inline-image">
@@ -90,7 +76,7 @@ This mod heavily expands upon fishing, offering 60+ new types of fish as well as
 
 ### Mowzie's Mobs
 
-This mod adds various new structures and boss mobs. Encounter powerful new bosses and explore unique structures as you adventure through your world.
+New structures and boss mobs.
 
 <img src="Wiki/Creatures/Sculptor.png" alt="Sculptor" class="inline-image">
 <img src="Wiki/Creatures/Bluffs.png" alt="Bluffs" class="inline-image">
@@ -101,7 +87,7 @@ This mod adds various new structures and boss mobs. Encounter powerful new bosse
 
 ### Goblin Traders
 
-This mod adds goblin traders you can find underground or in the nether. These unique traders offer interesting items and provide new trading opportunities in unexpected locations!
+Goblin traders found underground or in the Nether.
 
 <img src="Wiki/Creatures/GoblinTraders.png" alt="Goblin Traders" class="inline-image">
 
@@ -111,7 +97,7 @@ This mod adds goblin traders you can find underground or in the nether. These un
 
 ### Butchercraft
 
-This mod adds butchering to Minecraft. There are meat hooks, cleavers, and ways to turn mobs into various different foods. This adds depth to food preparation and makes mob drops more useful!
+Butchering system - meat hooks, cleavers, mob-to-food processing.
 
 <img src="Wiki/Creatures/Butchercraft.png" alt="Butchercraft" class="inline-image">
 
@@ -121,13 +107,13 @@ This mod adds butchering to Minecraft. There are meat hooks, cleavers, and ways 
 
 ### Naturally Trimmed
 
-This mod alters the vanilla loot tables for both spawned mobs and generated loot to include pre-trimmed armors and tools. Find naturally trimmed equipment with unique appearances!
+Pre-trimmed armor and tools in loot tables.
 
 <img src="Wiki/Creatures/Naturally Trimmed.png" alt="Naturally Trimmed" class="inline-image">
 
 ### More Dragon Eggs
 
-This mod changes the ender dragon to drop a dragon egg upon every death, instead of just the first time you beat it. This allows you to collect multiple dragon eggs for your builds!
+Ender dragon drops egg on every death.
 
 ---
 

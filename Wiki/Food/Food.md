@@ -10,7 +10,7 @@ SimplyFellas integrates a wide variety of food mods that dramatically expand coo
 
 ## About
 
-There are tons of mods that add different foods like Farmer's Delight, Extra Delight, Butchercraft that add tons of meats, mods like Create: Confectionary that adds tons of chocolate, and way more. The food system in SimplyFellas is comprehensive, offering hundreds of new food items, ingredients, recipes, and cooking methods. Many of these foods can be fully automated with Create mods, making food production a fully integrated part of your factory!
+Comprehensive food system with Farmer's Delight, Extra Delight, Butchercraft, Create: Confectionary, and more. Hundreds of foods, many automatable with Create.
 
 ---
 
@@ -29,26 +29,26 @@ For a complete overview of all guides, visit the [Guides Homepage](Guides-Homepa
 
 ### Farmer's Delight
 
-The original Minecraft food mod, adds tons of farmable foods and ingredients to use! Farmer's Delight provides a comprehensive cooking system with new crops, cooking tools, and delicious meals. Build kitchens and create gourmet meals!
+Original food mod with farmable foods, cooking tools, and meals.
 
 <img src="Wiki/Food/FarmersDelight.png" alt="Farmer's Delight" class="inline-image">
 <img src="Wiki/Food/FarmersDelightCrops.png" alt="Farmer's Delight Crops" class="inline-image">
 
 ### Extra Delight
 
-This mod expands upon Farmer's Delight and expands upon cooking. Adds even more recipes, ingredients, and cooking methods to create an even more diverse culinary experience!
+Expands Farmer's Delight with more recipes and cooking methods.
 
 <img src="Wiki/Food/ExtraDelight.png" alt="Extra Delight" class="inline-image">
 
 ### Butchercraft
 
-This mod adds butchering to Minecraft. There are meat hooks, cleavers, and ways to turn mobs into various different foods. Butchercraft adds depth to meat preparation and provides new ways to process animal products into delicious meals!
+Butchering system with meat hooks, cleavers, and mob-to-food processing.
 
 <img src="Wiki/Food/Butchercraft.png" alt="Butchercraft" class="inline-image">
 
 ### Tide
 
-This mod heavily expands upon fishing, offering 60+ new types of fish as well as bait and bobbers. Fishing becomes a major source of food variety, with dozens of new fish types to catch and cook!
+60+ new fish types, bait, and bobbers.
 
 <img src="Wiki/Food/Tide.png" alt="Tide Fishing" class="inline-image">
 
@@ -58,31 +58,28 @@ This mod heavily expands upon fishing, offering 60+ new types of fish as well as
 
 ### Create: Food
 
-Adds tons of different types of foods and fluids, all automatable with Create! Build automated food production lines using Create contraptions to process ingredients and create meals automatically.
+Automatable foods and fluids with Create.
 
 <img src="Wiki/Food/CreateFood.png" alt="Create Food" class="inline-image">
 
 ### Create: Confectionary
 
-This mod allows you to create your own chocolate factory! Adds cocoa, butter, cocoa powder, chocolate, marshmallow, and more. Perfect for building automated confectionary production systems with Create!
+Chocolate factory automation - cocoa, butter, chocolate, marshmallow.
 
 <img src="Wiki/Food/CreateConfectionary.png" alt="Create Confectionary" class="inline-image">
 
 ### Create: Slice & Dice
 
-This mod integrates Farmer's Delight and Create with all new Create recipes. Automate food processing from Farmer's Delight using Create machinery!
+Automates Farmer's Delight food processing with Create.
 
 <img src="Wiki/Food/SliceAndDice.png" alt="Create Slice & Dice" class="inline-image">
 
 ### Create: Central Kitchen
 
-This mod adds all new recipes for both Farmer's Delight and Extra Delight with the Create mod. Further expands food automation possibilities, allowing you to automate complex cooking processes!
+More Farmer's Delight and Extra Delight automation with Create.
 
 ---
 
-## Food Production & Automation
-
-With the combination of Farmer's Delight, Extra Delight, Create: Food, Create: Confectionary, Create: Slice & Dice, and Create: Central Kitchen, you can build fully automated food production systems. From growing crops to processing ingredients to cooking meals, every step can be automated using Create contraptions!
 
 ---
 

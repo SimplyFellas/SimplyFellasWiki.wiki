@@ -10,7 +10,7 @@ The SimplyFellas modpack features an extensive collection of structure mods that
 
 ## About
 
-Structure generation in SimplyFellas is enhanced through a comprehensive collection of world generation mods. Together, these mods transform exploration from a simple task into an engaging adventure filled with diverse structures, hidden treasures, challenging encounters, and beautiful architecture. Whether you're seeking new structures to discover or enhanced versions of classic Minecraft structures, this modpack has you covered across all three dimensions.
+Enhanced world generation with Moog's Structures (new structures), YUNG's Better Structures (enhanced vanilla structures), and Explorify (explorable structures).
 
 ---
 
@@ -27,78 +27,30 @@ For a complete overview of all guides, visit the [Guides Homepage](Guides-Homepa
 
 ## Structure Location Guide
 
-### Finding Structures
+**Overworld:** Enhanced vanilla structures, 130+ Moog's structures, Explorify structures.
 
-**Overworld Structures:**
-- **Enhanced Vanilla Structures**: Use JourneyMap to locate enhanced dungeons, mineshafts, strongholds, and temples
-- **Moog's Structures**: 130+ new structures scattered throughout the Overworld
-- **Explorify Structures**: Additional explorable structures in various biomes
-- **YUNG's Structures**: Enhanced versions of familiar structures
+**Nether:** Enhanced fortresses, Moog's Nether structures (graveyards, altars, mansions).
 
-**Nether Structures:**
-- **Enhanced Fortresses**: Larger, more complex Nether fortresses
-- **Moog's Nether Structures**: New structures including graveyards, altars, and mansions
-- Explore Nether biomes thoroughly to find new structures
+**End:** Enhanced End cities, Moog's End structures (pirate ships).
 
-**End Structures:**
-- **Enhanced End Cities**: Improved End city generation
-- **Moog's End Structures**: New End structures including pirate ships
-- Explore outer End islands for new discoveries
-
-### Exploration Tips
-
-**Using JourneyMap:**
-- Press `J` to open full map
-- Look for structure markers on the map
-- Set waypoints at discovered structures
-- Use minimap for navigation while exploring
-
-**Efficient Exploration:**
-- Use elytra for fast travel between structures
-- Bring adequate supplies (food, tools, weapons)
-- Mark important structure locations
-- Organize exploration routes
-
-### Loot Priorities
-
-**High-Value Loot:**
-- Enchanted books from dungeons and temples
-- Rare materials from structure chests
-- Structure-specific unique items
-- Valuable resources for progression
-
-**Structure-Specific Rewards:**
-- Each structure type has unique loot tables
-- Enhanced structures often have better loot
-- New structures may have exclusive items
-- Check all chests thoroughly
+Use JourneyMap (`J`) to locate structures. Enhanced structures have better loot.
 
 ---
 
 ## Moog's Structures
 
-Moog's Structures is a bundle of structure-based world generation mods that adds various Minecraft-flavored structures to your world! These mods introduce entirely new structures that fit seamlessly into the vanilla aesthetic, providing fresh exploration opportunities and adventures.
+**Moog's Voyager Structures** - 130+ vanilla-style Overworld structures.
 
-### Moog's Voyager Structures
-
-Moog's Voyager Structures adds over 130 vanilla-style structures to the Overworld, including dungeons, enemy encounters, and various buildings that enhance exploration and provide new challenges and loot opportunities.
-
-### Moog's Soaring Structures
-
-Adds floating islands with unique buildings scattered across the sky. These structures feature unique designs, valuable loot, and enemies that guard them. Perfect for players who enjoy vertical exploration and sky-based adventures.
+**Moog's Soaring Structures** - Floating islands with buildings and loot.
 
 <img src="Wiki/Structures/Floating Island.png" alt="Moog's Soaring Structures - Floating Island" class="inline-image">
 
-### Moog's End Structures
-
-Enhances the End dimension with new structures that add depth and variety to this otherworldly dimension. Discover new challenges, unique loot, and architectural wonders as you explore the End.
+**Moog's End Structures** - New End structures including pirate ships.
 
 <img src="Wiki/Structures/End Structure.png" alt="Moog's End Structures" class="inline-image">
 <img src="Wiki/Structures/End Pirate Ship.png" alt="Moog's End Structures - End Pirate Ship" class="inline-image">
 
-### Moog's Nether Structures
-
-Introduces new structures in the Nether, including mansions, graveyards, altars, and more. Each structure comes with associated loot and mobs, making Nether exploration more diverse and rewarding.
+**Moog's Nether Structures** - Nether structures (mansions, graveyards, altars).
 
 <img src="Wiki/Structures/Nether Graveyard.png" alt="Moog's Nether Structures - Nether Graveyard" class="inline-image">
 
@@ -106,85 +58,61 @@ Introduces new structures in the Nether, including mansions, graveyards, altars,
 
 ## YUNG's Better Structures
 
-YUNG's Better Structures is a massive pack of overhaul mods that enhance the vanilla Minecraft structures and world generation. Rather than adding completely new structures, these mods redesign and expand existing vanilla structures, making them larger, more complex, more interesting, and significantly more rewarding to explore.
+Overhauls vanilla structures to be larger, more complex, and more rewarding.
 
 ### Overworld Structures
 
-#### YUNG's Better Dungeons
-
-Completely overhauls vanilla dungeons to be much more complex and engaging. These enhanced dungeons feature multiple rooms, varied layouts, better loot distribution, and more challenging encounters. Each dungeon is now a proper adventure worth exploring!
+**YUNG's Better Dungeons** - Complex multi-room dungeons with better loot.
 
 <img src="Wiki/Structures/Dungeon.png" alt="YUNG's Better Dungeons" class="inline-image">
 
-#### YUNG's Better Mineshafts
-
-Improves mineshafts with new layouts, better tunnel systems, more variety in room types, and enhanced loot opportunities. Mining adventures become much more interesting with these overhauled mineshafts.
+**YUNG's Better Mineshafts** - Improved layouts and tunnel systems.
 
 <img src="Wiki/Structures/Mineshaft.png" alt="YUNG's Better Mineshafts" class="inline-image">
 
-#### YUNG's Better Strongholds
-
-Redesigns strongholds with over 15 new room types, improved tunnels, staircases, traps, and hidden areas. Strongholds are now sprawling underground complexes that provide much more content and exploration value. The enhanced layout makes finding the End Portal a more engaging experience.
+**YUNG's Better Strongholds** - 15+ new room types, improved tunnels, traps.
 
 <img src="Wiki/Structures/Stronghold.png" alt="YUNG's Better Strongholds" class="inline-image">
 <img src="Wiki/Structures/End Portal.png" alt="YUNG's Better End Portals" class="inline-image">
 
-#### YUNG's Better Desert Temples
-
-Transforms desert temples into more elaborate structures with better puzzles, improved loot, and more interesting architecture. The enhanced temples provide a more satisfying adventure experience.
+**YUNG's Better Desert Temples** - More elaborate with better puzzles and loot.
 
 <img src="Wiki/Structures/Desert Temple.png" alt="YUNG's Better Desert Temples" class="inline-image">
 <img src="Wiki/Structures/Desert Cave.png" alt="YUNG's Better Desert Caves" class="inline-image">
 
-#### YUNG's Better Jungle Temples
-
-Enhances jungle temples with better traps, improved layouts, more secrets, and better rewards. These temples now provide a more challenging and rewarding exploration experience.
+**YUNG's Better Jungle Temples** - Better traps, layouts, secrets.
 
 <img src="Wiki/Structures/Jungle Temple.png" alt="YUNG's Better Jungle Temples" class="inline-image">
 
-#### YUNG's Better Ocean Monuments
-
-Overhauls ocean monuments to be larger, more complex, and more interesting. The enhanced monuments feature better room layouts and improved exploration value.
+**YUNG's Better Ocean Monuments** - Larger, more complex monuments.
 
 <img src="Wiki/Structures/Ocean Monument.png" alt="YUNG's Better Ocean Monuments" class="inline-image">
 
-#### YUNG's Bridges
-
-Adds naturally generated bridges throughout the Overworld. These bridges connect different terrain features and add visual interest to the landscape while providing useful pathways for travel.
+**YUNG's Bridges** - Naturally generated bridges.
 
 <img src="Wiki/Structures/Bridge.png" alt="YUNG's Bridges" class="inline-image">
 
-#### YUNG's Better Caves
-
-Enhances cave generation with more interesting layouts, better connections, and improved exploration value. Caves become more varied and exciting to explore.
+**YUNG's Better Caves** - More interesting cave layouts.
 
 <img src="Wiki/Structures/Cave.png" alt="YUNG's Better Caves" class="inline-image">
 
-#### YUNG's Cave Biomes
-
-Adds cave-specific biomes that make underground exploration more diverse and interesting. Each biome has unique characteristics and visual features.
+**YUNG's Cave Biomes** - Cave-specific biomes.
 
 <img src="Wiki/Structures/Ice Cave.png" alt="YUNG's Better Ice Caves" class="inline-image">
 
-#### YUNG's Extras
-
-Adds various additional structure enhancements and improvements to complement the other YUNG's mods, including wells and other small structures.
+**YUNG's Extras** - Additional structure enhancements (wells, etc.).
 
 <img src="Well.png" alt="YUNG's Extras - Well" class="inline-image">
 
 ### Nether Structures
 
-#### YUNG's Better Nether Fortresses
-
-Completely redesigns Nether fortresses to be larger, more complex, and more rewarding. The enhanced fortresses feature better room layouts, improved mob spawning, and better loot distribution.
+**YUNG's Better Nether Fortresses** - Larger, more complex fortresses.
 
 <img src="Wiki/Structures/Nether Fortress.png" alt="YUNG's Better Nether Fortresses" class="inline-image">
 
 ### End Structures
 
-#### YUNG's Better End Island
-
-Enhances the main End island where you fight the Ender Dragon. The island features improved terrain generation and better integration with End structures.
+**YUNG's Better End Island** - Enhanced main End island.
 
 <img src="Wiki/Structures/End Island.png" alt="YUNG's Better End Island" class="inline-image">
 <img src="Wiki/Structures/End Gateway.png" alt="YUNG's Better End Gateways" class="inline-image">
@@ -193,28 +121,10 @@ Enhances the main End island where you fight the Ender Dragon. The island featur
 
 ## Explorify
 
-Explorify adds various explorable structures to the world that encourage adventure and discovery. These structures are designed to be vanilla-friendly and provide new opportunities for exploration, treasure hunting, and adventure.
-
-### Features
-
-- **New Structures**: Adds a variety of new structures scattered throughout the world
-- **Adventure Focus**: Structures are designed to encourage exploration and reward adventurous players
-- **Vanilla Aesthetic**: All structures fit seamlessly into the vanilla Minecraft aesthetic
-- **Diverse Locations**: Structures can be found in various biomes and locations
-
-Explorify complements the other structure mods by adding even more variety and exploration opportunities to your world. Whether you're exploring new areas or revisiting familiar biomes, you're likely to encounter these new structures that add depth to your adventures.
+Adds explorable structures throughout the world. Vanilla-friendly, adventure-focused.
 
 ---
 
-## Structure Mod Integration
-
-These three structure mod systems work together seamlessly to create a rich, diverse world filled with exploration opportunities:
-
-- **Moog's Structures** provides brand new structures to discover
-- **YUNG's Better Structures** enhances familiar structures to be more engaging
-- **Explorify** adds additional explorable structures for more variety
-
-Together, they ensure that exploration remains exciting and rewarding throughout your entire Minecraft journey, from early game to late game, across all three dimensions.
 
 ---
 

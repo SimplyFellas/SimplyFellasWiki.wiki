@@ -10,7 +10,7 @@ SimplyFellas includes various mods that enhance your storage capabilities. These
 
 ## About
 
-There are several mods that add new storage capabilities such as Tom's Storage with an AE2-like storage network except made out of wood. There's also Functional Storage which adds various drawers to store items, including an ender drawer. Combined with sophisticated backpacks, advanced shulker boxes, and carry-on functionality, SimplyFellas provides a complete storage ecosystem.
+Storage mods include Tom's Simple Storage (AE2-like network), Functional Storage (drawers), Sophisticated Backpacks, and carry-on functionality.
 
 ---
 
@@ -29,7 +29,7 @@ For a complete overview of all guides, visit the [Guides Homepage](Guides-Homepa
 
 ### Tom's Simple Storage Mod
 
-This mod adds simple AE2-like storage terminals. The wireless terminals can be accessed at further distances according to beacon strength, with the best being powered by a level 4 beacon nearby. Create a centralized storage network that allows you to access all your items from anywhere!
+AE2-like storage terminals. Wireless terminals range increases with beacon strength (level 4 beacon = best range).
 
 <img src="Wiki/Storage/TomsSimpleStorage.png" alt="Tom's Simple Storage" class="inline-image">
 
@@ -39,7 +39,7 @@ This mod adds simple AE2-like storage terminals. The wireless terminals can be a
 
 ### Functional Storage
 
-Adds various drawers as well as drawer upgrades and other useful capabilities. Drawers provide efficient bulk storage for items, with visual displays showing item counts and easy access. Perfect for organizing your resources!
+Drawers for bulk storage with visual item counts. Includes upgrades and ender drawers.
 
 <img src="Wiki/Storage/FunctionalStorage.png" alt="Functional Storage" class="inline-image">
 
@@ -49,7 +49,7 @@ Adds various drawers as well as drawer upgrades and other useful capabilities. D
 
 ### Sophisticated Backpacks
 
-This mod adds various types of backpacks, as well as backpack upgrades. These are super useful for mining or holding items you want to access easily if you don't have a wireless terminal yet. These can also be used with magnet upgrades while placed down for mob farms. Upgrade your backpacks with filters, auto-pickup, and more!
+Backpacks with upgrades (filters, auto-pickup, magnet). Can be placed down for mob farms.
 
 <img src="Wiki/Storage/SophisticatedBackpacks.png" alt="Sophisticated Backpacks" class="inline-image">
 
@@ -59,7 +59,7 @@ This mod allows you to use sophisticated backpacks with various Create contrapti
 
 ### Advanced Shulkerboxes
 
-This mod allows you to right-click and instantly open a shulker box. You can crouch and right-click to place it normally. Makes shulker boxes much more convenient to use!
+Right-click to instantly open shulker boxes. Crouch + right-click to place normally.
 
 ---
 
@@ -67,7 +67,7 @@ This mod allows you to right-click and instantly open a shulker box. You can cro
 
 ### Carry On
 
-This mod allows you to pick up any storage block (such as chests) by crouching and right-clicking with both empty hands to pick it up. This also works on any mob and also your friends! Perfect for moving chests and storage around your base.
+Crouch + right-click with empty hands to pick up storage blocks, mobs, or players.
 
 <img src="Wiki/Storage/CarryOn.png" alt="Carry On" class="inline-image">
 
@@ -77,7 +77,7 @@ This mod allows you to crouch and press Q to throw anything you're holding. You 
 
 ### Trash Cans
 
-Adds trash cans which can be used to void items, liquids, and energy! Perfect for cleaning up unwanted items and managing factory waste streams.
+Void items, liquids, and energy.
 
 <img src="Wiki/Storage/TrashCans.png" alt="Trash Cans" class="inline-image">
 
@@ -91,9 +91,6 @@ This mod allows you to use the Create tanks with the Sophisticated Backpacks flu
 
 ---
 
-## Storage Strategy
-
-With Tom's Simple Storage for centralized access, Functional Storage drawers for bulk items, Sophisticated Backpacks for portable storage, and Advanced Shulkerboxes for quick access, you have all the storage solutions you need for any situation!
 
 ---
 

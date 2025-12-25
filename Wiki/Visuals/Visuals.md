@@ -10,52 +10,17 @@ SimplyFellas includes various mods that enhance your visual experience. From Iri
 
 ## About
 
-While this pack maintains the same vanilla world generation, we have worked hard to make your experience look no less than outstanding. We include everything from furniture to dynamic lighting, better grass, better UI elements, more effects, and so much more. The visual enhancements in SimplyFellas transform the game's appearance while maintaining the vanilla aesthetic.
+Visual enhancements including shaders, furniture, dynamic lighting, better grass, UI improvements, and effects.
 
 ---
 
 ## Getting Started with Visuals
 
-**Essential Visual Features:**
+**Shaders:** Iris Shaders included. Compatible with OptiFine shader packs. Install in `.minecraft/shaderpacks/`, enable in Video Settings → Shaders.
 
-**Shaders:**
-- Iris Shaders included for shader support
-- Compatible with OptiFine shader packs
-- Dramatically enhances visuals
-- See shader setup section below
+**Visual Enhancements:** BetterGrassify, Continuity/Fusion (connected textures), Falling Leaves, Distant Horizons.
 
-**Visual Enhancements:**
-- BetterGrassify for improved grass rendering
-- Continuity/Fusion for connected textures
-- Falling Leaves for atmospheric effects
-- Distant Horizons for extended view distance
-
-**Furniture:**
-- Macaw's Furniture for decorative items
-- Various furniture pieces available
-- See [Decorative Building Guide](Decorative-Building) for usage
-
-### Shader Setup Guide
-
-**Installing Shaders:**
-1. Download a shader pack (OptiFine-compatible)
-2. Place in `.minecraft/shaderpacks/` folder
-3. Press `ESC` → `Video Settings` → `Shaders`
-4. Select your shader pack
-5. Adjust settings as needed
-
-**Recommended Shader Packs:**
-- Complementary Shaders (pre-patched with Euphoria)
-- Other OptiFine-compatible shaders
-- Test performance with your system
-
-**Performance Tips:**
-- Shaders significantly impact FPS
-- Start with lighter shader packs
-- Adjust shader settings for balance
-- Disable if experiencing low FPS
-
-For building and decoration guides, see the [Decorative Building Guide](Decorative-Building).
+**Furniture:** Macaw's Furniture. See [Decorative Building Guide](Decorative-Building).
 
 ---
 
@@ -105,17 +70,9 @@ This mod expands your view distance beyond the vanilla render distance and allow
 
 ## Entity & Model Enhancements
 
-### Entity Model Features
+**Entity Model/Texture Features** - OptiFine custom entity support.
 
-Support for OptiFine Custom Entity Models. Allows custom model packs to modify entity appearances.
-
-### Entity Texture Features
-
-Support for OptiFine custom, emissive, and varied mobs. Adds support for custom entity textures, glowing mobs, and mob variations.
-
-### NotEnoughAnimations
-
-This mod adds various third-person animations. Enhances character animations to make movement look more natural and dynamic.
+**NotEnoughAnimations** - Third-person animations.
 
 <img src="Wiki/Visuals/NotEnoughAnimations.png" alt="Not Enough Animations" class="inline-image">
 
@@ -123,47 +80,28 @@ This mod adds various third-person animations. Enhances character animations to 
 
 ## Lighting & Effects
 
-### LambDynamicLights
+**LambDynamicLights** - Dynamic lighting from held items.
 
-Adds dynamic lights such as when using an offhand torch. Your held light sources will actually illuminate the area around you, making torch placement less necessary!
-
-### VisualityReforged
-
-This mod adds various visual effects such as light particles. Enhances the visual atmosphere with particle effects and ambient details.
+**VisualityReforged** - Visual particle effects.
 
 ---
 
 ## UI & Interface
 
-### FancyMenu
+**FancyMenu** - Customized main menu.
 
-This mod adds a customized main menu to the modpack! Enjoy a beautiful, customized main menu that reflects the SimplyFellas aesthetic.
+**DrippyLoadingScreen** - Customized loading screens.
 
-### DrippyLoadingScreen
-
-This mod adds a customized loading screen to the modpack! Experience smooth, themed loading screens.
-
-### DrippyEarlyLoadingModule
-
-This mod adds a customized early loading screen to the modpack! Provides themed loading experience from the very start.
-
-### Item Borders
-
-This mod adds item borders around rare items. Easily identify valuable or rare items with distinctive borders.
+**Item Borders** - Borders around rare items.
 
 ---
 
 ## Furniture & Decoration
 
-### Macaw's Furniture
-
-This mod adds various furniture blocks to your world for decoration. Build cozy homes with chairs, tables, sofas, and more furniture pieces!
+**Macaw's Furniture** - Furniture blocks for decoration.
 
 ---
 
-## Visual Showcase
-
-The visual enhancements in SimplyFellas work together to create a stunning visual experience. From shader support to particle effects, every aspect of the game's visuals has been enhanced while maintaining performance.
 
 <img src="Wiki/Visuals/CherryForest.png" alt="Cherry Forest" class="inline-image">
 <img src="Wiki/Visuals/EndCity.png" alt="End City" class="inline-image">

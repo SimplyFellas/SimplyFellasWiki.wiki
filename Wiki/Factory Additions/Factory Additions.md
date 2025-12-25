@@ -10,38 +10,19 @@ There are several factory additions to SimplyFellas that are designed to help br
 
 ## About
 
-The following mods further enhance the modpack by adding alloy forging, computers, spawner management, more blocks, construction tools, management wands, and fun tools. These additions complement the Create ecosystem and provide additional automation and building capabilities beyond what Create offers alone.
+Additional automation tools, computers, and building utilities that complement Create.
 
 ---
 
 ## Getting Started with Factory Additions
 
-**Essential Mods to Learn:**
+**Essential Mods:**
+- **Alloy Forgery** - Early-game ore duplication
+- **ComputerCraft** - Programmable computers/turtles (Lua)
+- **Modular Routers** - Item routing system
+- **Rechiseled** - Decorative block variants
 
-**Alloy Forgery:**
-- Early-game ore duplication method
-- Basic alloy forging setup
-- Useful for increasing resource yields
-
-**ComputerCraft (CC: Tweaked):**
-- Programmable computers and turtles
-- Lua programming language
-- Advanced automation through code
-- See [Advanced Mechanics Guide](Advanced-Mechanics) for programming basics
-
-**Modular Routers:**
-- Powerful item routing system
-- Flexible automation tool
-- Works great with Create
-- See [Transportation & Logistics Guide](Transportation-&-Logistics) for routing guides
-
-**Rechiseled:**
-- Decorative block variants
-- Chisel tool for customization
-- Great for building
-- See [Decorative Building Guide](Decorative-Building) for usage
-
-For complete guides on these systems, visit the [Guides Homepage](Guides-Homepage).
+See guides for detailed usage.
 
 ---
 
@@ -49,17 +30,17 @@ For complete guides on these systems, visit the [Guides Homepage](Guides-Homepag
 
 ### Alloy Forgery
 
-Adds different variations of alloy forges that allow you to achieve basic ore duplication. This provides an early-game method for increasing your ore yields through alloy smelting.
+Alloy forges for early-game ore duplication.
 
 <img src="Wiki/Factory Additions/Alloy Forging.png" alt="Alloy Forgery" class="inline-image">
 
 ### Modular Routers
 
-Adds item routers which can pull, send, place, break, drop, absorb, fling, sort, void, interact, and more with any item. These powerful automation blocks can perform complex item routing and manipulation tasks, making them essential for advanced factory setups.
+Item routers for pulling, sending, placing, breaking, sorting, and more.
 
 ### Apothic Spawners
 
-Allows you to pick up spawners with silk touch, adds a new enchantment to drop mob eggs, and allows changing spawner types with mob eggs as well as enhancing spawners with other items. Perfect for creating custom mob farms!
+Pick up spawners with silk touch, change spawner types with mob eggs, enhance spawners.
 
 ---
 
@@ -67,7 +48,7 @@ Allows you to pick up spawners with silk touch, adds a new enchantment to drop m
 
 ### CC: Tweaked (ComputerCraft)
 
-ComputerCraft is a mod that adds various computers and blocks such as turtles that can be programmed in Lua. Build automated systems using code, create programmable robots, and automate complex tasks through programming.
+Programmable computers and turtles using Lua. Code-based automation.
 
 <img src="Wiki/Factory Additions/ComputerCraft.png" alt="ComputerCraft" class="inline-image">
 
@@ -77,13 +58,13 @@ ComputerCraft is a mod that adds various computers and blocks such as turtles th
 
 ### Rechiseled & Rechiseled: Create
 
-Adds chisels that you can use to chisel a variety of blocks into many different decorative options. Rechiseled: Create integrates the rechiseled mod into the Create blocks for even more decorative options. Perfect for adding detail and variety to your builds!
+Chisels for creating decorative block variants. Create integration available.
 
 <img src="Wiki/Factory Additions/Rechiseled.png" alt="Rechiseled" class="inline-image">
 
 ### Construction Wands: Revived
 
-Adds construction wands you can use to place walls of blocks easily. Great for quickly building structures and large walls without placing blocks one by one.
+Wands for placing walls of blocks quickly.
 
 ---
 
@@ -91,17 +72,17 @@ Adds construction wands you can use to place walls of blocks easily. Great for q
 
 ### Pipe Connector
 
-A craftable utility tool that places pipes from any mod given a starting and ending point. Automatically connects pipes between two points, making pipe installation much easier!
+Tool that automatically places pipes between two points.
 
 ### Villagers' Wand
 
-A utility wand that you can use to manage villagers such as resetting their profession, having them follow you, or freezing them in place. Essential for villager trading setups!
+Manage villagers - reset profession, make follow, freeze in place.
 
 <img src="Wiki/Factory Additions/VillagersWand.png" alt="Villagers Wand" class="inline-image">
 
 ### Zipline
 
-A tool like the Satisfactory zipline that allows you to zip around on your electricity wires. Provides fast transportation across your factory!
+Travel on electricity wires (like Satisfactory).
 
 <img src="Wiki/Factory Additions/Zipline.png" alt="Zipline" class="inline-image">
 
