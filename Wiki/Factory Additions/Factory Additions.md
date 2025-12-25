@@ -14,6 +14,37 @@ The following mods further enhance the modpack by adding alloy forging, computer
 
 ---
 
+## Getting Started with Factory Additions
+
+**Essential Mods to Learn:**
+
+**Alloy Forgery:**
+- Early-game ore duplication method
+- Basic alloy forging setup
+- Useful for increasing resource yields
+
+**ComputerCraft (CC: Tweaked):**
+- Programmable computers and turtles
+- Lua programming language
+- Advanced automation through code
+- See [Advanced Mechanics Guide](../Guides/Advanced-Mechanics) for programming basics
+
+**Modular Routers:**
+- Powerful item routing system
+- Flexible automation tool
+- Works great with Create
+- See [Transportation & Logistics Guide](../Guides/Transportation-&-Logistics) for routing guides
+
+**Rechiseled:**
+- Decorative block variants
+- Chisel tool for customization
+- Great for building
+- See [Decorative Building Guide](../Guides/Decorative-Building) for usage
+
+For complete guides on these systems, visit the [Guides Homepage](../Guides/Guides Homepage).
+
+---
+
 ## Automation & Processing
 
 ### Alloy Forgery

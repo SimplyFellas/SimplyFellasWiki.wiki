@@ -14,6 +14,51 @@ While this pack maintains the same vanilla world generation, we have worked hard
 
 ---
 
+## Getting Started with Visuals
+
+**Essential Visual Features:**
+
+**Shaders:**
+- Iris Shaders included for shader support
+- Compatible with OptiFine shader packs
+- Dramatically enhances visuals
+- See shader setup section below
+
+**Visual Enhancements:**
+- BetterGrassify for improved grass rendering
+- Continuity/Fusion for connected textures
+- Falling Leaves for atmospheric effects
+- Distant Horizons for extended view distance
+
+**Furniture:**
+- Macaw's Furniture for decorative items
+- Various furniture pieces available
+- See [Decorative Building Guide](../Guides/Decorative-Building) for usage
+
+### Shader Setup Guide
+
+**Installing Shaders:**
+1. Download a shader pack (OptiFine-compatible)
+2. Place in `.minecraft/shaderpacks/` folder
+3. Press `ESC` → `Video Settings` → `Shaders`
+4. Select your shader pack
+5. Adjust settings as needed
+
+**Recommended Shader Packs:**
+- Complementary Shaders (pre-patched with Euphoria)
+- Other OptiFine-compatible shaders
+- Test performance with your system
+
+**Performance Tips:**
+- Shaders significantly impact FPS
+- Start with lighter shader packs
+- Adjust shader settings for balance
+- Disable if experiencing low FPS
+
+For building and decoration guides, see the [Decorative Building Guide](../Guides/Decorative-Building).
+
+---
+
 ## Shaders & Graphics
 
 ### Iris Shaders

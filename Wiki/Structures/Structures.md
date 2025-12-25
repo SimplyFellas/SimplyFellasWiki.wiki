@@ -14,6 +14,67 @@ Structure generation in SimplyFellas is enhanced through a comprehensive collect
 
 ---
 
+## Getting Started with Structures
+
+New to structure exploration? Check out these guides:
+
+- **[Exploration & Structures Guide](../Guides/Exploration-&-Structures)** - Complete guide to finding structures, exploration strategies, and loot priorities
+- **[Getting Started Guide](../Guides/Getting-Started)** - Learn the basics of SimplyFellas
+
+For a complete overview of all guides, visit the [Guides Homepage](../Guides/Guides Homepage).
+
+---
+
+## Structure Location Guide
+
+### Finding Structures
+
+**Overworld Structures:**
+- **Enhanced Vanilla Structures**: Use JourneyMap to locate enhanced dungeons, mineshafts, strongholds, and temples
+- **Moog's Structures**: 130+ new structures scattered throughout the Overworld
+- **Explorify Structures**: Additional explorable structures in various biomes
+- **YUNG's Structures**: Enhanced versions of familiar structures
+
+**Nether Structures:**
+- **Enhanced Fortresses**: Larger, more complex Nether fortresses
+- **Moog's Nether Structures**: New structures including graveyards, altars, and mansions
+- Explore Nether biomes thoroughly to find new structures
+
+**End Structures:**
+- **Enhanced End Cities**: Improved End city generation
+- **Moog's End Structures**: New End structures including pirate ships
+- Explore outer End islands for new discoveries
+
+### Exploration Tips
+
+**Using JourneyMap:**
+- Press `J` to open full map
+- Look for structure markers on the map
+- Set waypoints at discovered structures
+- Use minimap for navigation while exploring
+
+**Efficient Exploration:**
+- Use elytra for fast travel between structures
+- Bring adequate supplies (food, tools, weapons)
+- Mark important structure locations
+- Organize exploration routes
+
+### Loot Priorities
+
+**High-Value Loot:**
+- Enchanted books from dungeons and temples
+- Rare materials from structure chests
+- Structure-specific unique items
+- Valuable resources for progression
+
+**Structure-Specific Rewards:**
+- Each structure type has unique loot tables
+- Enhanced structures often have better loot
+- New structures may have exclusive items
+- Check all chests thoroughly
+
+---
+
 ## Moog's Structures
 
 Moog's Structures is a bundle of structure-based world generation mods that adds various Minecraft-flavored structures to your world! These mods introduce entirely new structures that fit seamlessly into the vanilla aesthetic, providing fresh exploration opportunities and adventures.

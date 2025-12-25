@@ -14,6 +14,53 @@ There are several mods that reduce memory usage such as FerriteCore, Fix GPU Mem
 
 ---
 
+## Performance Tuning Guide
+
+### Optimizing Your Game
+
+**Memory Optimization:**
+- Allocate 6-8GB RAM minimum (8-10GB recommended)
+- Don't allocate more than 75% of total system RAM
+- Close unnecessary background applications
+- Use optimization mods (already included)
+
+**Rendering Optimization:**
+- Adjust render distance (8-12 chunks recommended)
+- Lower entity render distance if needed
+- Disable shaders if experiencing low FPS
+- Use Sodium settings to optimize further
+
+**Chunk Loading:**
+- C2ME optimizes chunk generation automatically
+- Smooth Chunk Save reduces lag spikes
+- Chunk Sending optimizes multiplayer performance
+- These work automatically - no configuration needed
+
+### Troubleshooting Performance
+
+**Low FPS:**
+1. Reduce render distance
+2. Disable shaders temporarily
+3. Lower entity render distance
+4. Check if optimization mods are active
+5. Update graphics drivers
+
+**Memory Issues:**
+1. Increase RAM allocation
+2. Close background programs
+3. Reduce render distance
+4. Check for memory leaks (Fix GPU Memory Leak should help)
+
+**Lag Spikes:**
+1. Smooth Chunk Save should help automatically
+2. Reduce render distance
+3. Limit active Create contraptions
+4. Check server performance (if multiplayer)
+
+For installation and system requirements, see the [Wiki Homepage](../Wiki Homepage).
+
+---
+
 ## Rendering Optimizations
 
 ### Sodium

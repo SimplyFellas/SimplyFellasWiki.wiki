@@ -14,6 +14,26 @@ This modpack includes various useful mods such as Butchercraft and Tide, which p
 
 ---
 
+## Getting Started with Creatures
+
+New to the creature mods? Here's what you need to know:
+
+**Essential Information:**
+- Many new creatures spawn naturally in the world
+- Some creatures can be tamed or interacted with
+- Creature mods add new food sources and farming methods
+- Exploration will reveal new creatures in different biomes
+
+**Quick Tips:**
+- Explore different biomes to find new creatures
+- Use JEI to learn about creature drops and uses
+- Some creatures can be tamed for pets or farming
+- Check creature tooltips with Jade for information
+
+For detailed creature information and farming guides, see the [Food & Cooking Guide](../Guides/Food-&-Cooking) for food-related creatures.
+
+---
+
 ## New Creatures
 
 ### Critters and Companions
