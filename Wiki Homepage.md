@@ -73,7 +73,6 @@ Shaders, visual effects, furniture, and aesthetic enhancements
 * **Modpack Version**: 1.3.4
 * **Modloader**: NeoForge
 * **Mod Count**: ~200 mods
-* **Wiki Last Updated**: 12/24/2025
 
 ---
 
