@@ -381,7 +381,7 @@ See [Advanced Mechanics](Advanced-Mechanics) for next steps.
 
 This guide provides a comprehensive introduction to Create automation basics. It covers power generation, simple machines, basic contraptions, and first automation projects.
 
-**Last Updated**: Guide is current as of modpack version 1.3.4
+**Last Updated**: Guide is current as of modpack version 1.3.5
 
 </div>
 

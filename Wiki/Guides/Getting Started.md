@@ -400,7 +400,7 @@ Now that you've learned the basics:
 
 This guide provides a comprehensive introduction to SimplyFellas for new players. It covers essential first steps, key mods to learn, base setup, and navigation to other resources.
 
-**Last Updated**: Guide is current as of modpack version 1.3.4
+**Last Updated**: Guide is current as of modpack version 1.3.5
 
 </div>
 

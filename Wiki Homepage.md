@@ -313,7 +313,7 @@ If you continue to experience issues:
 <img src="Banners/VersionBanner.png" alt="Version" class="banner-image">
 
 * **Minecraft Version**: 1.21.1
-* **Modpack Version**: 1.3.4
+* **Modpack Version**: 1.3.5
 * **Modloader**: NeoForge
 * **Mod Count**: ~200 mods
 
