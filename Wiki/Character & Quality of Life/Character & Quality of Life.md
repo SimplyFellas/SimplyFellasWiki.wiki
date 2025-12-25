@@ -614,15 +614,15 @@ Keeps automatic backups of your world, protecting against data loss.
 
 - Check mod documentation on CurseForge
 - Visit SimplyFellas Discord/Forums
-- Check [Getting Started Guide](Guides/Getting-Started)
+- Check [Getting Started Guide](Getting-Started)
 - Browse other wiki sections for related information
 
 ---
 
 ## Related Guides
 
-- **[Getting Started Guide](Guides/Getting-Started)** - Learn the basics of SimplyFellas
-- **[Basic Automation Guide](Guides/Basic-Automation)** - Start with Create automation
+- **[Getting Started Guide](Getting-Started)** - Learn the basics of SimplyFellas
+- **[Basic Automation Guide](Basic-Automation)** - Start with Create automation
 - **[Storage Guide](Storage)** - Learn about storage systems
 - **[Wiki Homepage](Wiki-Homepage)** - Return to main wiki
 

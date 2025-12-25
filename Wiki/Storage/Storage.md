@@ -18,10 +18,10 @@ There are several mods that add new storage capabilities such as Tom's Storage w
 
 New to storage systems? Check out these guides:
 
-- **[Storage & Organization Guide](../Guides/Storage-&-Organization)** - Complete guide to storage solutions, networks, and organization strategies
-- **[Getting Started Guide](../Guides/Getting-Started)** - Learn the basics of SimplyFellas
+- **[Storage & Organization Guide](Storage-&-Organization)** - Complete guide to storage solutions, networks, and organization strategies
+- **[Getting Started Guide](Getting-Started)** - Learn the basics of SimplyFellas
 
-For a complete overview of all guides, visit the [Guides Homepage](../Guides/Guides Homepage).
+For a complete overview of all guides, visit the [Guides Homepage](Guides Homepage).
 
 ---
 

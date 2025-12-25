@@ -33,7 +33,7 @@ While this pack maintains the same vanilla world generation, we have worked hard
 **Furniture:**
 - Macaw's Furniture for decorative items
 - Various furniture pieces available
-- See [Decorative Building Guide](../Guides/Decorative-Building) for usage
+- See [Decorative Building Guide](Decorative-Building) for usage
 
 ### Shader Setup Guide
 
@@ -55,7 +55,7 @@ While this pack maintains the same vanilla world generation, we have worked hard
 - Adjust shader settings for balance
 - Disable if experiencing low FPS
 
-For building and decoration guides, see the [Decorative Building Guide](../Guides/Decorative-Building).
+For building and decoration guides, see the [Decorative Building Guide](Decorative-Building).
 
 ---
 

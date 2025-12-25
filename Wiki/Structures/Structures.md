@@ -18,10 +18,10 @@ Structure generation in SimplyFellas is enhanced through a comprehensive collect
 
 New to structure exploration? Check out these guides:
 
-- **[Exploration & Structures Guide](../Guides/Exploration-&-Structures)** - Complete guide to finding structures, exploration strategies, and loot priorities
-- **[Getting Started Guide](../Guides/Getting-Started)** - Learn the basics of SimplyFellas
+- **[Exploration & Structures Guide](Exploration-&-Structures)** - Complete guide to finding structures, exploration strategies, and loot priorities
+- **[Getting Started Guide](Getting-Started)** - Learn the basics of SimplyFellas
 
-For a complete overview of all guides, visit the [Guides Homepage](../Guides/Guides Homepage).
+For a complete overview of all guides, visit the [Guides Homepage](Guides Homepage).
 
 ---
 

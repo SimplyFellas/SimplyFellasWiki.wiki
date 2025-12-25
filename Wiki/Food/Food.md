@@ -18,10 +18,10 @@ There are tons of mods that add different foods like Farmer's Delight, Extra Del
 
 New to the food system? Check out these guides:
 
-- **[Food & Cooking Guide](../Guides/Food-&-Cooking)** - Complete guide to cooking, automation, and food production
-- **[Basic Automation Guide](../Guides/Basic-Automation)** - Learn how to automate food production with Create
+- **[Food & Cooking Guide](Food-&-Cooking)** - Complete guide to cooking, automation, and food production
+- **[Basic Automation Guide](Basic-Automation)** - Learn how to automate food production with Create
 
-For a complete overview of all guides, visit the [Guides Homepage](../Guides/Guides Homepage).
+For a complete overview of all guides, visit the [Guides Homepage](Guides Homepage).
 
 ---
 

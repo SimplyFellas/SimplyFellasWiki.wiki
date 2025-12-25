@@ -323,7 +323,7 @@ Each accessory slot has specific item compatibility:
 
 ## Related Guides
 
-- **[Getting Started Guide](Guides/Getting-Started)** - Learn the basics of SimplyFellas
+- **[Getting Started Guide](Getting-Started)** - Learn the basics of SimplyFellas
 - **[Create Guide](Create)** - Master Create automation and tools
 - **[Storage Guide](Storage)** - Learn about backpacks and storage systems
 - **[Character & Quality of Life](Character-&-Quality-of-Life)** - Discover more QoL features

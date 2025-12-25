@@ -30,7 +30,7 @@ New to the creature mods? Here's what you need to know:
 - Some creatures can be tamed for pets or farming
 - Check creature tooltips with Jade for information
 
-For detailed creature information and farming guides, see the [Food & Cooking Guide](../Guides/Food-&-Cooking) for food-related creatures.
+For detailed creature information and farming guides, see the [Food & Cooking Guide](Food-&-Cooking) for food-related creatures.
 
 ---
 

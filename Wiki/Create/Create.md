@@ -20,12 +20,12 @@ The modpack includes over 30 Create-related mods covering automation, decoration
 
 New to Create? Check out these guides:
 
-- **[Basic Automation Guide](../Guides/Basic-Automation)** - Learn Create basics, power generation, and first automation projects
-- **[Advanced Mechanics Guide](../Guides/Advanced-Mechanics)** - Master complex contraptions, trains, and advanced systems
-- **[Power Generation & Management Guide](../Guides/Power-Generation-&-Management)** - Complete power systems guide
-- **[Transportation & Logistics Guide](../Guides/Transportation-&-Logistics)** - Train networks and logistics
+- **[Basic Automation Guide](Basic-Automation)** - Learn Create basics, power generation, and first automation projects
+- **[Advanced Mechanics Guide](Advanced-Mechanics)** - Master complex contraptions, trains, and advanced systems
+- **[Power Generation & Management Guide](Power-Generation-&-Management)** - Complete power systems guide
+- **[Transportation & Logistics Guide](Transportation-&-Logistics)** - Train networks and logistics
 
-For a complete overview of all guides, visit the [Guides Homepage](../Guides/Guides Homepage).
+For a complete overview of all guides, visit the [Guides Homepage](Guides Homepage).
 
 ---
 

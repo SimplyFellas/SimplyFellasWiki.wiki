@@ -1,8 +1,8 @@
 <link rel="stylesheet" href="../../Styles/Stylesheet.css">
 
 <div class="wiki-content">
-
-<a href="../Wiki Homepage" class="nav-back">← Back to Wiki Home</a>
+S
+<a href="Wiki Homepage" class="nav-back">← Back to Wiki Home</a>
 
 # SimplyFellas Guides
 

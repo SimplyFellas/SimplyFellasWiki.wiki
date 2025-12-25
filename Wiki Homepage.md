@@ -57,6 +57,50 @@ Storage networks, drawers, backpacks, and item management
 ### [Visuals](Visuals)
 Shaders, visual effects, furniture, and aesthetic enhancements
 
+## Guides Section
+
+SimplyFellas includes comprehensive guides to help you master every aspect of the modpack:
+
+### [Getting Started](Getting-Started)
+Your first steps in SimplyFellas - essential mods, basic setup, and navigation
+
+### [Basic Automation](Basic-Automation)
+Introduction to Create automation - power generation, simple contraptions, and first projects
+
+### [Advanced Mechanics](Advanced-Mechanics)
+Complex systems - train networks, advanced power, ComputerCraft, and more
+
+### [Exploration & Structures](Exploration-&-Structures)
+Structure guides, exploration tips, and dimension-specific information
+
+### [Food & Cooking](Food-&-Cooking)
+Complete food system guide - cooking, automation, and nutrition
+
+### [Storage & Organization](Storage-&-Organization)
+Storage solutions - networks, drawers, backpacks, and organization strategies
+
+### [Power Generation & Management](Power-Generation-&-Management)
+Power systems guide - rotational power, steam engines, diesel, and electricity
+
+### [Transportation & Logistics](Transportation-&-Logistics)
+Transportation networks - trains, hypertubes, item routing, and logistics
+
+### [Decorative Building](Decorative-Building)
+Building and decoration - materials, blocks, furniture, and visual enhancements
+
+For detailed information about specific mods, browse the wiki categories above.
+
+---
+
+## Quick Start Guide
+
+New to SimplyFellas? Here's where to begin:
+
+1. **Read the [Getting Started Guide](Getting-Started)** - Essential first steps and modpack overview
+2. **Explore [Basic Automation](Basic-Automation)** - Learn Create basics and your first automations
+3. **Check [Character & Quality of Life](Character-&-Quality-of-Life)** - Discover helpful QoL features
+4. **Browse the [Guides Section](Guides Homepage)** - Comprehensive guides for all aspects of the modpack
+
 ---
 
 <img src="Banners/GettingStartedBanner.png" alt="Getting Started" class="banner-image">
@@ -261,52 +305,6 @@ If you continue to experience issues:
    - Java version
    - Error logs (found in launcher logs folder)
    - Steps to reproduce the issue
-
----
-
-## Quick Start Guide
-
-New to SimplyFellas? Here's where to begin:
-
-1. **Read the [Getting Started Guide](Guides/Getting-Started)** - Essential first steps and modpack overview
-2. **Explore [Basic Automation](Guides/Basic-Automation)** - Learn Create basics and your first automations
-3. **Check [Character & Quality of Life](Character-&-Quality-of-Life)** - Discover helpful QoL features
-4. **Browse the [Guides Section](Guides)** - Comprehensive guides for all aspects of the modpack
-
----
-
-## Guides Section
-
-SimplyFellas includes comprehensive guides to help you master every aspect of the modpack:
-
-### [Getting Started](Guides/Getting-Started)
-Your first steps in SimplyFellas - essential mods, basic setup, and navigation
-
-### [Basic Automation](Guides/Basic-Automation)
-Introduction to Create automation - power generation, simple contraptions, and first projects
-
-### [Advanced Mechanics](Guides/Advanced-Mechanics)
-Complex systems - train networks, advanced power, ComputerCraft, and more
-
-### [Exploration & Structures](Guides/Exploration-&-Structures)
-Structure guides, exploration tips, and dimension-specific information
-
-### [Food & Cooking](Guides/Food-&-Cooking)
-Complete food system guide - cooking, automation, and nutrition
-
-### [Storage & Organization](Guides/Storage-&-Organization)
-Storage solutions - networks, drawers, backpacks, and organization strategies
-
-### [Power Generation & Management](Guides/Power-Generation-&-Management)
-Power systems guide - rotational power, steam engines, diesel, and electricity
-
-### [Transportation & Logistics](Guides/Transportation-&-Logistics)
-Transportation networks - trains, hypertubes, item routing, and logistics
-
-### [Decorative Building](Guides/Decorative-Building)
-Building and decoration - materials, blocks, furniture, and visual enhancements
-
-For detailed information about specific mods, browse the wiki categories above.
 
 ---
 
