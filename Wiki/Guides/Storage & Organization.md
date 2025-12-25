@@ -240,7 +240,7 @@ After setting up storage:
 - **[Getting Started](Getting-Started)** - Basic setup
 - **[Basic Automation](Basic-Automation)** - Automation basics
 - **[Storage Guide](Storage)** - Detailed storage mod information
-- **[Guides Homepage](Guides Homepage)** - All guides
+- **[Guides Homepage](Guides-Homepage)** - All guides
 
 ---
 

@@ -234,7 +234,7 @@ After mastering building:
 - **[Getting Started](Getting-Started)** - Basic setup
 - **[Visuals Guide](Visuals)** - Visual enhancements
 - **[Create Guide](Create)** - Create information
-- **[Guides Homepage](Guides Homepage)** - All guides
+- **[Guides Homepage](Guides-Homepage)** - All guides
 
 ---
 

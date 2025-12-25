@@ -204,7 +204,7 @@ After mastering food systems:
 - **[Basic Automation](Basic-Automation)** - Automation basics
 - **[Advanced Mechanics](Advanced-Mechanics)** - Complex systems
 - **[Food Guide](Food)** - Detailed food mod information
-- **[Guides Homepage](Guides Homepage)** - All guides
+- **[Guides Homepage](Guides-Homepage)** - All guides
 
 ---
 

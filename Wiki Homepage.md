@@ -99,7 +99,7 @@ New to SimplyFellas? Here's where to begin:
 1. **Read the [Getting Started Guide](Getting-Started)** - Essential first steps and modpack overview
 2. **Explore [Basic Automation](Basic-Automation)** - Learn Create basics and your first automations
 3. **Check [Character & Quality of Life](Character-&-Quality-of-Life)** - Discover helpful QoL features
-4. **Browse the [Guides Section](Guides Homepage)** - Comprehensive guides for all aspects of the modpack
+4. **Browse the [Guides Section](Guides-Homepage)** - Comprehensive guides for all aspects of the modpack
 
 ---
 

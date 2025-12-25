@@ -25,7 +25,7 @@ New to Create? Check out these guides:
 - **[Power Generation & Management Guide](Power-Generation-&-Management)** - Complete power systems guide
 - **[Transportation & Logistics Guide](Transportation-&-Logistics)** - Train networks and logistics
 
-For a complete overview of all guides, visit the [Guides Homepage](Guides Homepage).
+For a complete overview of all guides, visit the [Guides Homepage](Guides-Homepage).
 
 ---
 

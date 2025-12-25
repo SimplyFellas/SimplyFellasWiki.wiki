@@ -19,7 +19,7 @@ SimplyFellas is a carefully curated modpack that combines Create automation with
 ## Prerequisites
 
 Before starting, ensure you have:
-- Successfully installed SimplyFellas (see [Wiki Homepage](Wiki Homepage) for installation)
+- Successfully installed SimplyFellas (see [Wiki Homepage](Wiki-Homepage) for installation)
 - Allocated at least 6-8GB of RAM
 - Familiarity with basic Minecraft mechanics
 - A new world created or an existing world to play in
@@ -383,8 +383,8 @@ Now that you've learned the basics:
 
 - **[Basic Automation](Basic-Automation)** - Your next step
 - **[Storage & Organization](Storage-&-Organization)** - Get organized
-- **[Guides Homepage](Guides Homepage)** - All guides
-- **[Wiki Homepage](Wiki Homepage)** - Main wiki
+- **[Guides Homepage](Guides-Homepage)** - All guides
+- **[Wiki Homepage](Wiki-Homepage)** - Main wiki
 
 ---
 

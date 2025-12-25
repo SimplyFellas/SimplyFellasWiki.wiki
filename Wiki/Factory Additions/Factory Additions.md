@@ -41,7 +41,7 @@ The following mods further enhance the modpack by adding alloy forging, computer
 - Great for building
 - See [Decorative Building Guide](Decorative-Building) for usage
 
-For complete guides on these systems, visit the [Guides Homepage](Guides Homepage).
+For complete guides on these systems, visit the [Guides Homepage](Guides-Homepage).
 
 ---
 

@@ -21,7 +21,7 @@ New to storage systems? Check out these guides:
 - **[Storage & Organization Guide](Storage-&-Organization)** - Complete guide to storage solutions, networks, and organization strategies
 - **[Getting Started Guide](Getting-Started)** - Learn the basics of SimplyFellas
 
-For a complete overview of all guides, visit the [Guides Homepage](Guides Homepage).
+For a complete overview of all guides, visit the [Guides Homepage](Guides-Homepage).
 
 ---
 

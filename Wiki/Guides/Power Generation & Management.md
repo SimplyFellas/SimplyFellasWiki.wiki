@@ -230,7 +230,7 @@ After mastering power systems:
 - **[Basic Automation](Basic-Automation)** - Power basics
 - **[Advanced Mechanics](Advanced-Mechanics)** - Complex systems
 - **[Create Guide](Create)** - Complete Create information
-- **[Guides Homepage](Guides Homepage)** - All guides
+- **[Guides Homepage](Guides-Homepage)** - All guides
 
 ---
 

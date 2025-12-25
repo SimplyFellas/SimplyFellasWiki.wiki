@@ -206,7 +206,7 @@ After mastering transportation:
 - **[Basic Automation](Basic-Automation)** - Automation basics
 - **[Advanced Mechanics](Advanced-Mechanics)** - Complex systems
 - **[Storage & Organization](Storage-&-Organization)** - Storage integration
-- **[Guides Homepage](Guides Homepage)** - All guides
+- **[Guides Homepage](Guides-Homepage)** - All guides
 
 ---
 

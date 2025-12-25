@@ -283,7 +283,7 @@ After exploring structures:
 - **[Getting Started](Getting-Started)** - Basic setup
 - **[Storage & Organization](Storage-&-Organization)** - Organize loot
 - **[Structures Guide](Structures)** - Detailed structure information
-- **[Guides Homepage](Guides Homepage)** - All guides
+- **[Guides Homepage](Guides-Homepage)** - All guides
 
 ---
 

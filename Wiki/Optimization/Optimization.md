@@ -57,7 +57,7 @@ There are several mods that reduce memory usage such as FerriteCore, Fix GPU Mem
 3. Limit active Create contraptions
 4. Check server performance (if multiplayer)
 
-For installation and system requirements, see the [Wiki Homepage](Wiki Homepage).
+For installation and system requirements, see the [Wiki Homepage](Wiki-Homepage).
 
 ---
 
