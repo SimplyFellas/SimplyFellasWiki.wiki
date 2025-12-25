@@ -57,6 +57,8 @@ Storage networks, drawers, backpacks, and item management
 ### [Visuals](Visuals)
 Shaders, visual effects, furniture, and aesthetic enhancements
 
+---
+
 ## Guides Section
 
 SimplyFellas includes comprehensive guides to help you master every aspect of the modpack:
