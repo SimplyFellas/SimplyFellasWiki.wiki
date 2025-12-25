@@ -94,6 +94,8 @@ For detailed information about specific mods, browse the wiki categories above.
 
 ---
 
+<img src="Banners/GettingStartedBanner.png" alt="Getting Started" class="banner-image">
+
 ## Quick Start Guide
 
 New to SimplyFellas? Here's where to begin:
@@ -104,8 +106,6 @@ New to SimplyFellas? Here's where to begin:
 4. **Browse the [Guides Section](Guides-Homepage)** - Comprehensive guides for all aspects of the modpack
 
 ---
-
-<img src="Banners/GettingStartedBanner.png" alt="Getting Started" class="banner-image">
 
 ## Installation Guide
 
