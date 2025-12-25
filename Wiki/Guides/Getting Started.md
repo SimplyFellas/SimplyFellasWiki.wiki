@@ -1,4 +1,4 @@
-<link rel="stylesheet" href="../../Styles/Stylesheet.css">
+<link rel="stylesheet" href="Styles/Stylesheet.css">
 
 <div class="wiki-content">
 
@@ -19,7 +19,7 @@ SimplyFellas is a carefully curated modpack that combines Create automation with
 ## Prerequisites
 
 Before starting, ensure you have:
-- Successfully installed SimplyFellas (see [Wiki Homepage](../Wiki Homepage) for installation)
+- Successfully installed SimplyFellas (see [Wiki Homepage](Wiki Homepage) for installation)
 - Allocated at least 6-8GB of RAM
 - Familiarity with basic Minecraft mechanics
 - A new world created or an existing world to play in
@@ -133,7 +133,7 @@ Before starting, ensure you have:
 **Accessories/Curios:**
 - Additional equipment slots
 - Equip elytra without removing chestplate
-- See [Accessories](../Accessories/Accessories) page
+- See [Accessories](Accessories) page
 - Very useful for gameplay
 
 ### Priority 3: Learn as Needed
@@ -289,15 +289,15 @@ Before starting, ensure you have:
 ### Wiki Sections
 
 **Mod Information:**
-- **[Create](../Create/Create)** - Complete Create mod guide
-- **[Character & Quality of Life](../Character-&-Quality-of-Life/Character-&-Quality-of-Life)** - All QoL mods
-- **[Storage](../Storage/Storage)** - Storage mod details
-- **[Food](../Food/Food)** - Food mod information
+- **[Create](Create)** - Complete Create mod guide
+- **[Character & Quality of Life](Character-&-Quality-of-Life)** - All QoL mods
+- **[Storage](Storage)** - Storage mod details
+- **[Food](Food)** - Food mod information
 
 **Content:**
-- **[Structures](../Structures/Structures)** - Structure mods
-- **[Creatures](../Creatures/Creatures)** - Creature mods
-- **[Visuals](../Visuals/Visuals)** - Visual enhancements
+- **[Structures](Structures)** - Structure mods
+- **[Creatures](Creatures)** - Creature mods
+- **[Visuals](Visuals)** - Visual enhancements
 
 ---
 
@@ -384,7 +384,7 @@ Now that you've learned the basics:
 - **[Basic Automation](Basic-Automation)** - Your next step
 - **[Storage & Organization](Storage-&-Organization)** - Get organized
 - **[Guides Homepage](Guides Homepage)** - All guides
-- **[Wiki Homepage](../Wiki Homepage)** - Main wiki
+- **[Wiki Homepage](Wiki Homepage)** - Main wiki
 
 ---
 

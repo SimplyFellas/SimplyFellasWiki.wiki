@@ -1,4 +1,4 @@
-<link rel="stylesheet" href="../../Styles/Stylesheet.css">
+<link rel="stylesheet" href="Styles/Stylesheet.css">
 
 <div class="wiki-content">
 
@@ -159,7 +159,7 @@ Building and decoration guide - materials, decorative blocks, furniture, and vis
 
 ### Quick Links
 
-- **[Wiki Homepage](../Wiki Homepage)** - Return to main wiki
+- **[Wiki Homepage](Wiki Homepage)** - Return to main wiki
 - **[Getting Started](Getting-Started)** - Start your journey
 - **[Basic Automation](Basic-Automation)** - Begin automation
 

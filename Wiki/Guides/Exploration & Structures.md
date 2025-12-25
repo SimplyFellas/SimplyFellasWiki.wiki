@@ -1,4 +1,4 @@
-<link rel="stylesheet" href="../../Styles/Stylesheet.css">
+<link rel="stylesheet" href="Styles/Stylesheet.css">
 
 <div class="wiki-content">
 
@@ -282,7 +282,7 @@ After exploring structures:
 
 - **[Getting Started](Getting-Started)** - Basic setup
 - **[Storage & Organization](Storage-&-Organization)** - Organize loot
-- **[Structures Guide](../Structures/Structures)** - Detailed structure information
+- **[Structures Guide](Structures)** - Detailed structure information
 - **[Guides Homepage](Guides Homepage)** - All guides
 
 ---

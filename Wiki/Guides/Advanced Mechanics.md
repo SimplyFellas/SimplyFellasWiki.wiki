@@ -1,4 +1,4 @@
-<link rel="stylesheet" href="../../Styles/Stylesheet.css">
+<link rel="stylesheet" href="Styles/Stylesheet.css">
 
 <div class="wiki-content">
 
@@ -312,7 +312,7 @@ After mastering advanced mechanics:
 - **[Basic Automation](Basic-Automation)** - Review basics if needed
 - **[Power Generation & Management](Power-Generation-&-Management)** - Advanced power
 - **[Transportation & Logistics](Transportation-&-Logistics)** - Logistics systems
-- **[Create Mod Guide](../Create/Create)** - Complete Create information
+- **[Create Mod Guide](Create)** - Complete Create information
 
 ---
 

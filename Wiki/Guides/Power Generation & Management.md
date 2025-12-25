@@ -1,4 +1,4 @@
-<link rel="stylesheet" href="../../Styles/Stylesheet.css">
+<link rel="stylesheet" href="Styles/Stylesheet.css">
 
 <div class="wiki-content">
 
@@ -229,7 +229,7 @@ After mastering power systems:
 
 - **[Basic Automation](Basic-Automation)** - Power basics
 - **[Advanced Mechanics](Advanced-Mechanics)** - Complex systems
-- **[Create Guide](../Create/Create)** - Complete Create information
+- **[Create Guide](Create)** - Complete Create information
 - **[Guides Homepage](Guides Homepage)** - All guides
 
 ---

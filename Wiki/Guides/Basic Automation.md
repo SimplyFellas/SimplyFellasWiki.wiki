@@ -1,4 +1,4 @@
-<link rel="stylesheet" href="../../Styles/Stylesheet.css">
+<link rel="stylesheet" href="Styles/Stylesheet.css">
 
 <div class="wiki-content">
 
@@ -365,7 +365,7 @@ See [Advanced Mechanics](Advanced-Mechanics) for next steps.
 - **[Getting Started](Getting-Started)** - If you haven't completed this yet
 - **[Advanced Mechanics](Advanced-Mechanics)** - Next level automation
 - **[Power Generation & Management](Power-Generation-&-Management)** - Advanced power
-- **[Create Mod Guide](../Create/Create)** - Complete Create information
+- **[Create Mod Guide](Create)** - Complete Create information
 
 ---
 

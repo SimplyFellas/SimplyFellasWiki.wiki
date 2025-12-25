@@ -1,4 +1,4 @@
-<link rel="stylesheet" href="../../Styles/Stylesheet.css">
+<link rel="stylesheet" href="Styles/Stylesheet.css">
 
 <div class="wiki-content">
 
@@ -232,8 +232,8 @@ After mastering building:
 ## Related Guides
 
 - **[Getting Started](Getting-Started)** - Basic setup
-- **[Visuals Guide](../Visuals/Visuals)** - Visual enhancements
-- **[Create Guide](../Create/Create)** - Create information
+- **[Visuals Guide](Visuals)** - Visual enhancements
+- **[Create Guide](Create)** - Create information
 - **[Guides Homepage](Guides Homepage)** - All guides
 
 ---

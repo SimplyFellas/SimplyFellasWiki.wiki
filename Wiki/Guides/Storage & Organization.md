@@ -1,4 +1,4 @@
-<link rel="stylesheet" href="../../Styles/Stylesheet.css">
+<link rel="stylesheet" href="Styles/Stylesheet.css">
 
 <div class="wiki-content">
 
@@ -239,7 +239,7 @@ After setting up storage:
 
 - **[Getting Started](Getting-Started)** - Basic setup
 - **[Basic Automation](Basic-Automation)** - Automation basics
-- **[Storage Guide](../Storage/Storage)** - Detailed storage mod information
+- **[Storage Guide](Storage)** - Detailed storage mod information
 - **[Guides Homepage](Guides Homepage)** - All guides
 
 ---
