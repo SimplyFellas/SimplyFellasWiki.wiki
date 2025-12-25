@@ -28,19 +28,19 @@ Together, these mods add hundreds of new blocks, items, mobs, and mechanics to y
 
 ### Bundles of Bravery
 
-The Bundles of Bravery update adds brave badges, a new progression system that rewards players for completing challenges and exploring. This system introduces new achievements and rewards that encourage exploration and adventure.
+The Bundles of Bravery update adds bundles to Minecraft.
 
 ### The Garden Awakens
 
-The Garden Awakens update brings extensive gardening and nature content. This includes new plants, decorative blocks, and gardening mechanics that add depth to farming and landscaping activities.
+The Garden Awakens update brings an all new biome called the pale garden, as well as a new spooky mob called the creaking.
 
 ### Spring to Life
 
-Spring to Life introduces new life-related content including new mobs, creatures, and nature features. This update adds vibrancy and variety to the natural world.
+Spring to Life introduces new foilage, more types of mobs, loot changes, and more.
 
 ### Chase the Skies
 
-Chase the Skies adds content related to the sky and air, including new blocks, items, and mechanics focused on vertical exploration and sky-based gameplay.
+Chase the Skies adds Happy Ghasts to minecraft and a player locator bar to find your friends.
 
 ### Copper Age
 
