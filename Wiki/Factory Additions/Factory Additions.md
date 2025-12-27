@@ -10,7 +10,7 @@ There are several factory additions to SimplyFellas that are designed to help br
 
 ## About
 
-Additional automation tools, computers, and building utilities that complement Create.
+Additional automation tools, computers, and building utilities that complement Create. Includes Immersive Engineering - a comprehensive electricity and industrial automation mod, along with various supporting mods.
 
 ---
 
@@ -44,6 +44,53 @@ Pick up spawners with silk touch, change spawner types with mob eggs, enhance sp
 
 ---
 
+## Immersive Engineering
+
+Immersive Engineering is a comprehensive industrial automation mod that adds electricity, multiblock machines, and advanced processing capabilities to Minecraft. It provides an alternative automation path to Create, focusing on electrical power and industrial-scale production.
+
+### Immersive Engineering (Core)
+
+Adds tons of machines, multiblock structures, and recipes to the game! The ultimate electricity mod. Features include:
+- Electrical power generation and distribution
+- Multiblock structures for large-scale processing
+- Advanced ore processing machines
+- Wire-based power transmission
+- Industrial crafting and automation
+
+### Immersive Machinery
+
+Adds tons of operable machinery to the game. Expands Immersive Engineering with additional machines and processing capabilities for even more automation options.
+
+### Immersive Petroleum
+
+Adds oil and oil processing to Immersive Engineering. Discover and extract oil deposits, then process them into various fuels and materials. Essential for powering advanced machinery.
+
+### More Immersive Wires
+
+Adds more Immersive Engineering wire types for other mods' cables. Provides compatibility and integration with other mods' power systems, allowing you to connect different mods together.
+
+### Engineers Delight
+
+Adds tons more automation capabilities with Farmer's Delight and Immersive Engineering. Integrates the food mod with industrial automation, allowing you to automate food production using Immersive Engineering machines.
+
+### Cable Facades
+
+Adds thin cable facades you can place over your cables to imitate any fully block! Hide your wiring infrastructure while maintaining functionality, creating cleaner factory builds.
+
+### Almost Unified
+
+Unifies different resources from different mods. Automatically converts equivalent items from different mods into unified forms, reducing inventory clutter and simplifying recipes.
+
+### AU: Immersive Engineering
+
+Almost Unified integration that unifies the resources from Immersive Engineering. Ensures Immersive Engineering materials work seamlessly with the unified resource system.
+
+### Immersive Aircraft
+
+This mod adds various types of aircrafts that you can craft from biplanes to airships to more! Take to the skies with Immersive Engineering-powered aircraft for faster transportation and exploration.
+
+---
+
 ## Computing & Logic
 
 ### CC: Tweaked (ComputerCraft)
@@ -51,6 +98,10 @@ Pick up spawners with silk touch, change spawner types with mob eggs, enhance sp
 Programmable computers and turtles using Lua. Code-based automation.
 
 <img src="Wiki/Factory Additions/ComputerCraft.png" alt="ComputerCraft" class="inline-image">
+
+### Advanced Peripherals
+
+Adds tons of things like turtles, items, peripherals, and tons of integrations between mods! Expands ComputerCraft with additional peripherals that integrate with various mods in the pack, making it easier to automate and interact with different systems using Lua programming.
 
 ---
 
@@ -85,6 +136,10 @@ Manage villagers - reset profession, make follow, freeze in place.
 Travel on electricity wires (like Satisfactory).
 
 <img src="Wiki/Factory Additions/Zipline.png" alt="Zipline" class="inline-image">
+
+### Connectible Chains
+
+This mod allows you to right click chains between two blocks such as fences to create essentially a chain rope. This chain rope can be ziplined on with the Zipline! Create decorative chain bridges and zipline routes between structures.
 
 ---
 
@@ -125,6 +180,16 @@ Travel on electricity wires (like Satisfactory).
 * **Pipe Connector**: [Heaser](https://curseforge.com/members/heaser)
 * **Villagers' Wand**: [EightySeven](https://curseforge.com/members/eightyseven)
 * **Zipline**: [Tomate0613](https://curseforge.com/members/tomate0613)
+* **Advanced Peripherals**: [srrendi](https://curseforge.com/members/srrendi)
+* **Connectible Chains**: [Mysticpasta1](https://curseforge.com/members/mysticpasta1)
+* **Immersive Engineering**: [BluSunrize](https://curseforge.com/members/blusunrize)
+* **Immersive Machinery / Immersive Aircraft**: [Conczin](https://curseforge.com/members/conczin)
+* **Immersive Petroleum**: [Flaxbeard](https://curseforge.com/members/flaxbeard)
+* **More Immersive Wires**: [tom54541](https://curseforge.com/members/tom54541)
+* **Engineers Delight**: [Tomtaru](https://curseforge.com/members/tomtaru)
+* **Cable Facades**: [thepigcat76](https://curseforge.com/members/thepigcat76)
+* **Almost Unified**: [AlmostReliable](https://curseforge.com/members/almostreliable)
+* **AU: Immersive Engineering**: [Relentless](https://curseforge.com/members/relentless)
 
 ### Mods
 
@@ -138,6 +203,19 @@ Travel on electricity wires (like Satisfactory).
 * [Pipe Connector](https://curseforge.com/minecraft/mc-mods/pipe-connector) - A craftable utility tool that places pipes from any mod given a starting and ending point
 * [Villagers' Wand](https://curseforge.com/minecraft/mc-mods/villagers-wand) - A utility wand that you can use to manage villagers such as resetting their profession, having them follow you, or freezing them in place
 * [Zipline](https://www.curseforge.com/minecraft/mc-mods/zipline) - A tool like the Satisfactory zipline that allows you to zip around on your electricity wires
+* [Advanced Peripherals](https://curseforge.com/minecraft/mc-mods/advanced-peripherals) - Adds tons of things like turtles, items, peripherals, and tons of integrations between mods
+* [Connectible Chains](https://curseforge.com/minecraft/mc-mods/connectible-chains-forge) - This mod allows you to right click chains between two blocks such as fences to create essentially a chain rope. This chain rope can be ziplined on with the Zipline!
+
+#### Immersive Engineering
+* [Immersive Engineering](https://curseforge.com/minecraft/mc-mods/immersive-engineering) - Adds tons of machines, multiblock structures, and recipes to the game! The ultimate electricity mod
+* [Immersive Machinery](https://curseforge.com/minecraft/mc-mods/immersive-machinery) - Adds tons of operable machinery to the game
+* [Immersive Petroleum](https://curseforge.com/minecraft/mc-mods/immersive-petroleum) - Adds oil and oil processing to Immersive Engineering
+* [More Immersive Wires](https://www.curseforge.com/minecraft/mc-mods/more-immersive-wires) - Adds more Immersive Engineering wire types for other mods' cables
+* [Engineers Delight](https://curseforge.com/minecraft/mc-mods/engineers-delight) - Adds tons more automation capabilities with Farmer's Delight and Immersive Engineering
+* [Cable Facades](https://curseforge.com/minecraft/mc-mods/cable-facades) - Adds thin cable facades you can place over your cables to imitate any fully block!
+* [Almost Unified](https://curseforge.com/minecraft/mc-mods/almost-unified) - Unifies different resources from different mods
+* [AU: Immersive Engineering](https://curseforge.com/minecraft/mc-mods/almost-unified-ie) - Almost Unified integration that unifies the resources from Immersive Engineering
+* [Immersive Aircraft](https://curseforge.com/minecraft/mc-mods/immersive-aircraft) - This mod adds various types of aircrafts that you can craft from biplanes to airships to more!
 
 </div>
 

@@ -10,7 +10,7 @@ SimplyFellas includes various mods that enhance your storage capabilities. These
 
 ## About
 
-Storage mods include Tom's Simple Storage (AE2-like network), Functional Storage (drawers), Sophisticated Backpacks, and carry-on functionality.
+Storage mods include Tom's Simple Storage (AE2-like network), Functional Storage (drawers), Sophisticated Storage (enhanced chests and barrels), Sophisticated Backpacks, and carry-on functionality.
 
 ---
 
@@ -42,6 +42,18 @@ AE2-like storage terminals. Wireless terminals range increases with beacon stren
 Drawers for bulk storage with visual item counts. Includes upgrades and ender drawers.
 
 <img src="Wiki/Storage/FunctionalStorage.png" alt="Functional Storage" class="inline-image">
+
+---
+
+## Enhanced Storage Blocks
+
+### Sophisticated Storage
+
+Adds tons more capabilities to chests, barrels, and shulker boxes complete with upgrades. Enhanced storage blocks can be upgraded with various enhancements to increase capacity, add automation features, and more.
+
+### Sophisticated Storage Create Integration
+
+Allows sophisticated storage blocks to work with Create contraptions! Integrate your enhanced chests and barrels directly into your Create automation systems for seamless item handling.
 
 ---
 
@@ -127,7 +139,7 @@ This mod allows you to use the Create tanks with the Sophisticated Backpacks flu
 * **Advanced Shulkerboxes**: [henkelmax](https://curseforge.com/members/henkelmax)
 * **Carry On**: [Tschipp](https://curseforge.com/members/tschipp)
 * **Carry On Extend**: [LirxOwO](https://curseforge.com/members/lirxowo)
-* **Sophisticated Backpacks / Sophisticated Backpacks Create Integration**: [P3pp3rF1y](https://curseforge.com/members/p3pp3rf1y)
+* **Sophisticated Backpacks / Sophisticated Backpacks Create Integration / Sophisticated Storage / Sophisticated Storage Create Integration**: [P3pp3rF1y](https://curseforge.com/members/p3pp3rf1y)
 * **Create Stuff and Additions Tank Fix**: [swzo](https://curseforge.com/members/swzo)
 * **Trash Cans**: [SuperMartijn642](https://curseforge.com/members/supermartijn642)
 
@@ -135,6 +147,8 @@ This mod allows you to use the Create tanks with the Sophisticated Backpacks flu
 
 * [Tom's Simple Storage Mod](https://curseforge.com/minecraft/mc-mods/toms-storage) - Adds simple AE2-like storage terminals. Wireless terminals can be accessed at further distances according to beacon strength
 * [Functional Storage](https://curseforge.com/minecraft/mc-mods/functional-storage) - Adds various drawers as well as drawer upgrades and other useful capabilities
+* [Sophisticated Storage](https://curseforge.com/minecraft/mc-mods/sophisticated-storage) - Adds tons more capabilities to chests, barrels, and shulker boxes complete with upgrades
+* [Sophisticated Storage Create Integration](https://curseforge.com/minecraft/mc-mods/sophisticated-storage-create-integration) - Allows sophisticated storage blocks to work with Create contraptions!
 * [Advanced Shulkerboxes](https://curseforge.com/minecraft/mc-mods/advanced-shulkerboxes) - Allows you to right-click and instantly open a shulker box. Crouch and right-click to place it normally
 * [Carry On](https://www.curseforge.com/minecraft/mc-mods/carry-on) - Allows you to pick up any storage block by crouching and right-clicking with both empty hands. Also works on mobs and players
 * [Carry On Extend](https://www.curseforge.com/minecraft/mc-mods/carry-on-extend) - Allows you to crouch and press Q to throw anything you're holding. Crouch and scroll to adjust the power

@@ -220,7 +220,7 @@ After mastering food systems:
 
 This guide provides comprehensive information about the food system in SimplyFellas, covering cooking, automation, and nutrition management.
 
-**Last Updated**: Guide is current as of modpack version 1.3.5
+**Last Updated**: Guide is current as of modpack version 1.5.0
 
 </div>
 

@@ -36,6 +36,10 @@ See [Wiki Homepage](Wiki-Homepage) for system requirements.
 
 Brings tons of additional settings to Sodium, allowing you to tweak your graphical settings even further. Provides advanced configuration options for fine-tuning your rendering performance.
 
+### Reese's Sodium Options
+
+Reworks the video settings menu with new tabs and a new layout! Provides a more organized and intuitive interface for managing your video settings, making it easier to configure your graphics options.
+
 ### Sodium Leaf Culling
 
 This mod culls out (unrenders) leaves that you cannot see. Greatly improves performance due to leaves being transparent and often covering large areas.
@@ -146,6 +150,26 @@ Removes the console log spam about players moving too fast. Prevents console spa
 
 ---
 
+## Crafting & Furnace Optimizations
+
+### FastWorkbench
+
+Optimizes the logic behind the workbench crafting and recipes. Significantly improves crafting performance, especially when dealing with complex recipes or frequent crafting operations.
+
+### FastFurnace
+
+Optimizes the logic behind the furnace smelting. Reduces processing overhead for furnaces, improving performance when smelting large quantities of items.
+
+---
+
+## Configuration Optimizations
+
+### Your Options Shall Be Respected
+
+This mod replaces the default options.txt with preloaded configuration for first time pack installers! Keeps all settings if your options.txt is already detected. Ensures optimal settings are applied by default for new players while preserving existing configurations.
+
+---
+
 
 <img src="Wiki/Optimization/FPSExample.png" alt="FPS Performance Example" class="inline-image">
 
@@ -207,19 +231,22 @@ Removes the console log spam about players moving too fast. Prevents console spa
 * **ImmediatelyFast**: [RalphiMC](https://curseforge.com/members/raphimc)
 * **Krypton FNP**: [04find](https://curseforge.com/members/04find)
 * **Lithium / Sodium**: [JellySquid](https://curseforge.com/members/jellysquid)
-* **Sodium Extra**: [FlashyReese](https://curseforge.com/members/flashyreese)
+* **Sodium Extra / Reese's Sodium Options**: [FlashyReese](https://curseforge.com/members/flashyreese)
 * **Sodium Leaf Culling**: [Txni](https://curseforge.com/members/txni)
 * **Sodium Shadowy Path Blocks**: [Rynnavinx](https://curseforge.com/members/rynnavinx)
 * **Colorwheel & Colorwheel Patcher**: [djefrey](https://curseforge.com/members/djefrey)
 * **ModernFix**: [embeddedt](https://curseforge.com/members/embeddedt)
 * **NoChatReports**: [Aizistral](https://curseforge.com/members/aizistral)
 * **Too Fast**: [Noobanidus](https://curseforge.com/members/noobanidus)
+* **FastWorkbench / FastFurnace**: [Shadows_of_Fire](https://curseforge.com/members/shadows_of_fire)
+* **Your Options Shall Be Respected**: [shedaniel](https://curseforge.com/members/shedaniel)
 
 ### Mods
 
 #### Rendering Optimizations
 * [Sodium](https://curseforge.com/minecraft/mc-mods/sodium) - Most compatible rendering optimization mod which greatly improves frame rates and micro-stutter
 * [Sodium Extra](https://curseforge.com/minecraft/mc-mods/sodium-extra) - Brings tons of additional settings to Sodium, allowing you to tweak your graphical settings even further
+* [Reese's Sodium Options](https://curseforge.com/minecraft/mc-mods/reeses-sodium-options) - Reworks the video settings menu with new tabs and a new layout!
 * [Sodium Leaf Culling](https://curseforge.com/minecraft/mc-mods/sodium-leaf-culling) - Culls out (unrenders) leaves that you cannot see, greatly improving performance
 * [Sodium Shadowy Path Blocks](https://curseforge.com/minecraft/mc-mods/sodium-shadowy-path-blocks) - Reintroduces vanilla-like smooth lighting to non-full blocks such as dirt paths
 * [Entity Culling](https://curseforge.com/minecraft/mc-mods/entityculling) - Culls out (unrenders) entities that you cannot see using async path tracing
@@ -249,11 +276,16 @@ Removes the console log spam about players moving too fast. Prevents console spa
 * [Krypton FNP](https://curseforge.com/minecraft/mc-mods/krypton-fnp) - Optimizes the entire Minecraft networking stack, implements RecastLib and optimizes client/server networking
 * [Disconnect Packet Fix](https://curseforge.com/minecraft/mc-mods/disconnect-packet-fix) - Fixes the "error sending packet clientbound" error that frequently spams the console on Vanilla 1.21.1
 
+#### Crafting & Furnace Optimizations
+* [FastWorkbench](https://curseforge.com/minecraft/mc-mods/fastworkbench) - Optimizes the logic behind the workbench crafting and recipes
+* [FastFurnace](https://curseforge.com/minecraft/mc-mods/fastfurnace) - Optimizes the logic behind the furnace smelting
+
 #### Quality of Life Optimizations
 * [Fast Boot](https://curseforge.com/minecraft/mc-mods/fastboot) - Decreases the amount of time it takes to boot the game by delaying data conversion and processing
 * [Borderless Window](https://curseforge.com/minecraft/mc-mods/borderless) - Allows your game to run in an optimized borderless fullscreen mode
 * [NoChatReports](https://curseforge.com/minecraft/mc-mods/no-chat-reports) - Makes the chat unreportable which removes Microsoft's ability to track and moderate you
 * [Too Fast](https://curseforge.com/minecraft/mc-mods/too-fast) - Removes the console log spam about players moving too fast
+* [Your Options Shall Be Respected](https://curseforge.com/minecraft/mc-mods/yosbr) - Replaces the default options.txt with preloaded configuration for first time pack installers! Keeps all settings if your options.txt is already detected
 
 </div>
 

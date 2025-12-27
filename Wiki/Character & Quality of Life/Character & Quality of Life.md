@@ -63,6 +63,18 @@ Adds a button to swap between recipes when there are conflicting recipes for the
 
 Adds a trash slot to your inventory where you can quickly dispose of unwanted items without opening a chest or searching for lava.
 
+### Sophisticated Backpack Tab
+
+Adds a backpack tab for fast access within your inventory so you don't have to keep heading back out and back in! Quickly access your backpack contents without closing your inventory, making item management much more convenient.
+
+### Crafting on a Stick
+
+Adds tons of useful tools such as a crafting table on a stick, anvil on a stick, smithing table on a stick, and more. Carry portable versions of these essential workstations with you wherever you go!
+
+### Crafting Station
+
+Adds the classic crafting workbench that stores your items on it and integrates directly into JEI/EMI recipes. Unlike the vanilla crafting table, this station remembers what items you placed in it, making it perfect for repeated crafting tasks.
+
 ---
 
 ## UI & Information Mods
@@ -137,6 +149,10 @@ Adds informational tabs about villager professions, showing what each profession
 
 Adds information about mob drops, ore generation, and other world generation details directly in JEI.
 
+### Just Enough Immersive Multiblocks
+
+Allows you to see all the Immersive Engineering multiblocks in your JEI recipe viewer! Makes it easy to browse and learn about the various multiblock structures available in Immersive Engineering.
+
 ---
 
 ## Character Customization
@@ -209,6 +225,34 @@ This mod has been configured to:
 - Change villagers' workstation range to 3 blocks (improves AI)
 - Allow clerics to throw potions at players within 10 blocks
 - Allow you to feed villagers various food items to heal them
+
+---
+
+## Authentication & Connection
+
+### NeoAuth
+
+Allows you to reauthenticate without needing to reboot your game. If you experience authentication issues or need to refresh your session, you can do so without restarting Minecraft.
+
+---
+
+## Multiplayer & Team Features
+
+### FTBTeams
+
+For creating teams with shared quest progression and chunks! Team up with friends and work together on quests while sharing chunk ownership.
+
+### FTBChunks
+
+For claiming and loading chunks! Protect your builds and important areas by claiming chunks. Claimed chunks can also be kept loaded for continuous operation of machinery.
+
+### FTBQuests
+
+A quest progression system for eventual usage with our pack. Complete quests to progress through the modpack and unlock new content!
+
+### FTB XMod Compat
+
+Integrates JEI/EMI as the default recipe viewer for quests. Makes it easy to see recipes directly from quest descriptions and requirements.
 
 ---
 
@@ -288,7 +332,12 @@ Keeps automatic backups of your world, protecting against data loss.
 * **More Overlays Updated**: [RiDGo8](https://curseforge.com/members/ridgo8)
 * **Zoom (Zume)**: [Nolij](https://curseforge.com/members/nolij)
 * **Advanced Backups**: [HeatherWhite](https://curseforge.com/members/heatherwhite)
-* **Liberty's Villagers Revived**: [Project8gbDeRam](https://curseforge.com/members/project8gbderam)
+* **Liberty's Villagers Revived / Crafting Station**: [Project8gbDeRam](https://curseforge.com/members/project8gbderam)
+* **Sophisticated Backpack Tab**: [YuakmiNeeSan](https://curseforge.com/members/yukamineesan)
+* **NeoAuth**: [Mrbysco](https://curseforge.com/members/mrbysco)
+* **Just Enough Immersive Multiblocks**: [aronson_1](https://curseforge.com/members/aronson_1)
+* **Crafting on a Stick**: [OfekN_](https://curseforge.com/members/ofekn_)
+* **FTBTeams / FTBChunks / FTBQuests / FTB XMod Compat**: [FTB](https://curseforge.com/members/ftb)
 
 ### Mods
 
@@ -302,6 +351,9 @@ Keeps automatic backups of your world, protecting against data loss.
 * [Mouse Tweaks](https://curseforge.com/minecraft/mc-mods/mouse-tweaks) - Adds various functions to your mouse buttons for better inventory management
 * [Polymorph](https://curseforge.com/minecraft/mc-mods/polymorph) - Adds a button to swap between recipes when there are conflicting recipes
 * [Trash Slot](https://curseforge.com/minecraft/mc-mods/trashslot) - Adds a trash slot to your inventory for quick item disposal
+* [Sophisticated Backpack Tab](https://curseforge.com/minecraft/mc-mods/yukamis-sophisticated-backpack-tab) - Adds a backpack tab for fast access within your inventory so you don't have to keep heading back out and back in!
+* [Crafting on a Stick](https://curseforge.com/minecraft/mc-mods/crafting-on-a-stick) - Adds tons of useful tools such as a crafting table on a stick, anvil on a stick, smithing table on a stick, and more
+* [Crafting Station](https://curseforge.com/minecraft/mc-mods/crafting-station-jei-edition-updated) - Adds the classic crafting workbench that stores your items on it and integrates directly into JEI/EMI recipes
 
 #### UI & Information
 * [Just Enough Items (JEI)](https://curseforge.com/minecraft/mc-mods/jei) - The classic inventory recipe mod for viewing recipes and items
@@ -322,6 +374,7 @@ Keeps automatic backups of your world, protecting against data loss.
 * [Just Enough Effect Descriptions](https://curseforge.com/minecraft/mc-mods/just-enough-effect-descriptions-jeed) - Adds effects to JEI list with descriptions
 * [Just Enough Professions](https://curseforge.com/minecraft/mc-mods/just-enough-professions-jep) - Adds informational tabs about villager professions
 * [Just Enough Resources](https://curseforge.com/minecraft/mc-mods/just-enough-resources-jer) - Adds information about mob drops, ore generation, etc.
+* [Just Enough Immersive Multiblocks](https://curseforge.com/minecraft/mc-mods/just-enough-immersive-multiblocks) - Allows you to see all the Immersive Engineering multiblocks in your JEI recipe viewer!
 
 #### Character Customization
 * [Elytra Trims](https://curseforge.com/minecraft/mc-mods/elytra-trims) - Allows you to use armor trims on your elytra
@@ -342,6 +395,15 @@ Keeps automatic backups of your world, protecting against data loss.
 * [No Feather Trample](https://curseforge.com/minecraft/mc-mods/no-feather-trample) - Prevents trampling farmland when wearing feather falling boots
 * [Followers Teleport Too](https://curseforge.com/minecraft/mc-mods/followers-teleport-too) - Brings your followers with you when teleporting
 * [Liberty's Villagers Revived](https://curseforge.com/minecraft/mc-mods/libertys-villagers-revived) - Enhanced villager AI and mechanics
+
+#### Authentication & Connection
+* [NeoAuth](https://curseforge.com/minecraft/mc-mods/neoauth) - Allows you to reauthenticate without needing to reboot your game
+
+#### Multiplayer & Team Features
+* [FTBTeams](https://curseforge.com/minecraft/mc-mods/ftb-teams-forge) - For creating teams with shared quest progression and chunks!
+* [FTBChunks](https://curseforge.com/minecraft/mc-mods/ftb-chunks-forge) - For claiming and loading chunks!
+* [FTBQuests](https://curseforge.com/minecraft/mc-mods/ftb-quests-forge) - A quest progression system for eventual usage with our pack
+* [FTB XMod Compat](https://curseforge.com/minecraft/mc-mods/ftb-xmod-compat) - Integrates JEI/EMI as the default recipe viewer for quests
 
 #### Server & Admin Tools
 * [Inv View](https://curseforge.com/minecraft/mc-mods/inv-view-forge) - Allows operators to see inventories and enderchests of players

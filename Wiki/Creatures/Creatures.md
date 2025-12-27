@@ -103,6 +103,22 @@ Butchering system - meat hooks, cleavers, mob-to-food processing.
 
 ---
 
+## Bees & Resource Production
+
+### Productive Bees
+
+This mod adds variations of bees that live in beehives and produce various resources. Different bee species produce different materials, making bees an excellent source of renewable resources!
+
+### Modular Bees
+
+Adds multiblock beehives for Productive Bees and more. Expand your bee operations with larger, more efficient multiblock hives that can house and manage more bees.
+
+### Modern Chickens
+
+The classic Chickens/Roost mod where you can collect, analyze and breed, and automate variations of chickens that produce various resources. Breed different chicken types to create specialized resource-producing chickens, similar to the bee system but with chickens!
+
+---
+
 ## Enhanced Loot & Items
 
 ### Naturally Trimmed
@@ -176,6 +192,9 @@ Ender dragon drops egg on every death.
 * **More Axolotl Variants**: [AkashiiKun69](https://curseforge.com/members/akashiikun69)
 * **More Dragon Eggs**: [Darkere](https://curseforge.com/members/darkere)
 * **Naturally Trimmed**: [majo24](https://curseforge.com/members/majo24)
+* **Productive Bees**: [LobsterJonn](https://curseforge.com/members/lobsterjonn)
+* **Modular Bees**: [Glodblock](https://curseforge.com/members/glodblock)
+* **Modern Chickens**: [MajorBonghits](https://curseforge.com/members/majorbonghits)
 
 ### Mods
 
@@ -191,6 +210,9 @@ Ender dragon drops egg on every death.
 * [More Axolotl Variants](https://curseforge.com/minecraft/mc-mods/mavm) - Overhauls the vanilla axolotls to have various different types
 * [More Dragon Eggs](https://curseforge.com/minecraft/mc-mods/more-dragon-eggs) - Changes the ender dragon to drop a dragon egg upon every death, instead of just the first time
 * [Naturally Trimmed](https://curseforge.com/minecraft/mc-mods/naturally-trimmed) - Alters the vanilla loot tables for both spawned mobs and generated loot to include pre-trimmed armors and tools
+* [Productive Bees](https://curseforge.com/minecraft/mc-mods/productivebees) - This mod adds variations of bees that live in beehives and produce various resources
+* [Modular Bees](https://curseforge.com/minecraft/mc-mods/modular-bees) - Adds multiblock beehives for Productive Bees and more
+* [Modern Chickens](https://curseforge.com/minecraft/mc-mods/modern-chickens) - The classic Chickens/Roost mod where you can collect, analyze and breed, and automate variations of chickens that produce various resources
 
 </div>
 

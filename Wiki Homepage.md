@@ -197,7 +197,7 @@ If you experience issues:
 <img src="Banners/VersionBanner.png" alt="Version" class="banner-image">
 
 * **Minecraft Version**: 1.21.1
-* **Modpack Version**: 1.3.5
+* **Modpack Version**: 1.5.0
 * **Modloader**: NeoForge
 * **Mod Count**: ~200 mods
 

@@ -60,11 +60,15 @@ Create - Automation mod using rotational power. Build factories, train networks,
 
 **Create: Confectionary** - Chocolate factories, cocoa, butter, caramel, marshmallow.
 
+**Create: Wrapped** - Automate gift wrapping and other festive things.
+
 **Create: Slice & Dice** - Automates Farmer's Delight food processing.
 
 **Create: Central Kitchen** - More Farmer's Delight and Extra Delight automation.
 
 **Create: Dragons Plus** - Bulk coloring, freezing, sanding, additional processing.
+
+**Create: Aquatic Ambitions** - Introduces new bulk process which allows for more options for Prismarine, Coral and Copper automation!
 
 <img src="Wiki/Create/Processing.png" alt="Create Processing" class="inline-image">
 
@@ -83,6 +87,10 @@ Create - Automation mod using rotational power. Build factories, train networks,
 **Create: Mechanical Spawner** - Rotation-powered mob spawner.
 
 **Create: Enchantment Industry** - Liquid XP, blaze enchanters, mechanical grinders.
+
+**Create: Connected** - Adds quality of life blocks for Create such as the kinetic bridge, fan catalysts, and more.
+
+**Create: Ender Link** - Adds ender vaults and ender tanks controlled by frequency!
 
 ---
 
@@ -177,8 +185,9 @@ Create - Automation mod using rotational power. Build factories, train networks,
 * **Create: The Factory Must Grow**: [Dr_Mango_Tea](https://curseforge.com/members/dr_mango_tea)
 * **Create: Diesel Generators**: [george8188262](https://curseforge.com/members/george8188262)
 * **Create: Ultimate Factory / Create: Curios Jetpack & Backtank**: [robinfrt](https://curseforge.com/members/robinfrt)
-* **Create: Copycats+ / Create: Power Loader**: [Lysine](https://curseforge.com/members/lysine)
+* **Create: Copycats+ / Create: Power Loader / Create: Connected**: [Lysine](https://curseforge.com/members/lysine)
 * **Create: Stuff N' Additions / Create: Confectionary**: [Furti_Two](https://curseforge.com/members/furti_two)
+* **Create: Wrapped**: [robinfrt](https://curseforge.com/members/robinfrt)
 * **Create: Stuff N' Additions Tank Fix**: [swzo](https://curseforge.com/members/swzo)
 * **Create: Crafts & Additions**: [MRHminer](https://curseforge.com/members/mrhminer)
 * **Create: New Age**: [nullBlade](https://curseforge.com/members/nullblade)
@@ -190,7 +199,8 @@ Create - Automation mod using rotational power. Build factories, train networks,
 * **Create: Food**: [average_anime](https://curseforge.com/members/average_anime)
 * **Create: Better Villager**: [Reggarf](https://curseforge.com/members/reggarf)
 * **Create: Trading Floor**: [CakeIsTastyDeveloper](https://curseforge.com/members/cakeistastydeveloper)
-* **Create: Enchantable Machinery**: [Cotrin](https://curseforge.com/members/cotrin)
+* **Create: Enchantable Machinery / Create: Ender Link**: [Cotrin](https://curseforge.com/members/cotrin)
+* **Create: Aquatic Ambitions**: [DaviO](https://curseforge.com/members/davio)
 * **Create: Mechanical Spawner**: [oierbravo](https://curseforge.com/members/oierbravo)
 * **Create: Hypertubes**: [Rokzin](https://curseforge.com/members/rokzin)
 * **Create: Broken Bad**: [jetpacker06](https://curseforge.com/members/jetpacker06)
@@ -222,6 +232,8 @@ Create - Automation mod using rotational power. Build factories, train networks,
 * [Create: Slice & Dice](https://curseforge.com/minecraft/mc-mods/slice-and-dice) - Integrates Farmer's Delight into automatable recipes with Create!
 * [Create: Central Kitchen](https://curseforge.com/minecraft/mc-mods/create-central-kitchen) - Further integrates Farmer's Delight as well as Extra Delight into even more automatable recipes with Create!
 * [Create: Dragons Plus](https://curseforge.com/minecraft/mc-mods/create-dragons-plus) - Offers more processing methods with Create such as bulk coloring, freezing, ending, and sanding!
+* [Create: Aquatic Ambitions](https://curseforge.com/minecraft/mc-mods/create-aquatic-ambitions) - Introduces new bulk process which allows for more options for Prismarine, Coral and Copper automation!
+* [Create: Wrapped](https://curseforge.com/minecraft/mc-mods/create-wrapped) - Automate gift wrapping and other festive things
 
 #### Utilities & Tools
 * [Create: Stuff N' Additions](https://curseforge.com/minecraft/mc-mods/create-stuff-additions) - Offers a brand new set of equipment, tools, and gadgets to the Create mod! Includes jetpacks, magnets, drills, and tons more!
@@ -233,6 +245,8 @@ Create - Automation mod using rotational power. Build factories, train networks,
 * [Create: Ultimine](https://curseforge.com/minecraft/mc-mods/create-ultimine) - Allows you to ultimine Create blocks with the Create wrench!
 * [Create: Enchantable Machinery](https://curseforge.com/minecraft/mc-mods/create-enchantable-machinery) - This mod allows you to enchant the Create blocks, such as using Silk Touch with a mechanical drill!
 * [Create: Enchantment Industry](https://curseforge.com/minecraft/mc-mods/create-enchantment-industry) - An expansive mod that adds various tools and methods to handle experience and enchantments using the Create mod!
+* [Create: Connected](https://curseforge.com/minecraft/mc-mods/create-connected) - Adds quality of life blocks for Create such as the kinetic bridge, fan catalysts, and more
+* [Create: Ender Link](https://curseforge.com/minecraft/mc-mods/create-ender-link) - Adds ender vaults and ender tanks controlled by frequency!
 
 #### Villagers & Trading
 * [Create: Better Villager](https://curseforge.com/minecraft/mc-mods/create-better-villager) - Adds a plethora of Create-themed villager professions using Create blocks as workstations!
