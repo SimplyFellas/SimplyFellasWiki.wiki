@@ -246,7 +246,7 @@ After mastering power systems:
 
 This guide provides comprehensive information about power generation and management in SimplyFellas, covering all power systems from basic to advanced.
 
-**Last Updated**: Guide is current as of modpack version 1.5.1
+**Last Updated**: Guide is current as of modpack version 1.5.2
 
 </div>
 

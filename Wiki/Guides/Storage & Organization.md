@@ -256,7 +256,7 @@ After setting up storage:
 
 This guide provides comprehensive information about storage and organization in SimplyFellas, covering all storage solutions from early to late game.
 
-**Last Updated**: Guide is current as of modpack version 1.5.1
+**Last Updated**: Guide is current as of modpack version 1.5.2
 
 </div>
 
