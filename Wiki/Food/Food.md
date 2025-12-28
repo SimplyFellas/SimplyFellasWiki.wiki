@@ -40,6 +40,14 @@ Expands Farmer's Delight with more recipes and cooking methods.
 
 <img src="Wiki/Food/ExtraDelight.png" alt="Extra Delight" class="inline-image">
 
+### Ender's Delight
+
+An expansion for Farmer's Delight that adds tons of Ender themed foods! Discover new culinary possibilities with End dimension ingredients and recipes.
+
+### Ocean's Delight
+
+An expansion for Farmer's Delight that adds tons of ocean-themed culinary content! Explore the depths of ocean cooking with new recipes and ingredients from the seas.
+
 ### Butchercraft
 
 Butchering system with meat hooks, cleavers, and mob-to-food processing.
@@ -124,7 +132,8 @@ More Farmer's Delight and Extra Delight automation with Create.
 * **Extra Delight / Butchercraft**: [Lance5057](https://curseforge.com/members/lance5057)
 * **Tide**: [Lightning64](https://curseforge.com/members/lightning64)
 * **Create: Food**: [average_anime](https://curseforge.com/members/average_anime)
-* **Create: Confectionary**: [Furti_Two](https://curseforge.com/members/furti_two)
+* **Create: Confectionary / Ender's Delight**: [Furti_Two](https://curseforge.com/members/furti_two)
+* **Ocean's Delight**: [scouter567](https://curseforge.com/members/scouter567)
 * **Create: Slice & Dice**: [possible_triangle](https://curseforge.com/members/possible_triangle)
 * **Create: Central Kitchen**: [DragonsPlus](https://curseforge.com/members/dragonsplus)
 
@@ -132,6 +141,8 @@ More Farmer's Delight and Extra Delight automation with Create.
 
 * [Farmer's Delight](https://curseforge.com/minecraft/mc-mods/farmers-delight) - The original Minecraft food mod, adds tons of farmable foods and ingredients to use!
 * [Extra Delight](https://curseforge.com/minecraft/mc-mods/extradelight) - Expands upon Farmer's Delight and expands upon cooking
+* [Ender's Delight](https://curseforge.com/minecraft/mc-mods/enders-delight) - An expansion for Farmer's Delight that adds tons of Ender themed foods!
+* [Ocean's Delight](https://curseforge.com/minecraft/mc-mods/oceans-delight) - An expansion for Farmer's Delight that adds tons of ocean-themed culinary content!
 * [Butchercraft](https://curseforge.com/minecraft/mc-mods/butchercraft) - Adds butchering to Minecraft with meat hooks, cleavers, and ways to turn mobs into various different foods
 * [Tide](https://curseforge.com/minecraft/mc-mods/tide) - Heavily expands upon fishing offering 60+ new types of fish as well as bait and bobbers
 * [Create: Food](https://curseforge.com/minecraft/mc-mods/create-food) - Adds tons of different types of foods and fluids, all automatable with Create

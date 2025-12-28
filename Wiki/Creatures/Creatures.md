@@ -117,6 +117,18 @@ Adds multiblock beehives for Productive Bees and more. Expand your bee operation
 
 The classic Chickens/Roost mod where you can collect, analyze and breed, and automate variations of chickens that produce various resources. Breed different chicken types to create specialized resource-producing chickens, similar to the bee system but with chickens!
 
+### Tiny Dragons
+
+Adds dragon eggs you can find in random loot containers which you can raise and control. Tame and raise your own dragons from eggs discovered in loot chests, then command them as loyal companions!
+
+---
+
+## Creature Overhauls & Expansions
+
+### Illager Invasion
+
+Vastly expands the types of illagers, also adding new structures and items. Encounter a greater variety of hostile illager mobs with unique abilities and behaviors, along with new structures to explore and conquer.
+
 ---
 
 ## Enhanced Loot & Items
@@ -195,6 +207,8 @@ Ender dragon drops egg on every death.
 * **Productive Bees**: [LobsterJonn](https://curseforge.com/members/lobsterjonn)
 * **Modular Bees**: [Glodblock](https://curseforge.com/members/glodblock)
 * **Modern Chickens**: [MajorBonghits](https://curseforge.com/members/majorbonghits)
+* **Tiny Dragons**: [Mizz](https://curseforge.com/members/mizz)
+* **Illager Invasion**: [Fuzs](https://curseforge.com/members/fuzs)
 
 ### Mods
 
@@ -213,6 +227,8 @@ Ender dragon drops egg on every death.
 * [Productive Bees](https://curseforge.com/minecraft/mc-mods/productivebees) - This mod adds variations of bees that live in beehives and produce various resources
 * [Modular Bees](https://curseforge.com/minecraft/mc-mods/modular-bees) - Adds multiblock beehives for Productive Bees and more
 * [Modern Chickens](https://curseforge.com/minecraft/mc-mods/modern-chickens) - The classic Chickens/Roost mod where you can collect, analyze and breed, and automate variations of chickens that produce various resources
+* [Tiny Dragons](https://curseforge.com/minecraft/mc-mods/tiny-dragons) - Adds dragon eggs you can find in random loot containers which you can raise and control
+* [Illager Invasion](https://curseforge.com/minecraft/mc-mods/illager-invasion) - Vastly expands the types of illagers, also adding new structures and items
 
 </div>
 

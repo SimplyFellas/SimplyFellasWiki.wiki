@@ -117,6 +117,34 @@ Chisels for creating decorative block variants. Create integration available.
 
 Wands for placing walls of blocks quickly.
 
+### Chipped
+
+Adds tons of new variants of blocks that can be crafted with various new workbenches. Create countless decorative block variations for building and design!
+
+### Rechiseled: Chipped
+
+Allows you to craft chipped blocks using the rechiseled chisels. Integrates Chipped block variants with the Rechiseled chiseling system for even more decorative options.
+
+### Athena
+
+Connected textures for all new chipped block variants. Provides seamless connected textures for Chipped blocks, creating smooth surfaces for your builds.
+
+---
+
+## Transportation & Logistics
+
+### Modern Dynamics
+
+Adds basic modern item pipes and fluid pipes, as well as a wrench. Provides simple and efficient item and fluid transportation systems for your factory operations.
+
+---
+
+## Major Automation Systems
+
+### PneumaticCraft: Repressurized
+
+Adds pressure generation, compressed air, liquid fuels, pressure chamber crafting, logistics, and more! A comprehensive automation mod that uses compressed air as a power source, featuring advanced crafting, logistics networks, and programmable drones for complex automation setups.
+
 ---
 
 ## Utility Tools
@@ -176,6 +204,10 @@ This mod allows you to right click chains between two blocks such as fences to c
 * **Modular Routers**: [desht_08](https://curseforge.com/members/desht_08)
 * **Apothic Spawners**: [Shadows_of_Fire](https://curseforge.com/members/shadows_of_fire)
 * **Rechiseled & Rechiseled: Create**: [Supermartijn642](https://curseforge.com/members/supermartijn642)
+* **Chipped / Athena**: [terrariumearth](https://curseforge.com/members/terrariumearth)
+* **Rechiseled: Chipped**: [the_iwolfking](https://curseforge.com/members/the_iwolfking)
+* **Modern Dynamics**: [thetechnici4n](https://curseforge.com/members/thetechnici4n)
+* **PneumaticCraft: Repressurized**: [desht_08](https://curseforge.com/members/desht_08)
 * **Construction Wands: Revived**: [NadienDev](https://curseforge.com/members/nadiendev)
 * **Pipe Connector**: [Heaser](https://curseforge.com/members/heaser)
 * **Villagers' Wand**: [EightySeven](https://curseforge.com/members/eightyseven)
@@ -199,7 +231,12 @@ This mod allows you to right click chains between two blocks such as fences to c
 * [Apothic Spawners](https://curseforge.com/minecraft/mc-mods/apothic-spawners) - Allows you to pick up spawners with silk touch, adds a new enchantment to drop mob eggs, and allows changing spawner types with mob eggs as well as enhancing spawners with other items
 * [Rechiseled](https://curseforge.com/minecraft/mc-mods/rechiseled) - Adds chisels that you can use to chisel a variety of blocks into many different decorative options
 * [Rechiseled: Create](https://curseforge.com/minecraft/mc-mods/rechiseled-create) - Integrates the rechiseled mod into the Create blocks for even more decorative options
+* [Rechiseled: Chipped](https://curseforge.com/minecraft/mc-mods/rechiseled-chipped) - Allows you to craft chipped blocks using the rechiseled chisels
+* [Chipped](https://curseforge.com/minecraft/mc-mods/chipped) - Adds tons of new variants of blocks that can be crafted with various new workbenches
+* [Athena](https://curseforge.com/minecraft/mc-mods/athena) - Connected textures for all new chipped block variants
 * [Construction Wands: Revived](https://curseforge.com/minecraft/mc-mods/construction-wands-revived) - Adds construction wands you can use to place walls of blocks easily
+* [Modern Dynamics](https://curseforge.com/minecraft/mc-mods/modern-dynamics) - Adds basic modern item pipes and fluid pipes, as well as a wrench
+* [PneumaticCraft: Repressurized](https://curseforge.com/minecraft/mc-mods/pneumaticcraft-repressurized) - Adds pressure generation, compressed air, liquid fuels, pressure chamber crafting, logistics, and more
 * [Pipe Connector](https://curseforge.com/minecraft/mc-mods/pipe-connector) - A craftable utility tool that places pipes from any mod given a starting and ending point
 * [Villagers' Wand](https://curseforge.com/minecraft/mc-mods/villagers-wand) - A utility wand that you can use to manage villagers such as resetting their profession, having them follow you, or freezing them in place
 * [Zipline](https://www.curseforge.com/minecraft/mc-mods/zipline) - A tool like the Satisfactory zipline that allows you to zip around on your electricity wires

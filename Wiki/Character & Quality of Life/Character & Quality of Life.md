@@ -129,6 +129,18 @@ Provides descriptions for all enchantments, so you know exactly what each one do
 
 Completely disables the vanilla recipe book in favor of JEI/EMI, improving performance and providing better recipe management.
 
+### Legendary Tooltips
+
+Provides a nicely styled border around your tooltips. Enhances the visual presentation of item tooltips with decorative borders.
+
+### Advancement Plaques
+
+Adds advancement plaque popups when you get an achievement! Celebrate your progress with attractive visual notifications when completing advancements.
+
+### Longer Chat History
+
+Allows you to see an insanely long chat history. Never lose important chat messages with extended chat history capacity.
+
 ---
 
 ## JEI/EMI Addons
@@ -179,6 +191,14 @@ Adds various useful overlays including lighting overlay (F7), chunk border overl
 
 Adds clientside zooming similar to OptiFine! Press and hold the zoom key to zoom in for better detail viewing.
 
+### Immersive Armor HUD
+
+Adds a nice HUD overlay that more accurately displays your armor. Provides a better visual representation of your armor status than the default vanilla HUD.
+
+### Iris/Oculus Shader Folder
+
+Recolors and reorders shaderpacks in the shaderpack setting tab accordingly. Organizes and enhances the shader selection interface for better shader management.
+
 ---
 
 ## World & Mechanics
@@ -199,6 +219,18 @@ Removes the anvil "too expensive" limitation, allowing you to repair and combine
 
 Enchanting and using the anvil costs the actual amount of XP it should cost rather than the number of levels, making XP management more predictable.
 
+### Easy Anvils
+
+Items stay in the anvil if you leave them there, XP scales less aggressively, and you can rename nametags for free. Improves the anvil experience by making it more user-friendly and less expensive.
+
+### Easy Magic
+
+Enchanting tables can store items, allow reroll, and non-full blocks like torches can be placed between the table and bookshelves. Enhances the enchanting system with quality of life improvements.
+
+### Easy Disenchanting
+
+Allows extracting enchantments off armor/tools onto books with the anvil. Recover valuable enchantments from equipment by transferring them to books, preserving your enchantments for reuse.
+
 ### Nether Portal Fix
 
 Fixes nether portals to use the correct coordinates, preventing portal linking issues.
@@ -218,6 +250,26 @@ Prevents you from trampling farmland when wearing feather falling boots, protect
 ### Followers Teleport Too
 
 When you use a command to teleport somewhere, your followers (tamed animals, villagers, etc.) will be brought with you automatically.
+
+### Crawl on Demand
+
+Adds crawling (default left alt) to easily go prone at any time! Press and hold the crawl key to crouch through tight spaces without needing a trapdoor.
+
+### Cut Through
+
+Allows you to swing your sword through grass blocks! Attack through foliage without destroying it, making combat in overgrown areas much easier.
+
+### Bow Infinity Fix
+
+A bow/crossbow with infinity no longer requires you to have at least one arrow in your inventory. Fixes the infinity enchantment to work as expected without needing a spare arrow.
+
+### Golem Spawn Fix
+
+Fixes small objects such as snow, buttons, and grass obstructing iron golems from spawning. Ensures iron golems spawn correctly even with minor obstructions.
+
+### Bridging Mod
+
+Allows you to easily place blocks right in front of you. Adds bridging to the Java Edition of Minecraft, making it easier to build across gaps by automatically placing blocks ahead of you while sneaking.
 
 ### Liberty's Villagers Revived
 
@@ -256,6 +308,14 @@ Integrates JEI/EMI as the default recipe viewer for quests. Makes it easy to see
 
 ---
 
+## World & Server Management
+
+### Cherished Worlds
+
+Allows favoriting worlds or servers in both single/multiplayer browsers! Mark your favorite worlds and servers for quick access in the game browser.
+
+---
+
 ## Server & Admin Tools
 
 ### Inv View
@@ -269,6 +329,14 @@ Color codes and compacts the help command into pages, making command help much m
 ### Advanced Backups
 
 Keeps automatic backups of your world, protecting against data loss.
+
+### Load My F***ing Tags
+
+Prevents mods/datapacks from breaking entire sections of the game. Ensures that tag loading errors don't crash the game or disable major features, providing better error tolerance.
+
+### Simple Datapacks
+
+This mod adds a datapacks folder in the root of your game which automatically loads datapacks into your worlds. SimplyFellas provides a built-in custom compatibility datapack for Butchercraft and several vanilla-based modded mobs that the pack features. Datapacks placed in the datapacks folder will automatically be applied to all new and existing worlds.
 
 ---
 
@@ -318,7 +386,7 @@ Keeps automatic backups of your world, protecting against data loss.
 * **Durability Tooltip**: [SuperMartijn642](https://curseforge.com/members/supermartijn642)
 * **Shulker Box Tooltip**: [MisterPeModder](https://curseforge.com/members/misterpemodder)
 * **Enchantment Descriptions**: [DarkhaxDev](https://curseforge.com/members/darkhaxdev)
-* **Elytra Slot / Polymorph**: [TheIllusiveC4](https://curseforge.com/members/theillusivec4)
+* **Elytra Slot / Polymorph / Cherished Worlds**: [TheIllusiveC4](https://curseforge.com/members/theillusivec4)
 * **Elytra Trims**: [KiKuGie](https://curseforge.com/members/kikugie)
 * **Tool Trims**: [ThePotatoArchivist](https://modrinth.com/user/ThePotatoArchivist)
 * **Jade / Jade Additions**: [Snownee](https://curseforge.com/members/snownee)
@@ -326,7 +394,7 @@ Keeps automatic backups of your world, protecting against data loss.
 * **Just Enough Items**: [mezz](https://curseforge.com/members/mezz)
 * **EMI**: [EmilyPloszaj](https://curseforge.com/members/emilyploszaj)
 * **Just Enough Breeding**: [Christofmeg](https://curseforge.com/members/christofmeg)
-* **Just Enough Effect Descriptions / Supplementaries**: [MehVahdJukaar](https://curseforge.com/members/mehvahdjukaar)
+* **Just Enough Effect Descriptions / Supplementaries / Fast Paintings**: [MehVahdJukaar](https://curseforge.com/members/mehvahdjukaar)
 * **Just Enough Professions**: [Mrbysco](https://curseforge.com/members/mrbysco)
 * **Not Enough Recipe Book**: [SSKirillSS](https://curseforge.com/members/sskirillss)
 * **More Overlays Updated**: [RiDGo8](https://curseforge.com/members/ridgo8)
@@ -338,6 +406,16 @@ Keeps automatic backups of your world, protecting against data loss.
 * **Just Enough Immersive Multiblocks**: [aronson_1](https://curseforge.com/members/aronson_1)
 * **Crafting on a Stick**: [OfekN_](https://curseforge.com/members/ofekn_)
 * **FTBTeams / FTBChunks / FTBQuests / FTB XMod Compat**: [FTB](https://curseforge.com/members/ftb)
+* **Easy Anvils / Easy Magic / Cut Through / Fast Item Frames**: [Fuzs](https://curseforge.com/members/fuzs)
+* **Bow Infinity Fix**: [Parker8283](https://curseforge.com/members/parker8283)
+* **Golem Spawn Fix**: [bo_bo0](https://curseforge.com/members/bo_bo0)
+* **Legendary Tooltips / Advancement Plaques**: [Grend_G](https://curseforge.com/members/grend_g)
+* **Iris/Oculus Shader Folder**: [SpacEagle17](https://curseforge.com/members/spaceagle17)
+* **Load My F***ing Tags**: [Blodhgarm](https://curseforge.com/members/blodhgarm)
+* **Longer Chat History**: [TheOriginalGolem](https://curseforge.com/members/theoriginalgolem)
+* **Bridging Mod**: [CG360](https://curseforge.com/members/cg360)
+* **Crawl on Demand**: [Talilon](https://curseforge.com/members/talilon)
+* **Simple Datapacks**: [BizCub](https://curseforge.com/members/bizcub)
 
 ### Mods
 
@@ -368,6 +446,9 @@ Keeps automatic backups of your world, protecting against data loss.
 * [Shulker Box Tooltip](https://curseforge.com/minecraft/mc-mods/shulkerboxtooltip) - Adds a tooltip to shulker boxes displaying their contents
 * [Enchantment Descriptions](https://curseforge.com/minecraft/mc-mods/enchantment-descriptions) - Provides descriptions for all enchantments
 * [Not Enough Recipe Book](https://curseforge.com/minecraft/mc-mods/notenoughrecipebook) - Disables the vanilla recipe book in favor of JEI/EMI
+* [Legendary Tooltips](https://curseforge.com/minecraft/mc-mods/legendary-tooltips) - Provides a nicely styled border around your tooltips
+* [Advancement Plaques](https://curseforge.com/minecraft/mc-mods/advancement-plaques) - Adds advancement plaque popups when you get an achievement!
+* [Longer Chat History](https://curseforge.com/minecraft/mc-mods/longer-chat-history) - Allows you to see an insanely long chat history
 
 #### JEI/EMI Addons
 * [Just Enough Breeding](https://curseforge.com/minecraft/mc-mods/justenoughbreeding) - Provides breeding information tabs in JEI
@@ -383,18 +464,28 @@ Keeps automatic backups of your world, protecting against data loss.
 #### Visual & Overlays
 * [More Overlays Updated](https://curseforge.com/minecraft/mc-mods/more-overlays-updated) - Adds lighting overlay, chunk border overlay, and more (F7 keybind)
 * [Zume](https://curseforge.com/minecraft/mc-mods/zume) - Adds clientside zooming similar to OptiFine
+* [Immersive Armor HUD](https://curseforge.com/minecraft/mc-mods/immersive-armor-hud) - Adds a nice HUD overlay that more accurately displays your armor
+* [Iris/Oculus Shader Folder](https://curseforge.com/minecraft/mc-mods/iris-shader-folder) - Recolors and reorders shaderpacks in the shaderpack setting tab accordingly
 
 #### World & Mechanics
 * [Amendments](https://curseforge.com/minecraft/mc-mods/amendments) - Adds cauldron potion mixing, more animations, more block combinations, and much more
 * [Supplementaries](https://curseforge.com/minecraft/mc-mods/supplementaries) - Adds various Minecraft-like objects that fill in the gaps that vanilla Minecraft has
 * [Anvil Never Too Expensive](https://curseforge.com/minecraft/mc-mods/anvil-never-too-expensive) - Removes the anvil "too expensive" limitation
 * [Flat EXP Costs](https://curseforge.com/minecraft/mc-mods/flat-exp-costs) - Enchanting and using the anvil costs the actual amount of XP rather than levels
+* [Easy Anvils](https://curseforge.com/minecraft/mc-mods/easy-anvils) - Items stay in the anvil if you leave them there, XP scales less aggressively, and you can rename nametags for free
+* [Easy Magic](https://curseforge.com/minecraft/mc-mods/easy-magic) - Enchanting tables can store items, allow reroll, and non-full blocks like torches can be placed between the table and bookshelves
+* [Easy Disenchanting](https://curseforge.com/minecraft/mc-mods/easy-disenchanting) - Allows extracting enchantments off armor/tools onto books with the anvil
 * [Nether Portal Fix](https://curseforge.com/minecraft/mc-mods/netherportalfix) - Fixes nether portals to use the correct coordinates
 * [Crying Portals](https://curseforge.com/minecraft/mc-mods/crying-portals) - Allows you to make nether portals out of crying obsidian
 * [Useful Snow Golems](https://curseforge.com/minecraft/mc-mods/useful-snow-golems) - Makes snow golems do a very light amount of damage
 * [No Feather Trample](https://curseforge.com/minecraft/mc-mods/no-feather-trample) - Prevents trampling farmland when wearing feather falling boots
 * [Followers Teleport Too](https://curseforge.com/minecraft/mc-mods/followers-teleport-too) - Brings your followers with you when teleporting
 * [Liberty's Villagers Revived](https://curseforge.com/minecraft/mc-mods/libertys-villagers-revived) - Enhanced villager AI and mechanics
+* [Crawl on Demand](https://curseforge.com/minecraft/mc-mods/crawl-on-demand) - Adds crawling (default left alt) to easily go prone at any time!
+* [Cut Through](https://curseforge.com/minecraft/mc-mods/cut-through) - Allows you to swing your sword through grass blocks!
+* [Bow Infinity Fix](https://curseforge.com/minecraft/mc-mods/bow-infinity-fix) - A bow/crossbow with infinity no longer requires you to have at least one arrow in your inventory
+* [Golem Spawn Fix](https://curseforge.com/minecraft/mc-mods/golem-spawn-fix) - Fixes small objects such as snow, buttons, and grass obstructing iron golems from spawning
+* [Bridging Mod](https://curseforge.com/minecraft/mc-mods/bridging-mod) - Allows you to easily place blocks right in front of you. Adds bridging to the Java Edition of Minecraft
 
 #### Authentication & Connection
 * [NeoAuth](https://curseforge.com/minecraft/mc-mods/neoauth) - Allows you to reauthenticate without needing to reboot your game
@@ -405,10 +496,15 @@ Keeps automatic backups of your world, protecting against data loss.
 * [FTBQuests](https://curseforge.com/minecraft/mc-mods/ftb-quests-forge) - A quest progression system for eventual usage with our pack
 * [FTB XMod Compat](https://curseforge.com/minecraft/mc-mods/ftb-xmod-compat) - Integrates JEI/EMI as the default recipe viewer for quests
 
+#### World & Server Management
+* [Cherished Worlds](https://curseforge.com/minecraft/mc-mods/cherished-worlds) - Allows favoriting worlds or servers in both single/multiplayer browsers!
+
 #### Server & Admin Tools
 * [Inv View](https://curseforge.com/minecraft/mc-mods/inv-view-forge) - Allows operators to see inventories and enderchests of players
 * [Compact Help Command](https://curseforge.com/minecraft/mc-mods/compact-help-command) - Color codes and compacts the help command into pages
 * [Advanced Backups](https://www.curseforge.com/minecraft/mc-mods/advanced-backups) - Keeps automatic backups of your world
+* [Load My F***ing Tags](https://curseforge.com/minecraft/mc-mods/lmft) - Prevents mods/datapacks from breaking entire sections of the game
+* [Simple Datapacks](https://curseforge.com/minecraft/mc-mods/simple-datapacks) - This mod adds a datapacks folder in the root of your game which automatically loads datapacks into your worlds. SimplyFellas provides a built-in custom compatibility datapack for Butchercraft and several vanilla-based modded mobs that the pack features
 
 </div>
 

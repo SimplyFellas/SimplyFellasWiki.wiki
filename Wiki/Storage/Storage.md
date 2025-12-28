@@ -150,7 +150,7 @@ This mod allows you to use the Create tanks with the Sophisticated Backpacks flu
 * [Sophisticated Storage](https://curseforge.com/minecraft/mc-mods/sophisticated-storage) - Adds tons more capabilities to chests, barrels, and shulker boxes complete with upgrades
 * [Sophisticated Storage Create Integration](https://curseforge.com/minecraft/mc-mods/sophisticated-storage-create-integration) - Allows sophisticated storage blocks to work with Create contraptions!
 * [Advanced Shulkerboxes](https://curseforge.com/minecraft/mc-mods/advanced-shulkerboxes) - Allows you to right-click and instantly open a shulker box. Crouch and right-click to place it normally
-* [Carry On](https://www.curseforge.com/minecraft/mc-mods/carry-on) - Allows you to pick up any storage block by crouching and right-clicking with both empty hands. Also works on mobs and players
+* [Carry On](https://www.curseforge.com/minecraft/mc-mods/carry-on) - Allows you to pick up storage blocks, mobs, or players by crouching and right-clicking with both empty hands. SimplyFellas is configured so that only storage blocks, mobs, and players can be carried
 * [Carry On Extend](https://www.curseforge.com/minecraft/mc-mods/carry-on-extend) - Allows you to crouch and press Q to throw anything you're holding. Crouch and scroll to adjust the power
 * [Sophisticated Backpacks](https://curseforge.com/minecraft/mc-mods/sophisticated-backpacks) - Adds various types of backpacks, as well as backpack upgrades. Useful for mining or holding items easily
 * [Sophisticated Backpacks Create Integration](https://curseforge.com/minecraft/mc-mods/sophisticated-backpacks-create-integration) - Allows you to use sophisticated backpacks with various Create contraptions

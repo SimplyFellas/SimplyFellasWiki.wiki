@@ -126,6 +126,10 @@ Optimizes the entire Minecraft networking stack. Implements RecastLib and optimi
 
 Fixes the "error sending packet clientbound" error that frequently spams the console on Vanilla 1.21.1. Prevents console spam and potential connection issues.
 
+### Fast IP Ping
+
+Faster IP lookup and connection time to servers. Optimizes the server connection process, reducing the time it takes to connect to multiplayer servers.
+
 ---
 
 ## Quality of Life Optimizations
@@ -159,6 +163,26 @@ Optimizes the logic behind the workbench crafting and recipes. Significantly imp
 ### FastFurnace
 
 Optimizes the logic behind the furnace smelting. Reduces processing overhead for furnaces, improving performance when smelting large quantities of items.
+
+### Client Crafting
+
+No longer waits for a server response while crafting and syncs response at the end. Improves crafting responsiveness by handling crafting on the client side, reducing lag when crafting items.
+
+---
+
+## Entity & Rendering Optimizations
+
+### Does it Tick?
+
+Speeds up the server by allocating less resources to further away objects and entities. Optimizes entity ticking by reducing processing for distant entities, improving server performance especially in large worlds.
+
+### Fast Paintings
+
+Optimizes paintings by making them blocks. Significantly improves performance when many paintings are present by converting paintings to a more efficient block-based rendering system.
+
+### Fast Item Frames
+
+Allows you to dye item frames and also enhances their performance. Improves item frame rendering performance while adding the ability to customize item frames with dyes.
 
 ---
 
@@ -220,7 +244,7 @@ This mod replaces the default options.txt with preloaded configuration for first
 
 * **AI Improvements**: [QueenOfMissiles](https://curseforge.com/members/queenofmissiles)
 * **Borderless Window**: [nimueller](https://curseforge.com/members/nimueller)
-* **Smooth Chunk Save / Chunk Sending / Fix GPU Memory Leak**: [someaddon](https://curseforge.com/members/someaddon)
+* **Smooth Chunk Save / Chunk Sending / Fix GPU Memory Leak / Client Crafting**: [someaddon](https://curseforge.com/members/someaddon)
 * **Concurrent Chunk Management (C2ME)**: [ishlandmc](https://curseforge.com/members/ishlandmc)
 * **Create: Better FPS**: [moepus](https://curseforge.com/members/moepus)
 * **Create: Smart Bounds**: [LiukRast](https://curseforge.com/members/liukrast)
@@ -232,13 +256,16 @@ This mod replaces the default options.txt with preloaded configuration for first
 * **Krypton FNP**: [04find](https://curseforge.com/members/04find)
 * **Lithium / Sodium**: [JellySquid](https://curseforge.com/members/jellysquid)
 * **Sodium Extra / Reese's Sodium Options**: [FlashyReese](https://curseforge.com/members/flashyreese)
-* **Sodium Leaf Culling**: [Txni](https://curseforge.com/members/txni)
+* **Sodium Leaf Culling / Does it Tick? / Easy Disenchanting / Immersive Armor HUD**: [Txni](https://curseforge.com/members/txni)
 * **Sodium Shadowy Path Blocks**: [Rynnavinx](https://curseforge.com/members/rynnavinx)
 * **Colorwheel & Colorwheel Patcher**: [djefrey](https://curseforge.com/members/djefrey)
 * **ModernFix**: [embeddedt](https://curseforge.com/members/embeddedt)
 * **NoChatReports**: [Aizistral](https://curseforge.com/members/aizistral)
 * **Too Fast**: [Noobanidus](https://curseforge.com/members/noobanidus)
 * **FastWorkbench / FastFurnace**: [Shadows_of_Fire](https://curseforge.com/members/shadows_of_fire)
+* **Fast Paintings**: [MehVahdJukaar](https://curseforge.com/members/mehvahdjukaar)
+* **Fast Item Frames**: [Fuzs](https://curseforge.com/members/fuzs)
+* **Fast IP Ping**: [Fallen_Breath](https://curseforge.com/members/fallen_breath)
 * **Your Options Shall Be Respected**: [shedaniel](https://curseforge.com/members/shedaniel)
 
 ### Mods
@@ -275,10 +302,17 @@ This mod replaces the default options.txt with preloaded configuration for first
 #### Network Optimizations
 * [Krypton FNP](https://curseforge.com/minecraft/mc-mods/krypton-fnp) - Optimizes the entire Minecraft networking stack, implements RecastLib and optimizes client/server networking
 * [Disconnect Packet Fix](https://curseforge.com/minecraft/mc-mods/disconnect-packet-fix) - Fixes the "error sending packet clientbound" error that frequently spams the console on Vanilla 1.21.1
+* [Fast IP Ping](https://curseforge.com/minecraft/mc-mods/fast-ip-ping) - Faster IP lookup and connection time to servers
 
 #### Crafting & Furnace Optimizations
 * [FastWorkbench](https://curseforge.com/minecraft/mc-mods/fastworkbench) - Optimizes the logic behind the workbench crafting and recipes
 * [FastFurnace](https://curseforge.com/minecraft/mc-mods/fastfurnace) - Optimizes the logic behind the furnace smelting
+* [Client Crafting](https://curseforge.com/minecraft/mc-mods/client-crafting) - No longer waits for a server response while crafting and syncs response at the end
+
+#### Entity & Rendering Optimizations
+* [Does it Tick?](https://curseforge.com/minecraft/mc-mods/does-it-tick) - Speeds up the server by allocating less resources to further away objects and entities
+* [Fast Paintings](https://curseforge.com/minecraft/mc-mods/fast-paintings) - Optimizes paintings by making them blocks
+* [Fast Item Frames](https://curseforge.com/minecraft/mc-mods/fast-item-frames) - Allows you to dye item frames and also enhances their performance
 
 #### Quality of Life Optimizations
 * [Fast Boot](https://curseforge.com/minecraft/mc-mods/fastboot) - Decreases the amount of time it takes to boot the game by delaying data conversion and processing
