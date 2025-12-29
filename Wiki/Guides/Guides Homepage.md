@@ -14,6 +14,10 @@ Comprehensive guides for mastering SimplyFellas, from first steps to advanced au
 
 First steps, essential mods, basic setup, and navigation.
 
+### [Create a Server](Create-a-Server)
+
+Complete guide to setting up and configuring a SimplyFellas dedicated server. Essential for server administrators and multiplayer hosting.
+
 ---
 
 ## Automation Guides
@@ -63,6 +67,8 @@ Building materials, decorative blocks, furniture, visual enhancements.
 **Intermediate:** Power Generation → Transportation & Logistics → Advanced Mechanics
 
 **Advanced:** Advanced Mechanics → Decorative Building
+
+**Server Admins:** Create a Server → Getting Started (for reference)
 
 ---
 

@@ -66,6 +66,9 @@ SimplyFellas includes comprehensive guides to help you master every aspect of th
 ### [Getting Started](Getting-Started)
 Your first steps in SimplyFellas - essential mods, basic setup, and navigation
 
+### [Create a Server](Create-a-Server)
+Complete guide to setting up and configuring a SimplyFellas dedicated server. Essential for server administrators and multiplayer hosting.
+
 ### [Basic Automation](Basic-Automation)
 Introduction to Create automation - power generation, simple contraptions, and first projects
 
@@ -104,6 +107,8 @@ New to SimplyFellas? Here's where to begin:
 2. **Explore [Basic Automation](Basic-Automation)** - Learn Create basics and your first automations
 3. **Check [Character & Quality of Life](Character-&-Quality-of-Life)** - Discover helpful QoL features
 4. **Browse the [Guides Section](Guides-Homepage)** - Comprehensive guides for all aspects of the modpack
+
+**Want to Host a Server?** Check out our comprehensive **[Create a Server Guide](Create-a-Server)** for complete server setup instructions.
 
 ---
 
