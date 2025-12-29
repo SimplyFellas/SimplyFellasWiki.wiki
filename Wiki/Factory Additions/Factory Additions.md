@@ -34,6 +34,14 @@ Alloy forges for early-game ore duplication.
 
 <img src="Wiki/Factory Additions/Alloy Forging.png" alt="Alloy Forgery" class="inline-image">
 
+### Iron Furnaces
+
+Adds different tiers of furnaces that cook at various faster speeds. Upgrade from basic furnaces to faster iron, gold, diamond, emerald, obsidian, and netherite furnaces. Each tier processes items more quickly than the last, making smelting operations much more efficient.
+
+### Morph-o-Tool
+
+A wrench that can be combined with any number of wrenches to take on their same capabilities. The one wrench for every mod! Consolidate all your modded wrenches into a single, versatile tool that works with Create, Immersive Engineering, and other mods' wrenches.
+
 ### Modular Routers
 
 Item routers for pulling, sending, placing, breaking, sorting, and more.
@@ -88,6 +96,10 @@ Almost Unified integration that unifies the resources from Immersive Engineering
 ### Immersive Aircraft
 
 This mod adds various types of aircrafts that you can craft from biplanes to airships to more! Take to the skies with Immersive Engineering-powered aircraft for faster transportation and exploration.
+
+### Engineered Compatibility
+
+Compatibility pack that integrates Immersive Engineering into a number of different mods. Enhances compatibility between Immersive Engineering and other mods in the pack, providing better integration and recipe compatibility across different mod systems.
 
 ---
 
@@ -147,17 +159,17 @@ Adds pressure generation, compressed air, liquid fuels, pressure chamber craftin
 
 ---
 
-## Utility Tools
+## Magic & Alchemy
 
-### Pipe Connector
+### Theurgy
 
-Tool that automatically places pipes between two points.
+A magic mod based around classical alchemy. Start by crafting the Hermetica book for your guide on all things alchemical. Explore the art of alchemy with a comprehensive system that allows you to transmute materials, create powerful items, and master the classical elements through alchemical processes.
 
-### Villagers' Wand
+### Extra Alchemy
 
-Manage villagers - reset profession, make follow, freeze in place.
+Adds tons of new Vanilla-friendly potions, vials, a potion bag, potion rings, and more. Expands the potion system with new effects, convenient storage solutions for potions, and wearable items that provide potion effects. Includes a potion bag for carrying multiple potions and potion rings that grant passive effects when worn.
 
-<img src="Wiki/Factory Additions/VillagersWand.png" alt="Villagers Wand" class="inline-image">
+---
 
 ### Zipline
 
@@ -200,6 +212,11 @@ This mod allows you to right click chains between two blocks such as fences to c
 ### Authors
 
 * **Alloy Forgery**: [gliscowo](https://curseforge.com/members/gliscowo)
+* **Iron Furnaces**: [XenoMustache](https://curseforge.com/members/xenomustache)
+* **Morph-o-Tool**: [Vazkii](https://curseforge.com/members/vazkii)
+* **Theurgy**: [kli_kli](https://curseforge.com/members/kli_kli)
+* **Extra Alchemy**: [zabi94](https://curseforge.com/members/zabi94)
+* **Engineered Compatibility**: [VoidsongDragonfly](https://curseforge.com/members/voidsongdragonfly)
 * **CC: Tweaked**: [squiddev](https://modrinth.com/user/squiddev)
 * **Modular Routers**: [desht_08](https://curseforge.com/members/desht_08)
 * **Apothic Spawners**: [Shadows_of_Fire](https://curseforge.com/members/shadows_of_fire)
@@ -226,6 +243,8 @@ This mod allows you to right click chains between two blocks such as fences to c
 ### Mods
 
 * [Alloy Forgery](https://curseforge.com/minecraft/mc-mods/alloy-forgery) - Adds different variations of alloy forges that allow you to achieve basic ore duplication
+* [Iron Furnaces](https://curseforge.com/minecraft/mc-mods/iron-furnaces) - Adds different tiers of furnaces that cook at various faster speeds
+* [Morph-o-Tool](https://curseforge.com/minecraft/mc-mods/morph-o-tool) - A wrench that can be combined with any number of wrenches to take on their same capabilities. The one wrench for every mod!
 * [CC: Tweaked](https://modrinth.com/mod/cc-tweaked) - ComputerCraft mod that adds various computers and blocks such as turtles that can be programmed in Lua
 * [Modular Routers](https://curseforge.com/minecraft/mc-mods/modular-routers) - Adds item routers which can pull, send, place, break, drop, absorb, fling, sort, void, interact, and more with any item
 * [Apothic Spawners](https://curseforge.com/minecraft/mc-mods/apothic-spawners) - Allows you to pick up spawners with silk touch, adds a new enchantment to drop mob eggs, and allows changing spawner types with mob eggs as well as enhancing spawners with other items
@@ -242,6 +261,8 @@ This mod allows you to right click chains between two blocks such as fences to c
 * [Zipline](https://www.curseforge.com/minecraft/mc-mods/zipline) - A tool like the Satisfactory zipline that allows you to zip around on your electricity wires
 * [Advanced Peripherals](https://curseforge.com/minecraft/mc-mods/advanced-peripherals) - Adds tons of things like turtles, items, peripherals, and tons of integrations between mods
 * [Connectible Chains](https://curseforge.com/minecraft/mc-mods/connectible-chains-forge) - This mod allows you to right click chains between two blocks such as fences to create essentially a chain rope. This chain rope can be ziplined on with the Zipline!
+* [Theurgy](https://curseforge.com/minecraft/mc-mods/theurgy) - A magic mod based around classical alchemy. Start by crafting the Hermetica book for your guide on all things alchemical
+* [Extra Alchemy](https://curseforge.com/minecraft/mc-mods/extra-alchemy) - Adds tons of new Vanilla-friendly potions, vials, a potion bag, potion rings, and more
 
 #### Immersive Engineering
 * [Immersive Engineering](https://curseforge.com/minecraft/mc-mods/immersive-engineering) - Adds tons of machines, multiblock structures, and recipes to the game! The ultimate electricity mod
@@ -253,6 +274,7 @@ This mod allows you to right click chains between two blocks such as fences to c
 * [Almost Unified](https://curseforge.com/minecraft/mc-mods/almost-unified) - Unifies different resources from different mods
 * [AU: Immersive Engineering](https://curseforge.com/minecraft/mc-mods/almost-unified-ie) - Almost Unified integration that unifies the resources from Immersive Engineering
 * [Immersive Aircraft](https://curseforge.com/minecraft/mc-mods/immersive-aircraft) - This mod adds various types of aircrafts that you can craft from biplanes to airships to more!
+* [Engineered Compatibility](https://curseforge.com/minecraft/mc-mods/engineered-compatibility) - Compatibility pack that integrates Immersive Engineering into a number of different mods
 
 </div>
 

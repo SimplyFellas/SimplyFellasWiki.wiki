@@ -55,6 +55,10 @@ Adds tons more capabilities to chests, barrels, and shulker boxes complete with 
 
 Allows sophisticated storage blocks to work with Create contraptions! Integrate your enhanced chests and barrels directly into your Create automation systems for seamless item handling.
 
+### Sophisticated Storage in Motion
+
+Allows you to use sophisticated storage objects on minecarts and boats! Transport your enhanced chests, barrels, and other sophisticated storage containers on rails or waterways. Perfect for mobile storage solutions and transportation logistics using Create's minecart systems.
+
 ---
 
 ## Portable Storage
@@ -139,7 +143,7 @@ This mod allows you to use the Create tanks with the Sophisticated Backpacks flu
 * **Advanced Shulkerboxes**: [henkelmax](https://curseforge.com/members/henkelmax)
 * **Carry On**: [Tschipp](https://curseforge.com/members/tschipp)
 * **Carry On Extend**: [LirxOwO](https://curseforge.com/members/lirxowo)
-* **Sophisticated Backpacks / Sophisticated Backpacks Create Integration / Sophisticated Storage / Sophisticated Storage Create Integration**: [P3pp3rF1y](https://curseforge.com/members/p3pp3rf1y)
+* **Sophisticated Backpacks / Sophisticated Backpacks Create Integration / Sophisticated Storage / Sophisticated Storage Create Integration / Sophisticated Storage in Motion**: [P3pp3rF1y](https://curseforge.com/members/p3pp3rf1y)
 * **Create Stuff and Additions Tank Fix**: [swzo](https://curseforge.com/members/swzo)
 * **Trash Cans**: [SuperMartijn642](https://curseforge.com/members/supermartijn642)
 
@@ -149,6 +153,7 @@ This mod allows you to use the Create tanks with the Sophisticated Backpacks flu
 * [Functional Storage](https://curseforge.com/minecraft/mc-mods/functional-storage) - Adds various drawers as well as drawer upgrades and other useful capabilities
 * [Sophisticated Storage](https://curseforge.com/minecraft/mc-mods/sophisticated-storage) - Adds tons more capabilities to chests, barrels, and shulker boxes complete with upgrades
 * [Sophisticated Storage Create Integration](https://curseforge.com/minecraft/mc-mods/sophisticated-storage-create-integration) - Allows sophisticated storage blocks to work with Create contraptions!
+* [Sophisticated Storage in Motion](https://curseforge.com/minecraft/mc-mods/sophisticated-storage-in-motion) - Allows you to use sophisticated storage objects on minecarts and boats!
 * [Advanced Shulkerboxes](https://curseforge.com/minecraft/mc-mods/advanced-shulkerboxes) - Allows you to right-click and instantly open a shulker box. Crouch and right-click to place it normally
 * [Carry On](https://www.curseforge.com/minecraft/mc-mods/carry-on) - Allows you to pick up storage blocks, mobs, or players by crouching and right-clicking with both empty hands. SimplyFellas is configured so that only storage blocks, mobs, and players can be carried
 * [Carry On Extend](https://www.curseforge.com/minecraft/mc-mods/carry-on-extend) - Allows you to crouch and press Q to throw anything you're holding. Crouch and scroll to adjust the power

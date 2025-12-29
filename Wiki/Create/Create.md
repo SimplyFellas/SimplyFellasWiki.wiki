@@ -92,6 +92,12 @@ Create - Automation mod using rotational power. Build factories, train networks,
 
 **Create: Ender Link** - Adds ender vaults and ender tanks controlled by frequency!
 
+**Create: Better Motors** - Addon for Crafts & Additions which adds various tiers of electric motors. Expands the electric motor options available in Create with multiple tiers for different power requirements.
+
+**Create: Transmission!** - Adds the transmission chain which is a cleaner solution to the encased chain drive in various different setups. Provides an alternative to encased chain drives for power transmission.
+
+**Create: Blocks & Bogies** - Adds an abundance of different bogie styles to choose from when creating multiblock trains. Customize your train designs with various bogie options for different train configurations.
+
 ---
 
 ## Villagers & Trading
@@ -127,6 +133,8 @@ Create - Automation mod using rotational power. Build factories, train networks,
 **Create: Smart Bounds** - Optimizes Create block rendering.
 
 **Create: Better FPS** - Improves FPS with shaders.
+
+**Create: Threaded Trains** - Runs all calculations of the railway network on a separate thread parallel to the server tick, which greatly improves performance, especially in large networks.
 
 **Colorwheel** - Optimizes Iris shaders with Flywheel.
 
@@ -212,6 +220,10 @@ Create - Automation mod using rotational power. Build factories, train networks,
 * **CC:C Bridge**: [Sammy_echt](https://curseforge.com/members/sammy_echt)
 * **Create: Better CC Recipes**: [the-can-of-soup](https://modrinth.com/user/the-can-of-soup)
 * **Create: CC Total Logistics**: [xeli](https://modrinth.com/user/xeli)
+* **Create: Threaded Trains**: [MrJulsen](https://curseforge.com/members/mrjulsen)
+* **Create: Better Motors**: [Reggarf](https://curseforge.com/members/reggarf)
+* **Create: Transmission!**: [SerpensSolida](https://curseforge.com/members/serpenssolida)
+* **Create: Blocks & Bogies**: [WeidosOddities](https://curseforge.com/members/weidosoddities)
 * **Colorwheel & Colorwheel Patcher**: [djefrey](https://curseforge.com/members/djefrey)
 
 ### Mods
@@ -247,6 +259,9 @@ Create - Automation mod using rotational power. Build factories, train networks,
 * [Create: Enchantment Industry](https://curseforge.com/minecraft/mc-mods/create-enchantment-industry) - An expansive mod that adds various tools and methods to handle experience and enchantments using the Create mod!
 * [Create: Connected](https://curseforge.com/minecraft/mc-mods/create-connected) - Adds quality of life blocks for Create such as the kinetic bridge, fan catalysts, and more
 * [Create: Ender Link](https://curseforge.com/minecraft/mc-mods/create-ender-link) - Adds ender vaults and ender tanks controlled by frequency!
+* [Create: Better Motors](https://curseforge.com/minecraft/mc-mods/create-better-motors) - Addon for Crafts & Additions which adds various tiers of electric motors
+* [Create: Transmission!](https://curseforge.com/minecraft/mc-mods/create-transmission) - Adds the transmission chain which is a cleaner solution to the encased chain drive in various different setups
+* [Create: Blocks & Bogies](https://curseforge.com/minecraft/mc-mods/create-blocks-bogies) - Adds an abundance of different bogie styles to choose from when creating multiblock trains
 
 #### Villagers & Trading
 * [Create: Better Villager](https://curseforge.com/minecraft/mc-mods/create-better-villager) - Adds a plethora of Create-themed villager professions using Create blocks as workstations!
@@ -264,6 +279,7 @@ Create - Automation mod using rotational power. Build factories, train networks,
 #### Performance & Optimization
 * [Create: Smart Bounds](https://curseforge.com/minecraft/mc-mods/create-smart-bounds) - Optimizes the Create mod's block entity renderbounds
 * [Create: Better FPS](https://curseforge.com/minecraft/mc-mods/create-better-fps) - Improves your FPS while using shader packs with Create
+* [Create: Threaded Trains](https://curseforge.com/minecraft/mc-mods/create-threaded-trains) - Runs all calculations of the railway network on a separate thread parallel to the server tick, which greatly improves performance, especially in large networks
 * [Colorwheel](https://curseforge.com/minecraft/mc-mods/colorwheel) - Optimizes Iris shaders with Flywheel (Create's backend mod)
 * [Colorwheel Patcher](https://curseforge.com/minecraft/mc-mods/colorwheel-patcher) - Patches various shader packs to work with Flywheel
 

@@ -139,9 +139,11 @@ Pre-trimmed armor and tools in loot tables.
 
 <img src="Wiki/Creatures/Naturally Trimmed.png" alt="Naturally Trimmed" class="inline-image">
 
-### More Dragon Eggs
+## Mob Tweaks & Enhancements
 
-Ender dragon drops egg on every death.
+### Wither Skeleton Tweaks
+
+Adds wither skull fragments that drop whenever a skull doesn't drop, as well as automatic conversion from skeletons to wither skeletons in the nether. Makes obtaining wither skulls more consistent by providing fragments even when skulls don't drop, and transforms regular skeletons into wither skeletons when they spawn in the Nether, increasing your chances of getting wither-related drops.
 
 ---
 
@@ -202,9 +204,9 @@ Ender dragon drops egg on every death.
 * **Mowzie's Mobs**: [bobmowzie](https://curseforge.com/members/bobmowzie)
 * **Tide**: [Lightning64](https://curseforge.com/members/lightning64)
 * **More Axolotl Variants**: [AkashiiKun69](https://curseforge.com/members/akashiikun69)
-* **More Dragon Eggs**: [Darkere](https://curseforge.com/members/darkere)
 * **Naturally Trimmed**: [majo24](https://curseforge.com/members/majo24)
 * **Productive Bees**: [LobsterJonn](https://curseforge.com/members/lobsterjonn)
+* **Wither Skeleton Tweaks**: [Shadows_of_Fire](https://curseforge.com/members/shadows_of_fire)
 * **Modular Bees**: [Glodblock](https://curseforge.com/members/glodblock)
 * **Modern Chickens**: [MajorBonghits](https://curseforge.com/members/majorbonghits)
 * **Tiny Dragons**: [Mizz](https://curseforge.com/members/mizz)
@@ -222,13 +224,13 @@ Ender dragon drops egg on every death.
 * [Mowzie's Mobs](https://curseforge.com/minecraft/mc-mods/mowzies-mobs) - Adds various new structures and boss mobs
 * [Tide](https://curseforge.com/minecraft/mc-mods/tide) - Heavily expands upon fishing offering 60+ new types of fish as well as bait and bobbers
 * [More Axolotl Variants](https://curseforge.com/minecraft/mc-mods/mavm) - Overhauls the vanilla axolotls to have various different types
-* [More Dragon Eggs](https://curseforge.com/minecraft/mc-mods/more-dragon-eggs) - Changes the ender dragon to drop a dragon egg upon every death, instead of just the first time
 * [Naturally Trimmed](https://curseforge.com/minecraft/mc-mods/naturally-trimmed) - Alters the vanilla loot tables for both spawned mobs and generated loot to include pre-trimmed armors and tools
 * [Productive Bees](https://curseforge.com/minecraft/mc-mods/productivebees) - This mod adds variations of bees that live in beehives and produce various resources
 * [Modular Bees](https://curseforge.com/minecraft/mc-mods/modular-bees) - Adds multiblock beehives for Productive Bees and more
 * [Modern Chickens](https://curseforge.com/minecraft/mc-mods/modern-chickens) - The classic Chickens/Roost mod where you can collect, analyze and breed, and automate variations of chickens that produce various resources
 * [Tiny Dragons](https://curseforge.com/minecraft/mc-mods/tiny-dragons) - Adds dragon eggs you can find in random loot containers which you can raise and control
 * [Illager Invasion](https://curseforge.com/minecraft/mc-mods/illager-invasion) - Vastly expands the types of illagers, also adding new structures and items
+* [Wither Skeleton Tweaks](https://curseforge.com/minecraft/mc-mods/wither-skeleton-tweaks) - Adds wither skull fragments that drop whenever a skull doesn't drop, as well as automatic conversion from skeletons to wither skeletons in the nether
 
 </div>
 

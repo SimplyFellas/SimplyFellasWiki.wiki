@@ -123,6 +123,16 @@ Overhauls vanilla structures to be larger, more complex, and more rewarding.
 
 Adds explorable structures throughout the world. Vanilla-friendly, adventure-focused.
 
+## Structure Enhancements
+
+### Repeatable Trial Vaults
+
+Allows you to use trial vaults again after claiming them with a key! No longer are trial vaults a one-time experience - reuse them to farm loot and challenge yourself repeatedly. Perfect for players who want to continue benefiting from trial vault structures.
+
+### End Portal Recipe
+
+Makes the end portal frames craftable and also able to be picked up with silk touch. Provides an alternative way to obtain end portal frames through crafting, and allows you to collect existing frames using silk touch. Makes end portal construction more flexible and accessible.
+
 ---
 
 
@@ -214,6 +224,10 @@ Adds explorable structures throughout the world. Vanilla-friendly, adventure-foc
 * **Explorify**:
   * [bebebea_loste](https://curseforge.com/members/bebebea_loste)
 
+* **Structure Enhancements**:
+  * **Repeatable Trial Vaults**: [Buuz135](https://curseforge.com/members/buuz135)
+  * **End Portal Recipe**: [Serilum](https://curseforge.com/members/serilum)
+
 ### Mods
 
 #### Moog's Structures Mods
@@ -241,6 +255,8 @@ Adds explorable structures throughout the world. Vanilla-friendly, adventure-foc
 #### Explorify
 
 * [Explorify](https://curseforge.com/minecraft/mc-mods/explorify) - Adds various explorable structures to the world that encourage adventure and discovery
+* [Repeatable Trial Vaults](https://curseforge.com/minecraft/mc-mods/repeatable-trial-vaults) - Allows you to use trial vaults again after claiming them with a key!
+* [End Portal Recipe](https://curseforge.com/minecraft/mc-mods/end-portal-recipe) - Makes the end portal frames craftable and also able to be picked up with silk touch
 
 </div>
 

@@ -67,6 +67,10 @@ Adds a trash slot to your inventory where you can quickly dispose of unwanted it
 
 Adds a backpack tab for fast access within your inventory so you don't have to keep heading back out and back in! Quickly access your backpack contents without closing your inventory, making item management much more convenient.
 
+### Akashic Tome
+
+Adds a book that can store all of your modded books in one! Consolidate all your guidebooks, manuals, and reference materials into a single, convenient tome. Perfect for managing the many guidebooks from different mods without cluttering your inventory.
+
 ### Crafting on a Stick
 
 Adds tons of useful tools such as a crafting table on a stick, anvil on a stick, smithing table on a stick, and more. Carry portable versions of these essential workstations with you wherever you go!
@@ -164,6 +168,10 @@ Adds information about mob drops, ore generation, and other world generation det
 ### Just Enough Immersive Multiblocks
 
 Allows you to see all the Immersive Engineering multiblocks in your JEI recipe viewer! Makes it easy to browse and learn about the various multiblock structures available in Immersive Engineering.
+
+### Smithing Template Viewer for JEI/EMI
+
+Lets you preview what smithing templates look like on armor from within JEI. See how different smithing templates will appear on your armor pieces before crafting, making it easier to choose the perfect template design.
 
 ---
 
@@ -278,6 +286,10 @@ This mod has been configured to:
 - Allow clerics to throw potions at players within 10 blocks
 - Allow you to feed villagers various food items to heal them
 
+### Trade Cycling
+
+Adds a button to quickly refresh villager trades! No more breaking and replacing workstations repeatedly. Simply use the trade cycling button to refresh a villager's trade offers instantly, making villager trading much more convenient and less tedious.
+
 ---
 
 ## Authentication & Connection
@@ -285,6 +297,10 @@ This mod has been configured to:
 ### NeoAuth
 
 Allows you to reauthenticate without needing to reboot your game. If you experience authentication issues or need to refresh your session, you can do so without restarting Minecraft.
+
+### Better Compatibility Checker
+
+Compares modpack versions when attempting to connect! Prevents connection issues by checking if your modpack version matches the server's version before attempting to join. Helps identify version mismatches that could cause problems, making multiplayer connections smoother and more reliable.
 
 ---
 
@@ -403,6 +419,10 @@ This mod adds a datapacks folder in the root of your game which automatically lo
 * **Liberty's Villagers Revived / Crafting Station**: [Project8gbDeRam](https://curseforge.com/members/project8gbderam)
 * **Sophisticated Backpack Tab**: [YuakmiNeeSan](https://curseforge.com/members/yukamineesan)
 * **NeoAuth**: [Mrbysco](https://curseforge.com/members/mrbysco)
+* **Akashic Tome / Morph-o-Tool**: [Vazkii](https://curseforge.com/members/vazkii)
+* **Better Compatibility Checker**: [Gaz_](https://curseforge.com/members/gaz_)
+* **Trade Cycling**: [henkelmax](https://curseforge.com/members/henkelmax)
+* **Smithing Template Viewer for JEI/EMI / Repeatable Trial Vaults**: [Buuz135](https://curseforge.com/members/buuz135)
 * **Just Enough Immersive Multiblocks**: [aronson_1](https://curseforge.com/members/aronson_1)
 * **Crafting on a Stick**: [OfekN_](https://curseforge.com/members/ofekn_)
 * **FTBTeams / FTBChunks / FTBQuests / FTB XMod Compat**: [FTB](https://curseforge.com/members/ftb)
@@ -430,6 +450,7 @@ This mod adds a datapacks folder in the root of your game which automatically lo
 * [Polymorph](https://curseforge.com/minecraft/mc-mods/polymorph) - Adds a button to swap between recipes when there are conflicting recipes
 * [Trash Slot](https://curseforge.com/minecraft/mc-mods/trashslot) - Adds a trash slot to your inventory for quick item disposal
 * [Sophisticated Backpack Tab](https://curseforge.com/minecraft/mc-mods/yukamis-sophisticated-backpack-tab) - Adds a backpack tab for fast access within your inventory so you don't have to keep heading back out and back in!
+* [Akashic Tome](https://curseforge.com/minecraft/mc-mods/akashic-tome) - Adds a book that can store all of your modded books in one!
 * [Crafting on a Stick](https://curseforge.com/minecraft/mc-mods/crafting-on-a-stick) - Adds tons of useful tools such as a crafting table on a stick, anvil on a stick, smithing table on a stick, and more
 * [Crafting Station](https://curseforge.com/minecraft/mc-mods/crafting-station-jei-edition-updated) - Adds the classic crafting workbench that stores your items on it and integrates directly into JEI/EMI recipes
 
@@ -456,6 +477,7 @@ This mod adds a datapacks folder in the root of your game which automatically lo
 * [Just Enough Professions](https://curseforge.com/minecraft/mc-mods/just-enough-professions-jep) - Adds informational tabs about villager professions
 * [Just Enough Resources](https://curseforge.com/minecraft/mc-mods/just-enough-resources-jer) - Adds information about mob drops, ore generation, etc.
 * [Just Enough Immersive Multiblocks](https://curseforge.com/minecraft/mc-mods/just-enough-immersive-multiblocks) - Allows you to see all the Immersive Engineering multiblocks in your JEI recipe viewer!
+* [Smithing Template Viewer for JEI/EMI](https://curseforge.com/minecraft/mc-mods/smithing-template-viewer) - Lets you preview what smithing templates look like on armor from within JEI
 
 #### Character Customization
 * [Elytra Trims](https://curseforge.com/minecraft/mc-mods/elytra-trims) - Allows you to use armor trims on your elytra
@@ -481,6 +503,7 @@ This mod adds a datapacks folder in the root of your game which automatically lo
 * [No Feather Trample](https://curseforge.com/minecraft/mc-mods/no-feather-trample) - Prevents trampling farmland when wearing feather falling boots
 * [Followers Teleport Too](https://curseforge.com/minecraft/mc-mods/followers-teleport-too) - Brings your followers with you when teleporting
 * [Liberty's Villagers Revived](https://curseforge.com/minecraft/mc-mods/libertys-villagers-revived) - Enhanced villager AI and mechanics
+* [Trade Cycling](https://curseforge.com/minecraft/mc-mods/trade-cycling) - Adds a button to quickly refresh villager trades!
 * [Crawl on Demand](https://curseforge.com/minecraft/mc-mods/crawl-on-demand) - Adds crawling (default left alt) to easily go prone at any time!
 * [Cut Through](https://curseforge.com/minecraft/mc-mods/cut-through) - Allows you to swing your sword through grass blocks!
 * [Bow Infinity Fix](https://curseforge.com/minecraft/mc-mods/bow-infinity-fix) - A bow/crossbow with infinity no longer requires you to have at least one arrow in your inventory
@@ -489,6 +512,7 @@ This mod adds a datapacks folder in the root of your game which automatically lo
 
 #### Authentication & Connection
 * [NeoAuth](https://curseforge.com/minecraft/mc-mods/neoauth) - Allows you to reauthenticate without needing to reboot your game
+* [Better Compatibility Checker](https://curseforge.com/minecraft/mc-mods/better-compatibility-checker) - Compares modpack versions when attempting to connect!
 
 #### Multiplayer & Team Features
 * [FTBTeams](https://curseforge.com/minecraft/mc-mods/ftb-teams-forge) - For creating teams with shared quest progression and chunks!

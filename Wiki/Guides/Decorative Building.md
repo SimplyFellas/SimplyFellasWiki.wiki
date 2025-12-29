@@ -250,7 +250,7 @@ After mastering building:
 
 This guide provides comprehensive information about building and decoration in SimplyFellas, covering materials, decorative blocks, furniture, and visual enhancements.
 
-**Last Updated**: Guide is current as of modpack version 1.5.2
+**Last Updated**: Guide is current as of modpack version 1.5.3
 
 </div>
 

@@ -222,7 +222,7 @@ After mastering transportation:
 
 This guide provides comprehensive information about transportation and logistics in SimplyFellas, covering trains, hypertubes, and item routing systems.
 
-**Last Updated**: Guide is current as of modpack version 1.5.2
+**Last Updated**: Guide is current as of modpack version 1.5.3
 
 </div>
 
