@@ -263,6 +263,14 @@ When you use a command to teleport somewhere, your followers (tamed animals, vil
 
 Adds crawling (default left alt) to easily go prone at any time! Press and hold the crawl key to crouch through tight spaces without needing a trapdoor.
 
+### Do a Barrel Roll
+
+Adds better flight mechanics with realistic roll, pitch, and yaw while using an elytra. Experience more immersive and natural elytra flight with realistic physics-based controls that make flying feel more dynamic and engaging. Tilt and roll your elytra to navigate with greater precision and style!
+
+### Rolling Down in the Deep
+
+Adds better diving and swimming mechanics with realistic roll, pitch, and yaw adjustments. Transform underwater exploration with enhanced swimming controls that provide realistic physics-based movement. Dive, roll, and maneuver underwater with improved precision and a more immersive swimming experience.
+
 ### Cut Through
 
 Allows you to swing your sword through grass blocks! Attack through foliage without destroying it, making combat in overgrown areas much easier.
@@ -429,6 +437,7 @@ This mod adds a datapacks folder in the root of your game which automatically lo
 * **Easy Anvils / Easy Magic / Cut Through / Fast Item Frames**: [Fuzs](https://curseforge.com/members/fuzs)
 * **Bow Infinity Fix**: [Parker8283](https://curseforge.com/members/parker8283)
 * **Golem Spawn Fix**: [bo_bo0](https://curseforge.com/members/bo_bo0)
+* **Do a Barrel Roll / Rolling Down in the Deep**: [enjarai](https://curseforge.com/members/enjarai)
 * **Legendary Tooltips / Advancement Plaques**: [Grend_G](https://curseforge.com/members/grend_g)
 * **Iris/Oculus Shader Folder**: [SpacEagle17](https://curseforge.com/members/spaceagle17)
 * **Load My F***ing Tags**: [Blodhgarm](https://curseforge.com/members/blodhgarm)
@@ -505,6 +514,8 @@ This mod adds a datapacks folder in the root of your game which automatically lo
 * [Liberty's Villagers Revived](https://curseforge.com/minecraft/mc-mods/libertys-villagers-revived) - Enhanced villager AI and mechanics
 * [Trade Cycling](https://curseforge.com/minecraft/mc-mods/trade-cycling) - Adds a button to quickly refresh villager trades!
 * [Crawl on Demand](https://curseforge.com/minecraft/mc-mods/crawl-on-demand) - Adds crawling (default left alt) to easily go prone at any time!
+* [Do a Barrel Roll](https://curseforge.com/minecraft/mc-mods/do-a-barrel-roll) - Adds better flight mechanics with realistic roll, pitch, and yaw while using an elytra
+* [Rolling Down in the Deep](https://curseforge.com/minecraft/mc-mods/rolling-down-in-the-deep) - Adds better diving and swimming mechanics with realistic roll, pitch, and yaw adjustments
 * [Cut Through](https://curseforge.com/minecraft/mc-mods/cut-through) - Allows you to swing your sword through grass blocks!
 * [Bow Infinity Fix](https://curseforge.com/minecraft/mc-mods/bow-infinity-fix) - A bow/crossbow with infinity no longer requires you to have at least one arrow in your inventory
 * [Golem Spawn Fix](https://curseforge.com/minecraft/mc-mods/golem-spawn-fix) - Fixes small objects such as snow, buttons, and grass obstructing iron golems from spawning
