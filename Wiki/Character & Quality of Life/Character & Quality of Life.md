@@ -358,7 +358,7 @@ Keeps automatic backups of your world, protecting against data loss.
 
 Prevents mods/datapacks from breaking entire sections of the game. Ensures that tag loading errors don't crash the game or disable major features, providing better error tolerance.
 
-### Simple Datapacks
+### Global Packs
 
 This mod adds a datapacks folder in the root of your game which automatically loads datapacks into your worlds. SimplyFellas provides a built-in custom compatibility datapack for Butchercraft and several vanilla-based modded mobs that the pack features. Datapacks placed in the datapacks folder will automatically be applied to all new and existing worlds.
 
@@ -444,7 +444,7 @@ This mod adds a datapacks folder in the root of your game which automatically lo
 * **Longer Chat History**: [TheOriginalGolem](https://curseforge.com/members/theoriginalgolem)
 * **Bridging Mod**: [CG360](https://curseforge.com/members/cg360)
 * **Crawl on Demand**: [Talilon](https://curseforge.com/members/talilon)
-* **Simple Datapacks**: [BizCub](https://curseforge.com/members/bizcub)
+* **Global Packs**: [JTK222](https://curseforge.com/members/jtk222)
 
 ### Mods
 
@@ -539,7 +539,7 @@ This mod adds a datapacks folder in the root of your game which automatically lo
 * [Compact Help Command](https://curseforge.com/minecraft/mc-mods/compact-help-command) - Color codes and compacts the help command into pages
 * [Advanced Backups](https://www.curseforge.com/minecraft/mc-mods/advanced-backups) - Keeps automatic backups of your world
 * [Load My F***ing Tags](https://curseforge.com/minecraft/mc-mods/lmft) - Prevents mods/datapacks from breaking entire sections of the game
-* [Simple Datapacks](https://curseforge.com/minecraft/mc-mods/simple-datapacks) - This mod adds a datapacks folder in the root of your game which automatically loads datapacks into your worlds. SimplyFellas provides a built-in custom compatibility datapack for Butchercraft and several vanilla-based modded mobs that the pack features
+* [Global Packs](https://curseforge.com/minecraft/mc-mods/globalpacks) - This mod adds a datapacks folder in the root of your game which automatically loads datapacks into your worlds. SimplyFellas provides a built-in custom compatibility datapack for Butchercraft and several vanilla-based modded mobs that the pack features
 
 </div>
 

@@ -66,7 +66,7 @@ Copy the following folders and files from your SimplyFellas installation to your
 
 - **`mods/`** folder - Contains all mod JAR files
 - **`config/`** folder - Contains all mod configurations
-- **`datapacks/`** folder - Contains all datapacks (we'll move these later)
+- **`datapacks/`** folder - Contains all datapacks
 
 ### Copying Process
 
@@ -169,7 +169,6 @@ Remove the following mods from your server's `mods` folder:
 - **Modpack Update Checker** - `modpack-update-checker-1.21.1-neoforge-0.15.6.jar`
 - **Reactive Music** - `reactivemusic-1.2.2+1.21.1.jar.jar`
 - **Searchables** - `Searchables-neoforge-1.21.1-1.0.2.jar`
-- **Simple Datapacks** - `simple-datapacks-neoforge-2.3+1.21.1.jar`
 - **Simple Discord Rich Presence** - `SimpleDiscordRichPresence-neoforge-87.0.1-build.49+mc1.21.jar`
 - **Backpack Tab** - `yukamibackpacktab-1.21.1-1.1.1-neoforge.jar`
 
@@ -218,17 +217,9 @@ Now it's time to configure your server for optimal performance and gameplay.
 
 ### 5.1: Datapacks Setup
 
-Move all datapacks from the root `datapacks` folder into your world's datapack directory:
+Make sure all datapacks are in the root `datapacks` folder.
 
-1. Create or navigate to your world folder (generated when you first run the server)
-2. Create a `datapacks` folder inside the world folder:
-   ```
-   world/
-     datapacks/
-   ```
-3. Move all datapack files from the server root `datapacks` folder into `world/datapacks/`
-
-**Note:** The world folder will be created when you first start the server. You can do this step after the initial server run.
+**Note:** The world folder will be created and your datapacks should be copied over when you first start the server. You can check this after the initial server run and copy over your datapacks to the world/datapacks folder if they don't appear by themselves.
 
 ### 5.2: JVM Arguments Configuration
 
@@ -346,7 +337,7 @@ When SimplyFellas updates, you don't need to completely rebuild your server. Fol
 
 - **Mods**: Replace mod JAR files in `mods/` folder
 - **Configs**: Compare and merge configuration changes (some may be player-specific)
-- **Datapacks**: Update datapacks in `world/datapacks/`
+- **Datapacks**: Ensure datapacks replicate to `world/datapacks/`
 - **Server JAR**: Update NeoForge server files if version changed
 
 **Important:** Always read the changelog notes, as some updates may require specific migration steps or have breaking changes.
@@ -366,7 +357,7 @@ When SimplyFellas updates, you don't need to completely rebuild your server. Fol
 
 #### World Generation Errors
 
-- **Check Datapacks**: Ensure datapacks are in `world/datapacks/`, not the root folder
+- **Check Datapacks**: Ensure datapacks are copied to `world/datapacks/`
 - **Verify Mods**: Ensure all server-side mods are present and correct versions
 - **Check Configs**: Some config errors can cause world generation issues
 
@@ -426,7 +417,7 @@ Use this checklist when setting up your server:
 - [ ] Downloaded and installed NeoForge 21.1.217 (or current version)
 - [ ] Copied `mods`, `config`, and `datapacks` folders from SimplyFellas
 - [ ] Removed all client-side mods from server's `mods` folder
-- [ ] Moved datapacks to `world/datapacks/` (after world generation)
+- [ ] Make sure datapacks are in `world/datapacks/` (after world generation)
 - [ ] Configured `user_jvm_args.txt` with appropriate memory settings
 - [ ] Accepted EULA (`eula.txt`)
 - [ ] Configured `server.properties` with recommended settings
