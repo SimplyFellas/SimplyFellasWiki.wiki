@@ -142,7 +142,7 @@ Faster IP lookup and connection time to servers. Optimizes the server connection
 
 This mod decreases the amount of time it takes to boot the game by delaying data conversion and processing. Significantly reduces startup time.
 
-### Borderless Window
+### Cubes Without Borders
 
 This mod allows your game to run in an optimized borderless fullscreen mode. Provides better performance than windowed mode while maintaining the convenience of alt-tabbing.
 
@@ -247,7 +247,7 @@ Automatically configures optimal video and game settings for first-time SimplyFe
 ### Authors
 
 * **AI Improvements**: [QueenOfMissiles](https://curseforge.com/members/queenofmissiles)
-* **Borderless Window**: [nimueller](https://curseforge.com/members/nimueller)
+* **Cubes Without Borders**: [Kira_NT](hhttps://curseforge.com/members/kira_nt)
 * **Smooth Chunk Save / Chunk Sending / Fix GPU Memory Leak / Client Crafting**: [someaddon](https://curseforge.com/members/someaddon)
 * **Concurrent Chunk Management (C2ME)**: [ishlandmc](https://curseforge.com/members/ishlandmc)
 * **Create: Better FPS**: [moepus](https://curseforge.com/members/moepus)
@@ -322,7 +322,7 @@ Automatically configures optimal video and game settings for first-time SimplyFe
 
 #### Quality of Life Optimizations
 * [Fast Boot](https://curseforge.com/minecraft/mc-mods/fastboot) - Decreases the amount of time it takes to boot the game by delaying data conversion and processing
-* [Borderless Window](https://curseforge.com/minecraft/mc-mods/borderless) - Allows your game to run in an optimized borderless fullscreen mode
+* [Cubes Without Borders](https://curseforge.com/minecraft/mc-mods/cubes-without-borders) - Allows your game to run in an optimized borderless fullscreen mode
 * [NoChatReports](https://curseforge.com/minecraft/mc-mods/no-chat-reports) - Makes the chat unreportable which removes Microsoft's ability to track and moderate you
 * [Too Fast](https://curseforge.com/minecraft/mc-mods/too-fast) - Removes the console log spam about players moving too fast
 * [Your Options Shall Be Respected](https://curseforge.com/minecraft/mc-mods/yosbr) - Replaces the default options.txt with preloaded configuration for first time pack installers! Keeps all settings if your options.txt is already detected

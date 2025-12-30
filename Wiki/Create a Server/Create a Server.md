@@ -39,7 +39,7 @@ First, you need to install the correct version of NeoForge that matches SimplyFe
 
 ### Finding the Correct Version
 
-Check your modpack's launcher for the NeoForge version. **As of SimplyFellas version 1.5.6, the correct NeoForge version is 21.1.217.**
+Check your modpack's launcher for the NeoForge version. **As of SimplyFellas version 1.5.7, the correct NeoForge version is 21.1.217.**
 
 [Download NeoForge 21.1.217 Installer →](https://maven.neoforged.net/releases/net/neoforged/neoforge/21.1.217/neoforge-21.1.217-installer.jar)
 
@@ -92,7 +92,7 @@ Client-side mods are designed to run only on the player's computer and interact 
 - Unnecessary resource usage
 - Version conflicts
 
-### Complete Client-Side Mod List (SimplyFellas 1.5.6)
+### Complete Client-Side Mod List (SimplyFellas 1.5.7)
 
 Remove the following mods from your server's `mods` folder:
 
@@ -112,7 +112,7 @@ Remove the following mods from your server's `mods` folder:
 #### Graphics & Rendering Mods
 - **Athena** - `athena-neoforge-1.21-4.0.2.jar`
 - **BetterGrassify** - `BetterGrassify-1.7.0+neoforge.1.21.1.jar`
-- **Borderless Window** - `borderless-neoforge-1.21.4-1.7.3-all.jar`
+- **Cubes Without Borders** - `cwb-neoforge-3.0.0+mc1.21.jar`
 - **Colorwheel Patcher** - `colorwheel_patcher-neoforge-1.0.3+mc1.21.1.jar`
 - **Colorwheel** - `colorwheel-neoforge-1.1.1+mc1.21.1.jar`
 - **Continuity** - `continuity-3.0.0+1.21.neoforge.jar`
