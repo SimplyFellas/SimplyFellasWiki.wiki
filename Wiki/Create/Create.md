@@ -34,22 +34,22 @@ New to Create? Check out these guides:
 
 ## Create Addons
 
-### [Major Expansions](Create/Create-Major-Expansions)
+### [Major Expansions](Create-Major-Expansions)
 Large-scale expansions: Factory Must Grow, Diesel Generators, Crafts & Additions, New Age, Ultimate Factory.
 
-### [Food & Processing](Create/Create-Food-&-Processing)
+### [Food & Processing](Create-Food-&-Processing)
 Food automation: Create: Food, Confectionary, Slice & Dice, Central Kitchen, and more.
 
-### [Utilities & Tools](Create/Create-Utilities-&-Tools)
+### [Utilities & Tools](Create-Utilities-&-Tools)
 Jetpacks, hypertubes, power loaders, mechanical spawners, and utility addons.
 
-### [Decoration & Building](Create/Create-Decoration-&-Building)
+### [Decoration & Building](Create-Decoration-&-Building)
 Copycats, decorative blocks, and building enhancements.
 
-### [Performance & Optimization](Create/Create-Performance)
+### [Performance & Optimization](Create-Performance)
 Performance mods for Create: Smart Bounds, Better FPS, Threaded Trains, Colorwheel.
 
-### [Integrations](Create/Create-Integrations)
+### [Integrations](Create-Integrations)
 Mod integrations: ComputerCraft, Tom's Storage, liquid fuel, and more.
 
 ---

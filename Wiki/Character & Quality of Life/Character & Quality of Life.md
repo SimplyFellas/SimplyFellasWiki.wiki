@@ -21,16 +21,16 @@ Essential quality of life mods that enhance gameplay, improve UI, and streamline
 
 ## Core Features
 
-### [Inventory & Crafting](Character-&-Quality-of-Life/Inventory-&-Crafting)
+### [Inventory & Crafting](Inventory-&-Crafting)
 Crafting improvements, inventory management, and item organization tools.
 
-### [UI & Information](Character-&-Quality-of-Life/UI-&-Information)
+### [UI & Information](UI-&-Information)
 Recipe viewers, block information, maps, and information display mods.
 
-### [World Mechanics](Character-&-Quality-of-Life/World-Mechanics)
+### [World Mechanics](World-Mechanics)
 Gameplay tweaks, movement improvements, and world interaction enhancements.
 
-### [Multiplayer & Server](Character-&-Quality-of-Life/Multiplayer-&-Server)
+### [Multiplayer & Server](Multiplayer-&-Server)
 Team features, server tools, and multiplayer enhancements.
 
 ---
