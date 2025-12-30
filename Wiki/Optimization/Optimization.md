@@ -54,6 +54,10 @@ This mod culls out (unrenders) entities that you cannot see. Uses async path tra
 
 <img src="Wiki/Optimization/EntityCulling.png" alt="Entity Culling" class="inline-image">
 
+### MoreCulling
+
+Changes how multiple types of culling are handled in order to improve performance. Enhances the culling system by optimizing how blocks, entities, and other renderable objects are culled when not visible. Works alongside other culling mods to provide comprehensive performance improvements by reducing unnecessary rendering operations.
+
 ### ImmediatelyFast
 
 Speeds up the immediate rendering mode in Minecraft. Optimizes all immediate rendering implementations, providing performance improvements across the board.
@@ -250,6 +254,7 @@ This mod replaces the default options.txt with preloaded configuration for first
 * **Create: Smart Bounds**: [LiukRast](https://curseforge.com/members/liukrast)
 * **Disconnect Packet Fix**: [ascpixi](https://curseforge.com/members/ascpixi)
 * **Entity Culling**: [tr7zw](https://curseforge.com/members/tr7zw)
+* **MoreCulling**: [FX_PR0CESS](https://curseforge.com/members/fx_pr0cess)
 * **Fast Boot**: [dnlayu](https://curseforge.com/members/dnlayu)
 * **FerriteCore**: [malte0811](https://curseforge.com/members/malte0811)
 * **ImmediatelyFast**: [RalphiMC](https://curseforge.com/members/raphimc)
@@ -277,6 +282,7 @@ This mod replaces the default options.txt with preloaded configuration for first
 * [Sodium Leaf Culling](https://curseforge.com/minecraft/mc-mods/sodium-leaf-culling) - Culls out (unrenders) leaves that you cannot see, greatly improving performance
 * [Sodium Shadowy Path Blocks](https://curseforge.com/minecraft/mc-mods/sodium-shadowy-path-blocks) - Reintroduces vanilla-like smooth lighting to non-full blocks such as dirt paths
 * [Entity Culling](https://curseforge.com/minecraft/mc-mods/entityculling) - Culls out (unrenders) entities that you cannot see using async path tracing
+* [MoreCulling](https://curseforge.com/minecraft/mc-mods/moreculling) - Changes how multiple types of culling are handled in order to improve performance
 * [ImmediatelyFast](https://curseforge.com/minecraft/mc-mods/immediatelyfast) - Speeds up the immediate rendering mode in Minecraft
 * [Colorwheel](https://curseforge.com/minecraft/mc-mods/colorwheel) - Optimizes Iris shaders with Flywheel (Create's backend mod)
 * [Colorwheel Patcher](https://curseforge.com/minecraft/mc-mods/colorwheel-patcher) - Patches various shader packs to work with Flywheel

@@ -120,6 +120,7 @@ Remove the following mods from your server's `mods` folder:
 - **Entity Model Features** - `entity_model_features_1.21-neoforge-3.0.7.jar`
 - **Entity Texture Features** - `entity_texture_features_1.21-neoforge-7.0.6.jar`
 - **Entity Culling** - `entityculling-neoforge-1.9.4-mc1.21.1.jar`
+- **MoreCulling** - `moreculling-neoforge-1.21.1-1.0.6.jar`
 - **Falling Leaves** - `fallingleaves-1.21.1-2.5.1.jar`
 - **Fusion** - `fusion-1.2.11d-neoforge-mc1.21.jar`
 - **Iris Shader Folder** - `iris_shader_folder-1.2.5-neoforge.jar`
