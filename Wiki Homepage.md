@@ -204,7 +204,7 @@ If you experience issues:
 * **Minecraft Version**: 1.21.1
 * **Modpack Version**: 1.5.7
 * **Modloader**: NeoForge
-* **Mod Count**: ~200 mods
+* **Mod Count**: ~300 mods
 
 ---
 
