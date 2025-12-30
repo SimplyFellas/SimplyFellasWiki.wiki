@@ -39,7 +39,7 @@ First, you need to install the correct version of NeoForge that matches SimplyFe
 
 ### Finding the Correct Version
 
-Check your modpack's launcher for the NeoForge version. **As of SimplyFellas version 1.5.5, the correct NeoForge version is 21.1.217.**
+Check your modpack's launcher for the NeoForge version. **As of SimplyFellas version 1.5.6, the correct NeoForge version is 21.1.217.**
 
 [Download NeoForge 21.1.217 Installer →](https://maven.neoforged.net/releases/net/neoforged/neoforge/21.1.217/neoforge-21.1.217-installer.jar)
 
@@ -92,7 +92,7 @@ Client-side mods are designed to run only on the player's computer and interact 
 - Unnecessary resource usage
 - Version conflicts
 
-### Complete Client-Side Mod List (SimplyFellas 1.5.5)
+### Complete Client-Side Mod List (SimplyFellas 1.5.6)
 
 Remove the following mods from your server's `mods` folder:
 
@@ -117,9 +117,9 @@ Remove the following mods from your server's `mods` folder:
 - **Colorwheel** - `colorwheel-neoforge-1.1.1+mc1.21.1.jar`
 - **Continuity** - `continuity-3.0.0+1.21.neoforge.jar`
 - **Create: Better FPS** - `createbetterfps-1.21.1-1.1.3.jar`
-- **Entity Model Features** - `entity_model_features_1.21-neoforge-3.0.7.jar`
+- **Entity Model Features** - `entity_model_features_1.21-neoforge-3.0.9.jar`
 - **Entity Texture Features** - `entity_texture_features_1.21-neoforge-7.0.6.jar`
-- **Entity Culling** - `entityculling-neoforge-1.9.4-mc1.21.1.jar`
+- **Entity Culling** - `entityculling-neoforge-1.9.5-mc1.21.1.jar`
 - **MoreCulling** - `moreculling-neoforge-1.21.1-1.0.6.jar`
 - **Falling Leaves** - `fallingleaves-1.21.1-2.5.1.jar`
 - **Fusion** - `fusion-1.2.11d-neoforge-mc1.21.jar`
@@ -170,7 +170,7 @@ Remove the following mods from your server's `mods` folder:
 - **Modpack Update Checker** - `modpack-update-checker-1.21.1-neoforge-0.15.6.jar`
 - **Reactive Music** - `reactivemusic-1.2.2+1.21.1.jar.jar`
 - **Searchables** - `Searchables-neoforge-1.21.1-1.0.2.jar`
-- **Simple Discord Rich Presence** - `SimpleDiscordRichPresence-neoforge-87.0.1-build.49+mc1.21.jar`
+- **Simple Discord Rich Presence** - `SimpleDiscordRichPresence-neoforge-88.0.0-build.51+mc1.21.1.jar`
 - **Backpack Tab** - `yukamibackpacktab-1.21.1-1.1.1-neoforge.jar`
 
 ### Quick Removal Method

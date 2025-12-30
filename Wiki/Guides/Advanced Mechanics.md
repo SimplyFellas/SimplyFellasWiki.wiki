@@ -328,7 +328,7 @@ After mastering advanced mechanics:
 
 This guide covers advanced automation techniques and complex systems in SimplyFellas. It assumes familiarity with basic Create mechanics.
 
-**Last Updated**: Guide is current as of modpack version 1.5.5
+**Last Updated**: Guide is current as of modpack version 1.5.6
 
 </div>
 
