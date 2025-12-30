@@ -57,7 +57,7 @@ Different creeper variants per biome with unique behaviors.
 
 ### More Axolotl Variants
 
-This mod overhauls the vanilla axolotls to have various different types. Discover new axolotl variants with unique colors and patterns!
+Expands the vanilla axolotl system with numerous new variants featuring unique colors, patterns, and appearances. These variants spawn naturally in their respective biomes, adding visual diversity to underwater exploration. Each variant maintains the same helpful behavior as vanilla axolotls, but with distinct appearances that make them more interesting to collect and breed.
 
 ---
 
@@ -107,19 +107,19 @@ Butchering system - meat hooks, cleavers, mob-to-food processing.
 
 ### Productive Bees
 
-This mod adds variations of bees that live in beehives and produce various resources. Different bee species produce different materials, making bees an excellent source of renewable resources!
+Introduces a comprehensive bee breeding and resource production system. Different bee species can be bred and housed in beehives, with each species producing unique resources when properly maintained. This mod transforms bees from simple pollinators into a valuable resource generation system, allowing you to produce various materials through careful bee breeding and hive management.
 
 ### Modular Bees
 
-Adds multiblock beehives for Productive Bees and more. Expand your bee operations with larger, more efficient multiblock hives that can house and manage more bees.
+Expands Productive Bees with multiblock beehive structures that can house and manage significantly more bees than standard hives. These larger hives are more efficient for large-scale bee operations, allowing you to scale up your resource production. The multiblock design provides better organization and management capabilities for serious beekeepers.
 
 ### Modern Chickens
 
-The classic Chickens/Roost mod where you can collect, analyze and breed, and automate variations of chickens that produce various resources. Breed different chicken types to create specialized resource-producing chickens, similar to the bee system but with chickens!
+A resource production system centered around breeding and managing different chicken varieties. Each chicken type produces specific resources, and through careful breeding, you can create specialized chickens that generate the materials you need. This mod works similarly to Productive Bees but uses chickens instead, offering an alternative path to automated resource generation. You can analyze chickens to understand their genetics and breed them to create optimal resource producers.
 
 ### Tiny Dragons
 
-Adds dragon eggs you can find in random loot containers which you can raise and control. Tame and raise your own dragons from eggs discovered in loot chests, then command them as loyal companions!
+Introduces dragon eggs that can be found in various loot containers throughout the world. Once discovered, you can hatch and raise these eggs into loyal dragon companions. These dragons can be trained and commanded, serving as powerful allies in combat and exploration. Each dragon grows and develops as you care for it, creating a unique bond between player and companion.
 
 ---
 
@@ -127,7 +127,7 @@ Adds dragon eggs you can find in random loot containers which you can raise and 
 
 ### Illager Invasion
 
-Vastly expands the types of illagers, also adding new structures and items. Encounter a greater variety of hostile illager mobs with unique abilities and behaviors, along with new structures to explore and conquer.
+Significantly expands the illager faction with numerous new illager types, each featuring unique abilities, behaviors, and combat styles. The mod also adds new illager structures scattered throughout the world, providing challenging encounters and valuable loot. This expansion makes illagers a more diverse and interesting threat, with each new type requiring different strategies to defeat.
 
 ---
 
@@ -143,7 +143,7 @@ Pre-trimmed armor and tools in loot tables.
 
 ### Wither Skeleton Tweaks
 
-Adds wither skull fragments that drop whenever a skull doesn't drop, as well as automatic conversion from skeletons to wither skeletons in the nether. Makes obtaining wither skulls more consistent by providing fragments even when skulls don't drop, and transforms regular skeletons into wither skeletons when they spawn in the Nether, increasing your chances of getting wither-related drops.
+Improves the wither skull acquisition process in two ways: first, it adds wither skull fragments that drop when a full skull doesn't drop, allowing you to craft skulls from fragments. Second, it automatically converts regular skeletons into wither skeletons when they spawn in the Nether, significantly increasing your chances of obtaining wither-related drops. These changes make obtaining wither skulls more consistent and less frustrating.
 
 ---
 

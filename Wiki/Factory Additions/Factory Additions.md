@@ -151,7 +151,7 @@ Adds basic modern item pipes and fluid pipes, as well as a wrench. Provides simp
 
 ### Small Ships
 
-Various different ships with various different components to build them! Build and customize your own ships with different hulls, sails, and components. Sail the oceans and explore the world in your custom-built vessel. Perfect for maritime exploration and transportation across water biomes!
+A comprehensive shipbuilding system that allows you to construct and customize various types of ships with different hulls, sails, and components. Build everything from small rowboats to large sailing vessels, each with unique handling characteristics. These ships provide an immersive way to explore ocean biomes and transport goods across water, making maritime travel more engaging than simple boat crafting.
 
 ---
 
@@ -159,7 +159,7 @@ Various different ships with various different components to build them! Build a
 
 ### PneumaticCraft: Repressurized
 
-Adds pressure generation, compressed air, liquid fuels, pressure chamber crafting, logistics, and more! A comprehensive automation mod that uses compressed air as a power source, featuring advanced crafting, logistics networks, and programmable drones for complex automation setups.
+A comprehensive automation mod that uses compressed air as its primary power source. The mod features pressure generation systems, advanced crafting through pressure chambers, liquid fuel processing, sophisticated logistics networks, and programmable drones for complex automation tasks. PneumaticCraft offers an alternative automation path to Create, with its own unique mechanics and progression system that rewards creative problem-solving.
 
 ---
 
@@ -167,23 +167,23 @@ Adds pressure generation, compressed air, liquid fuels, pressure chamber craftin
 
 ### Theurgy
 
-A magic mod based around classical alchemy. Start by crafting the Hermetica book for your guide on all things alchemical. Explore the art of alchemy with a comprehensive system that allows you to transmute materials, create powerful items, and master the classical elements through alchemical processes.
+A comprehensive magic mod centered around classical alchemy and elemental manipulation. Begin your journey by crafting the Hermetica, a guidebook that teaches you the fundamentals of alchemy. Through the mod's extensive system, you can transmute materials, create powerful magical items, and master the classical elements. Theurgy offers a unique progression path that combines resource gathering, crafting, and magical experimentation.
 
 ### Extra Alchemy
 
-Adds tons of new Vanilla-friendly potions, vials, a potion bag, potion rings, and more. Expands the potion system with new effects, convenient storage solutions for potions, and wearable items that provide potion effects. Includes a potion bag for carrying multiple potions and potion rings that grant passive effects when worn.
+Significantly expands Minecraft's potion system with numerous new vanilla-friendly potions, improved storage solutions, and convenient accessories. The mod adds a potion bag for carrying multiple potions, potion rings that provide passive effects when worn, and various new potion effects. This expansion makes potions more practical and useful, especially for players who rely on potions for combat, exploration, or utility purposes.
 
 ---
 
 ### Zipline
 
-Travel on electricity wires (like Satisfactory).
+Adds a zipline system that allows you to travel along electricity wires and cables, similar to the zipline mechanic in Satisfactory. This provides a fast and fun method of transportation across your factory, especially useful for navigating large builds or moving between different areas quickly. Simply attach to a wire and zip along to your destination.
 
 <img src="Wiki/Factory Additions/Zipline.png" alt="Zipline" class="inline-image">
 
 ### Connectible Chains
 
-This mod allows you to right click chains between two blocks such as fences to create essentially a chain rope. This chain rope can be ziplined on with the Zipline! Create decorative chain bridges and zipline routes between structures.
+Allows you to create chain ropes by right-clicking chains between two blocks like fences or posts. These chain ropes can be used with the Zipline mod for transportation, or simply as decorative elements. This mod enables you to build chain bridges, create zipline networks between structures, and add industrial aesthetic elements to your builds.
 
 ---
 

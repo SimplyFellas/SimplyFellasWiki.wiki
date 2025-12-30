@@ -29,10 +29,10 @@ Before starting, ensure you have:
 ## First Steps
 
 **When you spawn:**
-1. Check inventory - JEI/EMI on right side
-2. Press `J` to open JourneyMap
-3. Press `R` on items to see recipes
-4. Gather basic resources (wood, stone, food)
+1. Check your inventory - you'll see JEI/EMI on the right side showing all available items
+2. Press `J` to open JourneyMap and get your bearings
+3. Press `R` on any item to see its recipes, or `U` to see what it's used in
+4. Gather basic resources (wood, stone, food) to get started
 
 **Essential QoL Features:**
 - **JEI/EMI**: `R` for recipes, `U` for uses
@@ -54,23 +54,23 @@ Before starting, ensure you have:
 
 ## Initial Base Setup
 
-**Good Location:** Flat area, resources nearby, water source (for Create), space to expand.
+**Good Location:** Look for a relatively flat area with resources nearby, access to water (essential for Create automation), and plenty of space to expand your base as you progress.
 
 **Essential Buildings:**
-- Storage room (start with chests)
-- Crafting area (crafting table, furnaces)
-- Bedroom (bed, safe area)
-- Space for future automation
+- **Storage room** - Start with basic chests, upgrade to more advanced storage systems later
+- **Crafting area** - Set up crafting tables, furnaces, and workstations
+- **Bedroom** - Place a bed in a safe, enclosed area for respawning
+- **Future automation space** - Leave room to expand with Create contraptions and machines
 
 ---
 
 ## Key QoL Features
 
-**Inventory:** Middle-click to sort, trash slot for disposal, crafting tweaks for easier crafting.
+**Inventory Management:** Middle-click to automatically sort inventories, use the trash slot for quick item disposal, and take advantage of crafting tweaks buttons for easier recipe management.
 
-**Information:** Jade shows block info, AppleSkin shows food stats, durability tooltips.
+**Information Display:** Jade shows detailed information about blocks you're looking at, AppleSkin displays food saturation and nutrition values, and durability tooltips help you monitor tool condition.
 
-**Navigation:** JourneyMap for maps/waypoints, Better Advancements for progress tracking.
+**Navigation & Progress:** JourneyMap provides comprehensive mapping and waypoint systems, while Better Advancements offers an improved interface for tracking your progress.
 
 ---
 
@@ -108,12 +108,12 @@ Before starting, ensure you have:
 
 ---
 
-## Common Mistakes
+## Common Mistakes to Avoid
 
-- Ignoring JEI/EMI - use `R` and `U` constantly
-- Not using waypoints - mark important locations
-- Poor organization - organize storage early
-- Ignoring Create - start learning automation early
+- **Ignoring JEI/EMI** - These are your best friends! Use `R` for recipes and `U` for uses constantly. They'll save you hours of guessing.
+- **Not using waypoints** - Mark important locations like your base, mines, and interesting structures. You'll thank yourself later.
+- **Poor organization** - Set up organized storage early. Trust us, you'll accumulate items faster than you think.
+- **Ignoring Create** - Start learning Create automation early. It's the core of this modpack and will make everything easier once you understand it.
 
 ---
 

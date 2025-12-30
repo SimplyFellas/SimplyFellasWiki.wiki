@@ -74,7 +74,7 @@ Open your inventory (`E`) to see additional equipment slots around your characte
 
 **Backpacks**: Sophisticated Backpacks can be equipped in accessory slots for easy access.
 
-**Artifacts**: Various treasure artifacts that give different bonuses and abilities when equipped. Discover powerful artifacts that provide passive effects, abilities, and stat bonuses when worn in accessory slots.
+**Artifacts**: Discover powerful treasure artifacts scattered throughout the world that provide unique passive effects, abilities, and stat bonuses when equipped in accessory slots. Each artifact offers different gameplay benefits, from increased movement speed to damage resistance.
 
 ---
 
@@ -104,7 +104,7 @@ Open your inventory (`E`) to see additional equipment slots around your characte
 * [Curios API](https://curseforge.com/minecraft/mc-mods/curios) - Comprehensive framework for accessory slots that other mods can use
 * [Elytra Slot](https://curseforge.com/minecraft/mc-mods/elytra-slot) - Adds a dedicated back slot specifically for elytra, allowing you to wear elytra and chestplate simultaneously
 * [Create: Curios Jetpack & Backtank](https://www.curseforge.com/minecraft/mc-mods/create-curios-jetpack) - Allows Create backtanks and jetpacks to be equipped in Curios accessory slots
-* [Artifacts](https://curseforge.com/minecraft/mc-mods/artifacts) - Adds tons of various treasure artifacts that give various different bonuses and abilities when equipped
+* [Artifacts](https://curseforge.com/minecraft/mc-mods/artifacts) - Adds numerous treasure artifacts found throughout the world that provide unique bonuses and abilities when equipped in accessory slots
 
 </div>
 

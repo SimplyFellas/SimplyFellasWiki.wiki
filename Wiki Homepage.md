@@ -31,10 +31,10 @@ Additional equipment slots for elytra, backtanks, backpacks, and more
 Features from newer Minecraft versions backported to 1.21.1
 
 ### [Character & Quality of Life](Character-&-Quality-of-Life)
-UI improvements, inventory enhancements, and gameplay tweaks
+UI improvements, inventory enhancements, and gameplay tweaks. *Split into focused sub-pages for easier navigation.*
 
 ### [Create](Create)
-The comprehensive Create automation ecosystem with 30+ mods
+The comprehensive Create automation ecosystem with 30+ mods. *Organized into sub-pages by category.*
 
 ### [Creatures](Creatures)
 New animals, mob overhauls, and creature enhancements

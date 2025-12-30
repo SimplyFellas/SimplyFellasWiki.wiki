@@ -42,11 +42,11 @@ Expands Farmer's Delight with more recipes and cooking methods.
 
 ### Ender's Delight
 
-An expansion for Farmer's Delight that adds tons of Ender themed foods! Discover new culinary possibilities with End dimension ingredients and recipes.
+An expansion for Farmer's Delight that introduces numerous End-themed foods and recipes. This mod adds new culinary possibilities using ingredients found in the End dimension, allowing you to create unique dishes that incorporate End-specific resources. Perfect for players who want to expand their cooking options with otherworldly flavors.
 
 ### Ocean's Delight
 
-An expansion for Farmer's Delight that adds tons of ocean-themed culinary content! Explore the depths of ocean cooking with new recipes and ingredients from the seas.
+An expansion for Farmer's Delight focused on ocean-themed culinary content. This mod adds numerous new recipes and ingredients sourced from the ocean, expanding your cooking options with seafood dishes and marine-based ingredients. Perfect for players who enjoy fishing and want to make better use of their aquatic harvests.
 
 ### Butchercraft
 
@@ -72,7 +72,7 @@ Automatable foods and fluids with Create.
 
 ### Create: Confectionary
 
-Chocolate factory automation - cocoa, butter, chocolate, marshmallow.
+Enables full automation of confectionery production using Create contraptions. This mod allows you to build chocolate factories that process cocoa into various products including cocoa butter, chocolate bars, marshmallows, and more. Perfect for players who want to automate sweet treat production and create industrial-scale candy operations.
 
 <img src="Wiki/Food/CreateConfectionary.png" alt="Create Confectionary" class="inline-image">
 
@@ -84,7 +84,7 @@ Automates Farmer's Delight food processing with Create.
 
 ### Create: Central Kitchen
 
-More Farmer's Delight and Extra Delight automation with Create.
+Expands automation options for both Farmer's Delight and Extra Delight by adding new Create-compatible recipes and processing methods. This mod allows you to automate more complex cooking operations using Create contraptions, making it easier to produce large quantities of advanced dishes automatically.
 
 ---
 

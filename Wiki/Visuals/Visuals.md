@@ -34,7 +34,7 @@ The one and only shader mod for Minecraft intended to be compatible with OptiFin
 
 ### Euphoria Patches
 
-This mod patches the pre-included Complementary Shaders (as well as others that may be installed) to be compatible with both Colorwheel as well as tons of additional features. Ensures shader compatibility and adds extra visual features.
+Patches shader packs, including the pre-included Complementary Shaders, to ensure compatibility with Colorwheel and Create's Flywheel rendering system. This mod also adds additional visual features and enhancements to compatible shader packs. Essential for players using shaders with Create mod, as it ensures proper rendering of Create contraptions while maintaining shader visual quality.
 
 ---
 
@@ -48,21 +48,21 @@ This mod adds OptiFine's fancy and fast grass. Enhances grass rendering with bet
 
 ### Continuity
 
-Adds support for OptiFine connected textures. Blocks with similar textures will connect seamlessly, creating smoother surfaces and better-looking builds.
+Implements OptiFine-style connected textures, allowing blocks with similar textures to connect seamlessly. This creates smoother, more cohesive surfaces in your builds, eliminating visible seams between blocks. The mod works automatically with compatible texture packs, enhancing the visual quality of structures without requiring any configuration.
 
 ### Fusion
 
-Alternative method for connected textures. Provides connected texture support through a different implementation.
+An alternative implementation of connected textures that works alongside or instead of Continuity. Fusion provides similar functionality through a different technical approach, offering compatibility options for different mod setups. Both mods can work together to ensure maximum connected texture coverage across different block types.
 
 ### Falling Leaves
 
-This mod adds falling leaves from trees. Watch leaves drift down from trees in forests, adding atmosphere and immersion to your world!
+Adds a dynamic leaf particle system where leaves naturally fall from trees, creating a more immersive and atmospheric forest experience. The falling leaves add visual depth to forest biomes and change with the seasons, making the world feel more alive and dynamic. The effect is subtle but noticeable, enhancing the overall visual experience without impacting performance significantly.
 
 <img src="Wiki/Visuals/FallingLeaves.gif" alt="Falling Leaves" class="inline-image">
 
 ### Distant Horizons
 
-This mod expands your view distance beyond the vanilla render distance and allows you to see insanely far in your world. Experience breathtaking views with extended render distance capabilities!
+Dramatically extends your view distance beyond Minecraft's standard render distance limits, allowing you to see incredibly far into your world. This mod uses level-of-detail (LOD) techniques to render distant terrain efficiently, enabling breathtaking panoramic views without the performance cost of rendering full detail at extreme distances. Perfect for players who want to appreciate large-scale builds or enjoy scenic vistas.
 
 <img src="Wiki/Visuals/DistantHorizons.png" alt="Distant Horizons" class="inline-image">
 
@@ -70,7 +70,7 @@ This mod expands your view distance beyond the vanilla render distance and allow
 
 ## Entity & Model Enhancements
 
-**Entity Model/Texture Features** - OptiFine custom entity support.
+**Entity Model Features & Entity Texture Features** - Provides support for OptiFine-style custom entity models and textures, allowing texture packs to add variety and customization to mob appearances. These mods enable features like custom mob models, emissive textures, and varied mob textures that make the world more visually diverse.
 
 **NotEnoughAnimations** - Third-person animations.
 
@@ -80,9 +80,9 @@ This mod expands your view distance beyond the vanilla render distance and allow
 
 ## Lighting & Effects
 
-**LambDynamicLights** - Dynamic lighting from held items.
+**LambDynamicLights** - Adds dynamic lighting that emits from items you're holding, such as torches, lanterns, or glowstone. This creates realistic lighting effects where your held light source actually illuminates your surroundings, making cave exploration and nighttime activities more immersive. The lighting updates in real-time as you move, creating a more natural lighting experience.
 
-**VisualityReforged** - Visual particle effects.
+**Visuality: Reforged** - Adds various visual particle effects throughout the world, enhancing the atmosphere and visual appeal. The mod includes effects like light particles, improved water visuals, and other subtle enhancements that make the world feel more alive and polished.
 
 ---
 

@@ -56,15 +56,15 @@ This mod culls out (unrenders) entities that you cannot see. Uses async path tra
 
 ### MoreCulling
 
-Changes how multiple types of culling are handled in order to improve performance. Enhances the culling system by optimizing how blocks, entities, and other renderable objects are culled when not visible. Works alongside other culling mods to provide comprehensive performance improvements by reducing unnecessary rendering operations.
+Optimizes the culling system by improving how blocks, entities, and other renderable objects are handled when not visible. This mod works alongside other culling mods like Entity Culling to provide comprehensive performance improvements by reducing unnecessary rendering operations. The mod intelligently determines what should be rendered based on visibility, significantly improving FPS in areas with many objects.
 
 ### ImmediatelyFast
 
-Speeds up the immediate rendering mode in Minecraft. Optimizes all immediate rendering implementations, providing performance improvements across the board.
+Optimizes Minecraft's immediate rendering mode, which is used for various UI elements and special rendering operations. This mod improves the performance of all immediate rendering implementations, providing noticeable FPS improvements especially in areas with many GUI elements or special rendering effects. The optimizations are automatic and require no configuration.
 
 ### Colorwheel & Colorwheel Patcher
 
-Colorwheel optimizes Iris shaders with Flywheel (Create's backend mod). Colorwheel Patcher patches various shader packs to work with Flywheel, ensuring shader compatibility with Create mod.
+Colorwheel optimizes Iris shader performance when used with Create by improving compatibility with Flywheel, Create's rendering backend. Colorwheel Patcher automatically patches shader packs to ensure they work correctly with Flywheel and Create contraptions. Together, these mods allow you to use shaders with Create without performance issues or rendering conflicts.
 
 <img src="Wiki/Optimization/CreateFPS.png" alt="Create Better FPS" class="inline-image">
 <img src="Wiki/Optimization/CreateShaders.png" alt="Create Shaders" class="inline-image">
@@ -182,11 +182,11 @@ Speeds up the server by allocating less resources to further away objects and en
 
 ### Fast Paintings
 
-Optimizes paintings by making them blocks. Significantly improves performance when many paintings are present by converting paintings to a more efficient block-based rendering system.
+Optimizes painting rendering by converting them to a more efficient block-based system. This significantly improves performance when many paintings are present in your world, as the new rendering method is much more efficient than the default entity-based paintings. The visual appearance remains the same, but performance is dramatically improved.
 
 ### Fast Item Frames
 
-Allows you to dye item frames and also enhances their performance. Improves item frame rendering performance while adding the ability to customize item frames with dyes.
+Improves item frame performance while adding the ability to dye item frames for customization. The mod optimizes how item frames are rendered, providing better performance when many item frames are present. Additionally, you can now dye item frames to match your build's color scheme, combining performance improvements with aesthetic enhancements.
 
 ---
 
@@ -194,7 +194,7 @@ Allows you to dye item frames and also enhances their performance. Improves item
 
 ### Your Options Shall Be Respected
 
-This mod replaces the default options.txt with preloaded configuration for first time pack installers! Keeps all settings if your options.txt is already detected. Ensures optimal settings are applied by default for new players while preserving existing configurations.
+Automatically configures optimal video and game settings for first-time SimplyFellas players by replacing the default options.txt with pre-configured settings. If you already have an existing options.txt file, the mod preserves your current settings. This ensures new players get the best performance settings out of the box while respecting the preferences of returning players.
 
 ---
 

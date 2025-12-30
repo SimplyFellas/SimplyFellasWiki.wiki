@@ -127,11 +127,11 @@ Adds explorable structures throughout the world. Vanilla-friendly, adventure-foc
 
 ### Repeatable Trial Vaults
 
-Allows you to use trial vaults again after claiming them with a key! No longer are trial vaults a one-time experience - reuse them to farm loot and challenge yourself repeatedly. Perfect for players who want to continue benefiting from trial vault structures.
+Enables trial vaults to be reused after completing them with a trial key. This mod removes the one-time limitation of trial vaults, allowing you to revisit these challenging structures to farm loot or test your combat skills repeatedly. Perfect for players who want to farm trial vault rewards or practice the challenging combat encounters they provide.
 
 ### End Portal Recipe
 
-Makes the end portal frames craftable and also able to be picked up with silk touch. Provides an alternative way to obtain end portal frames through crafting, and allows you to collect existing frames using silk touch. Makes end portal construction more flexible and accessible.
+Makes end portal frames craftable and allows them to be collected with silk touch. This mod provides an alternative method for obtaining end portal frames beyond finding them in strongholds, and enables you to relocate existing portal frames. These changes make end portal construction more flexible, allowing you to build portals in custom locations or move existing portals.
 
 ---
 
@@ -139,11 +139,11 @@ Makes the end portal frames craftable and also able to be picked up with silk to
 
 ### Enhanced Celestials
 
-Adds lunar events like blood moons, harvest moons, and blue moons. Experience dynamic world events that occur during specific moon phases. Blood moons increase mob spawning, harvest moons boost crop growth, and blue moons provide unique bonuses. These celestial events add variety and excitement to your world!
+Introduces dynamic lunar events that occur during specific moon phases, adding variety and excitement to your world. Blood moons significantly increase hostile mob spawning rates, creating more challenging nights. Harvest moons boost crop growth rates, making farming more efficient. Blue moons provide unique bonuses and special effects. These celestial events create a dynamic world where moon phases have meaningful gameplay impacts.
 
 ### Pillager Caravans
 
-Adds pillager caravans that roam around with loot! Encounter traveling pillager caravans as they journey across the world. These mobile structures contain valuable loot and provide exciting combat encounters. Intercept them for rewards or avoid them if you're not prepared for the challenge!
+Adds traveling pillager caravans that roam across the world, carrying valuable loot and providing dynamic combat encounters. These mobile groups of pillagers travel between locations, creating opportunities for players to intercept them for rewards. The caravans vary in size and difficulty, offering both challenge and valuable loot for those brave enough to engage them.
 
 ---
 
@@ -151,7 +151,7 @@ Adds pillager caravans that roam around with loot! Encounter traveling pillager 
 
 ### L_Ender's Cataclysm
 
-Adds mythical structures around your world harboring challenging enemies and end-game bosses. Discover legendary structures scattered throughout the world that house powerful enemies and challenging boss battles. These structures offer end-game content with unique rewards for those brave enough to face the cataclysmic threats within. Perfect for players seeking challenging late-game content and epic boss fights!
+Introduces mythical structures scattered throughout the world that house challenging enemies and powerful end-game bosses. These legendary locations offer some of the most difficult content in the modpack, with unique rewards for players who can overcome the cataclysmic threats within. The mod adds significant end-game content for players seeking challenging combat encounters and epic boss battles beyond the standard Minecraft progression.
 
 ---
 

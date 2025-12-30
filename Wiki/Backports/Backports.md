@@ -28,23 +28,23 @@ Together, these mods add hundreds of new blocks, items, mobs, and mechanics to y
 
 ### Bundles of Bravery
 
-**Bundles** - Storage items that hold multiple different item types in one slot (up to 64 stack units total). Craft with 6 Rabbit Hide + 2 String. Right-click to open, drag items in/out.
+**Bundles** - Versatile storage items that can hold multiple different item types in a single inventory slot, with a total capacity of 64 stack units. Craft bundles using 6 Rabbit Hide and 2 String arranged in a specific pattern. Simply right-click to open the bundle interface and drag items in or out as needed. Perfect for organizing small quantities of various items without cluttering your inventory.
 
 ### The Garden Awakens
 
-**Pale Garden Biome** - New Overworld biome with pale, ghostly appearance and unique vegetation. Contains the **Creaking** mob - a hostile mob that spawns in pale gardens.
+**Pale Garden Biome** - A mysterious new Overworld biome featuring a pale, ghostly aesthetic with unique vegetation that creates an otherworldly atmosphere. This biome is home to the **Creaking** mob, a hostile creature that spawns exclusively in pale gardens. Explore carefully, as these eerie biomes offer both danger and unique resources.
 
 ### Spring to Life
 
-Adds new foliage types, diverse mob variants, and enhanced loot in structures. More visual variety and better exploration rewards.
+Brings the world to life with new foliage types, diverse mob variants, and enhanced loot tables in generated structures. This update significantly increases visual variety across biomes while making exploration more rewarding with improved structure loot. You'll notice more diverse mob appearances and richer rewards when exploring dungeons, mineshafts, and other structures.
 
 ### Chase the Skies
 
-**Happy Ghasts** - Friendly ghast variants in the Nether. **Player Locator Bar** - UI element showing direction and distance to nearby players (multiplayer).
+**Happy Ghasts** - Friendly ghast variants that can be found in the Nether, offering a less hostile alternative to their aggressive counterparts. These peaceful creatures add variety to Nether exploration. **Player Locator Bar** - A helpful UI element that displays the direction and distance to nearby players in multiplayer servers, making it easier to find and coordinate with friends.
 
 ### Copper Age
 
-Extensive copper building blocks and decorative variants. Includes oxidation system (blocks change over time, can be waxed). New copper-based items and recipes.
+A comprehensive expansion of copper content featuring extensive building blocks and decorative variants. The update includes a dynamic oxidation system where copper blocks naturally change appearance over time, developing a beautiful patina. You can preserve blocks at any oxidation stage by waxing them with honeycombs. Additionally, new copper-based items and recipes expand crafting possibilities with this versatile material.
 
 <img src="Wiki/Backports/Copper Age.png" alt="Copper Age Backport" class="inline-image">
 
@@ -54,15 +54,15 @@ Extensive copper building blocks and decorative variants. Includes oxidation sys
 
 ### Backported Minecarts
 
-Enhanced minecart physics, better rail interaction, improved stacking/linking, and smoother movement. Better performance for rail networks.
+Improves minecart functionality with enhanced physics, better rail interaction, improved stacking and linking capabilities, and smoother movement overall. These improvements make rail networks more reliable and performant, especially for large-scale transportation systems. Minecarts now handle better on curves and when linking multiple carts together.
 
 ### Backported Enderpearls
 
-Improved enderpearl mechanics with better teleportation accuracy, more reliable physics, and enhanced collision detection.
+Enhances enderpearl functionality with improved teleportation accuracy, more reliable physics, and better collision detection. Enderpearls now behave more predictably, making them a more reliable transportation method. The improved mechanics reduce instances of teleportation failures and make enderpearl travel safer and more consistent.
 
 ### Backported Animal Variants
 
-Visual variants of animals (cows, pigs, sheep, chickens, etc.) that spawn naturally. Purely aesthetic - no behavior changes. Variants can be bred.
+Adds natural visual variants to common animals including cows, pigs, sheep, chickens, and more. These variants spawn naturally throughout the world, adding visual diversity to your farms and the landscape. The variants are purely aesthetic and don't change animal behavior, but they can be bred to maintain specific appearances in your herds.
 
 ---
 

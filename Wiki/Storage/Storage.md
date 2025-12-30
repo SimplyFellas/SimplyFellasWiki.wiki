@@ -29,7 +29,7 @@ For a complete overview of all guides, visit the [Guides Homepage](Guides-Homepa
 
 ### Tom's Simple Storage Mod
 
-AE2-like storage terminals. Wireless terminals range increases with beacon strength (level 4 beacon = best range).
+Provides an AE2-like storage network system with terminals that allow you to access all connected storage from a single interface. The mod features wireless terminals whose access range increases based on nearby beacon strength, with a level 4 beacon providing the maximum range. This system makes it easy to manage large storage networks without needing to physically visit each storage container.
 
 <img src="Wiki/Storage/TomsSimpleStorage.png" alt="Tom's Simple Storage" class="inline-image">
 
@@ -49,15 +49,15 @@ Drawers for bulk storage with visual item counts. Includes upgrades and ender dr
 
 ### Sophisticated Storage
 
-Adds tons more capabilities to chests, barrels, and shulker boxes complete with upgrades. Enhanced storage blocks can be upgraded with various enhancements to increase capacity, add automation features, and more.
+Significantly enhances vanilla storage blocks (chests, barrels, and shulker boxes) with extensive upgrade options and new capabilities. These enhanced storage blocks can be upgraded to increase capacity, add automation features like item pulling and pushing, implement filtering systems, and more. The upgrade system allows you to customize your storage to fit your specific needs, from simple capacity increases to complex automated sorting systems.
 
 ### Sophisticated Storage Create Integration
 
-Allows sophisticated storage blocks to work with Create contraptions! Integrate your enhanced chests and barrels directly into your Create automation systems for seamless item handling.
+Enables Sophisticated Storage blocks to function properly when used within Create contraptions. This integration allows you to incorporate enhanced chests and barrels directly into your Create automation systems, making it possible to move and manipulate sophisticated storage blocks as part of larger contraptions. Essential for players who want to combine Create automation with advanced storage solutions.
 
 ### Sophisticated Storage in Motion
 
-Allows you to use sophisticated storage objects on minecarts and boats! Transport your enhanced chests, barrels, and other sophisticated storage containers on rails or waterways. Perfect for mobile storage solutions and transportation logistics using Create's minecart systems.
+Enables Sophisticated Storage blocks to be placed and function on minecarts and boats. This allows you to create mobile storage solutions that can be transported via rails or waterways, perfect for logistics systems where you need to move storage containers between locations. The mod integrates seamlessly with Create's minecart systems, making it ideal for automated transportation networks.
 
 ---
 
@@ -65,7 +65,7 @@ Allows you to use sophisticated storage objects on minecarts and boats! Transpor
 
 ### Sophisticated Backpacks
 
-Backpacks with upgrades (filters, auto-pickup, magnet). Can be placed down for mob farms.
+Advanced backpacks with extensive upgrade options including filters, auto-pickup functionality, magnet effects, and more. These backpacks can be equipped in accessory slots or carried normally, and can even be placed down as blocks for use in mob farms or automation systems. The upgrade system allows you to customize your backpack for specific purposes, from mining expeditions to automated item collection.
 
 <img src="Wiki/Storage/SophisticatedBackpacks.png" alt="Sophisticated Backpacks" class="inline-image">
 
@@ -89,7 +89,7 @@ Crouch + right-click with empty hands to pick up storage blocks, mobs, or player
 
 ### Carry On Extend
 
-This mod allows you to crouch and press Q to throw anything you're holding. You can also crouch and scroll to adjust the power. Adds throwing functionality to the Carry On system.
+Extends the Carry On mod with throwing functionality. By crouching and pressing Q, you can throw any item or entity you're carrying. You can adjust the throwing power by crouching and scrolling your mouse wheel. This addition makes it easier to place carried items at a distance or launch entities for various purposes, adding more utility to the Carry On system.
 
 ### Trash Cans
 
