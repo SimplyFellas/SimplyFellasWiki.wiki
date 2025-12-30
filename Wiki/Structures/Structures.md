@@ -135,6 +135,26 @@ Makes the end portal frames craftable and also able to be picked up with silk to
 
 ---
 
+## World Events & Dynamic Structures
+
+### Enhanced Celestials
+
+Adds lunar events like blood moons, harvest moons, and blue moons. Experience dynamic world events that occur during specific moon phases. Blood moons increase mob spawning, harvest moons boost crop growth, and blue moons provide unique bonuses. These celestial events add variety and excitement to your world!
+
+### Pillager Caravans
+
+Adds pillager caravans that roam around with loot! Encounter traveling pillager caravans as they journey across the world. These mobile structures contain valuable loot and provide exciting combat encounters. Intercept them for rewards or avoid them if you're not prepared for the challenge!
+
+---
+
+## Mythical Structures & Bosses
+
+### L_Ender's Cataclysm
+
+Adds mythical structures around your world harboring challenging enemies and end-game bosses. Discover legendary structures scattered throughout the world that house powerful enemies and challenging boss battles. These structures offer end-game content with unique rewards for those brave enough to face the cataclysmic threats within. Perfect for players seeking challenging late-game content and epic boss fights!
+
+---
+
 
 ---
 
@@ -227,6 +247,9 @@ Makes the end portal frames craftable and also able to be picked up with silk to
 * **Structure Enhancements**:
   * **Repeatable Trial Vaults**: [Buuz135](https://curseforge.com/members/buuz135)
   * **End Portal Recipe**: [Serilum](https://curseforge.com/members/serilum)
+  * **Enhanced Celestials**: [Corgi_Taco](https://curseforge.com/members/corgi_taco)
+  * **Pillager Caravans**: [Obscuria](https://curseforge.com/members/obscuria)
+  * **L_Ender's Cataclysm**: [mcl_ender](https://curseforge.com/members/mcl_ender)
 
 ### Mods
 
@@ -257,6 +280,15 @@ Makes the end portal frames craftable and also able to be picked up with silk to
 * [Explorify](https://curseforge.com/minecraft/mc-mods/explorify) - Adds various explorable structures to the world that encourage adventure and discovery
 * [Repeatable Trial Vaults](https://curseforge.com/minecraft/mc-mods/repeatable-trial-vaults) - Allows you to use trial vaults again after claiming them with a key!
 * [End Portal Recipe](https://curseforge.com/minecraft/mc-mods/end-portal-recipe) - Makes the end portal frames craftable and also able to be picked up with silk touch
+
+#### World Events & Dynamic Structures
+
+* [Enhanced Celestials](https://curseforge.com/minecraft/mc-mods/enhanced-celestials) - Adds lunar events like blood moons, harvest moons, and blue moons
+* [Pillager Caravans](https://curseforge.com/minecraft/mc-mods/pillager-caravans) - Adds pillager caravans that roam around with loot!
+
+#### Mythical Structures & Bosses
+
+* [L_Ender's Cataclysm](https://curseforge.com/minecraft/mc-mods/lendercataclysm) - Adds mythical structures around your world harboring challenging enemies and end-game bosses
 
 </div>
 

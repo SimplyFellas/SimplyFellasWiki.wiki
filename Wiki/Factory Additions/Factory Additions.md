@@ -149,6 +149,10 @@ Connected textures for all new chipped block variants. Provides seamless connect
 
 Adds basic modern item pipes and fluid pipes, as well as a wrench. Provides simple and efficient item and fluid transportation systems for your factory operations.
 
+### Small Ships
+
+Various different ships with various different components to build them! Build and customize your own ships with different hulls, sails, and components. Sail the oceans and explore the world in your custom-built vessel. Perfect for maritime exploration and transportation across water biomes!
+
 ---
 
 ## Major Automation Systems
@@ -229,6 +233,7 @@ This mod allows you to right click chains between two blocks such as fences to c
 * **Pipe Connector**: [Heaser](https://curseforge.com/members/heaser)
 * **Villagers' Wand**: [EightySeven](https://curseforge.com/members/eightyseven)
 * **Zipline**: [Tomate0613](https://curseforge.com/members/tomate0613)
+* **Small Ships**: [talhanation](https://curseforge.com/members/talhanation)
 * **Advanced Peripherals**: [srrendi](https://curseforge.com/members/srrendi)
 * **Connectible Chains**: [Mysticpasta1](https://curseforge.com/members/mysticpasta1)
 * **Immersive Engineering**: [BluSunrize](https://curseforge.com/members/blusunrize)
@@ -259,6 +264,7 @@ This mod allows you to right click chains between two blocks such as fences to c
 * [Pipe Connector](https://curseforge.com/minecraft/mc-mods/pipe-connector) - A craftable utility tool that places pipes from any mod given a starting and ending point
 * [Villagers' Wand](https://curseforge.com/minecraft/mc-mods/villagers-wand) - A utility wand that you can use to manage villagers such as resetting their profession, having them follow you, or freezing them in place
 * [Zipline](https://www.curseforge.com/minecraft/mc-mods/zipline) - A tool like the Satisfactory zipline that allows you to zip around on your electricity wires
+* [Small Ships](https://curseforge.com/minecraft/mc-mods/small-ships) - Various different ships with various different components to build them!
 * [Advanced Peripherals](https://curseforge.com/minecraft/mc-mods/advanced-peripherals) - Adds tons of things like turtles, items, peripherals, and tons of integrations between mods
 * [Connectible Chains](https://curseforge.com/minecraft/mc-mods/connectible-chains-forge) - This mod allows you to right click chains between two blocks such as fences to create essentially a chain rope. This chain rope can be ziplined on with the Zipline!
 * [Theurgy](https://curseforge.com/minecraft/mc-mods/theurgy) - A magic mod based around classical alchemy. Start by crafting the Hermetica book for your guide on all things alchemical

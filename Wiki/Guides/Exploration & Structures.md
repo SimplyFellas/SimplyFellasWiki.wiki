@@ -299,7 +299,7 @@ After exploring structures:
 
 This guide provides comprehensive information about exploration and structures in SimplyFellas. It covers finding structures, loot priorities, and dimension-specific content.
 
-**Last Updated**: Guide is current as of modpack version 1.5.4
+**Last Updated**: Guide is current as of modpack version 1.5.5
 
 </div>
 

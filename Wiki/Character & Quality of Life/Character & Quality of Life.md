@@ -75,9 +75,9 @@ Adds a book that can store all of your modded books in one! Consolidate all your
 
 Adds tons of useful tools such as a crafting table on a stick, anvil on a stick, smithing table on a stick, and more. Carry portable versions of these essential workstations with you wherever you go!
 
-### Crafting Station
+### Enhanced Workbenches
 
-Adds the classic crafting workbench that stores your items on it and integrates directly into JEI/EMI recipes. Unlike the vanilla crafting table, this station remembers what items you placed in it, making it perfect for repeated crafting tasks.
+Adds both the TiC Crafting Station and RedPower 2's Project Table with full EMI/Crafting Tweaks integrations. Enhanced workbenches that store your items and integrate directly into JEI/EMI recipes, making repeated crafting tasks much more convenient. Unlike the vanilla crafting table, these stations remember what items you placed in them.
 
 ---
 
@@ -133,9 +133,9 @@ Provides descriptions for all enchantments, so you know exactly what each one do
 
 Completely disables the vanilla recipe book in favor of JEI/EMI, improving performance and providing better recipe management.
 
-### Legendary Tooltips
+### Obscure Tooltips
 
-Provides a nicely styled border around your tooltips. Enhances the visual presentation of item tooltips with decorative borders.
+Stylizes the tooltips with beautiful effects and animations! Enhances the visual presentation of item tooltips with stunning decorative effects, animations, and stylistic borders that make your tooltips more visually appealing and easier to read.
 
 ### Advancement Plaques
 
@@ -330,6 +330,10 @@ A quest progression system for eventual usage with our pack. Complete quests to 
 
 Integrates JEI/EMI as the default recipe viewer for quests. Makes it easy to see recipes directly from quest descriptions and requirements.
 
+### What Are They Up To
+
+Adds various visuals for doing things like typing, accessing your inventory, idling, and more. Highly designed for multiplayer servers. See visual indicators showing what other players are doing - typing in chat, accessing their inventory, idling, and more. Perfect for understanding player activity on multiplayer servers and enhancing the social aspect of gameplay.
+
 ---
 
 ## World & Server Management
@@ -424,7 +428,7 @@ This mod adds a datapacks folder in the root of your game which automatically lo
 * **More Overlays Updated**: [RiDGo8](https://curseforge.com/members/ridgo8)
 * **Zoom (Zume)**: [Nolij](https://curseforge.com/members/nolij)
 * **Advanced Backups**: [HeatherWhite](https://curseforge.com/members/heatherwhite)
-* **Liberty's Villagers Revived / Crafting Station**: [Project8gbDeRam](https://curseforge.com/members/project8gbderam)
+* **Liberty's Villagers Revived**: [Project8gbDeRam](https://curseforge.com/members/project8gbderam)
 * **Sophisticated Backpack Tab**: [YuakmiNeeSan](https://curseforge.com/members/yukamineesan)
 * **NeoAuth**: [Mrbysco](https://curseforge.com/members/mrbysco)
 * **Akashic Tome / Morph-o-Tool**: [Vazkii](https://curseforge.com/members/vazkii)
@@ -438,7 +442,10 @@ This mod adds a datapacks folder in the root of your game which automatically lo
 * **Bow Infinity Fix**: [Parker8283](https://curseforge.com/members/parker8283)
 * **Golem Spawn Fix**: [bo_bo0](https://curseforge.com/members/bo_bo0)
 * **Do a Barrel Roll / Rolling Down in the Deep**: [enjarai](https://curseforge.com/members/enjarai)
-* **Legendary Tooltips / Advancement Plaques**: [Grend_G](https://curseforge.com/members/grend_g)
+* **Obscure Tooltips / Pillager Caravans**: [Obscuria](https://curseforge.com/members/obscuria)
+* **Advancement Plaques**: [Grend_G](https://curseforge.com/members/grend_g)
+* **Enhanced Workbenches**: [Luligabi12](https://curseforge.com/members/luligabi12)
+* **What Are They Up To**: [Corosus](https://curseforge.com/members/corosus)
 * **Iris/Oculus Shader Folder**: [SpacEagle17](https://curseforge.com/members/spaceagle17)
 * **Load My F***ing Tags**: [Blodhgarm](https://curseforge.com/members/blodhgarm)
 * **Longer Chat History**: [TheOriginalGolem](https://curseforge.com/members/theoriginalgolem)
@@ -461,7 +468,7 @@ This mod adds a datapacks folder in the root of your game which automatically lo
 * [Sophisticated Backpack Tab](https://curseforge.com/minecraft/mc-mods/yukamis-sophisticated-backpack-tab) - Adds a backpack tab for fast access within your inventory so you don't have to keep heading back out and back in!
 * [Akashic Tome](https://curseforge.com/minecraft/mc-mods/akashic-tome) - Adds a book that can store all of your modded books in one!
 * [Crafting on a Stick](https://curseforge.com/minecraft/mc-mods/crafting-on-a-stick) - Adds tons of useful tools such as a crafting table on a stick, anvil on a stick, smithing table on a stick, and more
-* [Crafting Station](https://curseforge.com/minecraft/mc-mods/crafting-station-jei-edition-updated) - Adds the classic crafting workbench that stores your items on it and integrates directly into JEI/EMI recipes
+* [Enhanced Workbenches](https://curseforge.com/minecraft/mc-mods/enhanced-workbenches) - Adds both the TiC Crafting Station and RedPower 2's Project Table with full EMI/Crafting Tweaks integrations
 
 #### UI & Information
 * [Just Enough Items (JEI)](https://curseforge.com/minecraft/mc-mods/jei) - The classic inventory recipe mod for viewing recipes and items
@@ -476,7 +483,7 @@ This mod adds a datapacks folder in the root of your game which automatically lo
 * [Shulker Box Tooltip](https://curseforge.com/minecraft/mc-mods/shulkerboxtooltip) - Adds a tooltip to shulker boxes displaying their contents
 * [Enchantment Descriptions](https://curseforge.com/minecraft/mc-mods/enchantment-descriptions) - Provides descriptions for all enchantments
 * [Not Enough Recipe Book](https://curseforge.com/minecraft/mc-mods/notenoughrecipebook) - Disables the vanilla recipe book in favor of JEI/EMI
-* [Legendary Tooltips](https://curseforge.com/minecraft/mc-mods/legendary-tooltips) - Provides a nicely styled border around your tooltips
+* [Obscure Tooltips](https://curseforge.com/minecraft/mc-mods/obscure-tooltips) - Stylizes the tooltips with beautiful effects and animations!
 * [Advancement Plaques](https://curseforge.com/minecraft/mc-mods/advancement-plaques) - Adds advancement plaque popups when you get an achievement!
 * [Longer Chat History](https://curseforge.com/minecraft/mc-mods/longer-chat-history) - Allows you to see an insanely long chat history
 
@@ -530,6 +537,7 @@ This mod adds a datapacks folder in the root of your game which automatically lo
 * [FTBChunks](https://curseforge.com/minecraft/mc-mods/ftb-chunks-forge) - For claiming and loading chunks!
 * [FTBQuests](https://curseforge.com/minecraft/mc-mods/ftb-quests-forge) - A quest progression system for eventual usage with our pack
 * [FTB XMod Compat](https://curseforge.com/minecraft/mc-mods/ftb-xmod-compat) - Integrates JEI/EMI as the default recipe viewer for quests
+* [What Are They Up To](https://curseforge.com/minecraft/mc-mods/what-are-they-up-to) - Adds various visuals for doing things like typing, accessing your inventory, idling, and more. Highly designed for multiplayer
 
 #### World & Server Management
 * [Cherished Worlds](https://curseforge.com/minecraft/mc-mods/cherished-worlds) - Allows favoriting worlds or servers in both single/multiplayer browsers!

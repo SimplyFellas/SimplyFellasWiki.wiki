@@ -39,7 +39,7 @@ First, you need to install the correct version of NeoForge that matches SimplyFe
 
 ### Finding the Correct Version
 
-Check your modpack's launcher for the NeoForge version. **As of SimplyFellas version 1.5.4, the correct NeoForge version is 21.1.217.**
+Check your modpack's launcher for the NeoForge version. **As of SimplyFellas version 1.5.5, the correct NeoForge version is 21.1.217.**
 
 [Download NeoForge 21.1.217 Installer →](https://maven.neoforged.net/releases/net/neoforged/neoforge/21.1.217/neoforge-21.1.217-installer.jar)
 
@@ -92,7 +92,7 @@ Client-side mods are designed to run only on the player's computer and interact 
 - Unnecessary resource usage
 - Version conflicts
 
-### Complete Client-Side Mod List (SimplyFellas 1.5.4)
+### Complete Client-Side Mod List (SimplyFellas 1.5.5)
 
 Remove the following mods from your server's `mods` folder:
 
@@ -103,7 +103,7 @@ Remove the following mods from your server's `mods` folder:
 - **Controlling** - `Controlling-neoforge-1.21.1-19.0.5.jar`
 - **Durability Tooltip** - `durabilitytooltip-1.1.6-neoforge-mc1.21.jar`
 - **Enchantment Descriptions** - `enchdesc-neoforge-1.21.1-21.1.9.jar`
-- **Legendary Tooltips** - `LegendaryTooltips-1.21.1-neoforge-1.5.5.jar`
+- **Obscure Tooltips** - `obscure_tooltips-neoforge-1.21.1-4.2.2.jar`
 - **Longer Chat History** - `LongerChatHistory-neoforge-1.7.jar`
 - **Mod Menu** - `Mod Menu (NeoForge Edition) 1.21.1-1.0.2.jar`
 - **Shulkerbox Tooltip** - `shulkerboxtooltip-neoforge-5.1.8+1.21.1.jar`
