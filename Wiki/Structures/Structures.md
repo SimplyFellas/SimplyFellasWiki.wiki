@@ -102,7 +102,7 @@ Overhauls vanilla structures to be larger, more complex, and more rewarding.
 
 **YUNG's Extras** - Additional structure enhancements (wells, etc.).
 
-<img src="Well.png" alt="YUNG's Extras - Well" class="inline-image">
+<img src="Wiki/Structures/Well.png" alt="YUNG's Extras - Well" class="inline-image">
 
 ### Nether Structures
 
@@ -222,7 +222,7 @@ Introduces mythical structures scattered throughout the world that house challen
         <img src="Wiki/Structures/Stronghold.png" alt="Stronghold">
     </div>
     <div class="gallery-item">
-        <img src="Well.png" alt="Well">
+        <img src="Wiki/Structures/Well.png" alt="Well">
     </div>
 </div>
 
