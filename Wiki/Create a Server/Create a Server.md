@@ -39,7 +39,7 @@ First, you need to install the correct version of NeoForge that matches SimplyFe
 
 ### Finding the Correct Version
 
-Check your modpack's launcher for the NeoForge version. **As of SimplyFellas version 1.5.7, the correct NeoForge version is 21.1.217.**
+Check your modpack's launcher for the NeoForge version. **As of SimplyFellas version 1.5.9, the correct NeoForge version is 21.1.217.**
 
 [Download NeoForge 21.1.217 Installer →](https://maven.neoforged.net/releases/net/neoforged/neoforge/21.1.217/neoforge-21.1.217-installer.jar)
 
@@ -92,7 +92,7 @@ Client-side mods are designed to run only on the player's computer and interact 
 - Unnecessary resource usage
 - Version conflicts
 
-### Complete Client-Side Mod List (SimplyFellas 1.5.7)
+### Complete Client-Side Mod List (SimplyFellas 1.5.9)
 
 Remove the following mods from your server's `mods` folder:
 
@@ -104,9 +104,9 @@ Remove the following mods from your server's `mods` folder:
 - **Durability Tooltip** - `durabilitytooltip-1.1.6-neoforge-mc1.21.jar`
 - **Enchantment Descriptions** - `enchdesc-neoforge-1.21.1-21.1.9.jar`
 - **Obscure Tooltips** - `obscure_tooltips-neoforge-1.21.1-4.2.2.jar`
+- **Better Tag NBT Tips** - `Better Tags-1.21.1-NEO-1.5.jar`
 - **Longer Chat History** - `LongerChatHistory-neoforge-1.7.jar`
 - **Mod Menu** - `Mod Menu (NeoForge Edition) 1.21.1-1.0.2.jar`
-- **Shulkerbox Tooltip** - `shulkerboxtooltip-neoforge-5.1.8+1.21.1.jar`
 - **Smithing Template Previewer for JEI/EMI** - `smithingtemplateviewer-1.0.3.jar`
 
 #### Graphics & Rendering Mods
@@ -117,7 +117,7 @@ Remove the following mods from your server's `mods` folder:
 - **Colorwheel** - `colorwheel-neoforge-1.1.1+mc1.21.1.jar`
 - **Continuity** - `continuity-3.0.0+1.21.neoforge.jar`
 - **Create: Better FPS** - `createbetterfps-1.21.1-1.1.3.jar`
-- **Entity Model Features** - `entity_model_features_1.21-neoforge-3.0.9.jar`
+- **Entity Model Features** - `entity_model_features_1.21-neoforge-3.0.10.jar`
 - **Entity Texture Features** - `entity_texture_features_1.21-neoforge-7.0.6.jar`
 - **Entity Culling** - `entityculling-neoforge-1.9.5-mc1.21.1.jar`
 - **MoreCulling** - `moreculling-neoforge-1.21.1-1.0.6.jar`

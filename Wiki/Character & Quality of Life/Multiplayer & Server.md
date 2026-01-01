@@ -21,6 +21,18 @@ Claim and load chunks. Protect builds and keep chunks loaded for continuous mach
 ### FTB Quests
 Quest progression system for the modpack.
 
+### ExtraQuests
+Adds new tasks, rewards, and functions to FTB Quests. Expands quest creation possibilities with additional task types and reward options.
+
+### FTB Filter System
+Allows filtering quest requirements using tags and more. Enables more flexible and powerful quest conditions.
+
+### FTB Quests Optimizer
+Improves quest performance for servers with caching, smart inventory detection, debounces, and more. Essential for larger servers with many players.
+
+### Quests Kill Task Tweaks
+Addresses the problem where players don't get credited for killing an entity. Ensures kill quests properly track all player kills.
+
 ### FTB XMod Compat
 Integrates JEI/EMI as the default recipe viewer for quests.
 
@@ -73,7 +85,10 @@ Prevents mod/datapack tag errors from breaking the game. Better error tolerance.
 
 ### Authors
 
-* **FTB Teams / FTB Chunks / FTB Quests / FTB XMod Compat**: [FTB Team](https://curseforge.com/members/ftb)
+* **FTB Teams / FTB Chunks / FTB Quests / FTB XMod Compat / FTB Filter System**: [FTB](https://curseforge.com/members/ftb)
+* **ExtraQuests**: [Vecoo](https://curseforge.com/members/vecoo)
+* **FTB Quests Optimizer**: [big_energy](https://curseforge.com/members/big_energy)
+* **Quests Kill Task Tweaks**: [MuonR](https://curseforge.com/members/muonr)
 * **What Are They Up To**: [Corosus](https://curseforge.com/members/corosus)
 * **NeoAuth**: [Mrbysco](https://curseforge.com/members/mrbysco)
 * **Better Compatibility Checker**: [Gaz_](https://curseforge.com/members/gaz_)
@@ -89,6 +104,10 @@ Prevents mod/datapack tag errors from breaking the game. Better error tolerance.
 * [FTB Teams](https://curseforge.com/minecraft/mc-mods/ftb-teams-forge) - Team creation
 * [FTB Chunks](https://curseforge.com/minecraft/mc-mods/ftb-chunks-forge) - Chunk claiming
 * [FTB Quests](https://curseforge.com/minecraft/mc-mods/ftb-quests-forge) - Quest system
+* [ExtraQuests](https://curseforge.com/minecraft/mc-mods/extraquests) - Adds new tasks, rewards, and functions to FTB Quests
+* [FTB Filter System](https://curseforge.com/minecraft/mc-mods/ftb-filter-system) - Allows filtering quest requirements using tags and more
+* [FTB Quests Optimizer](https://curseforge.com/minecraft/mc-mods/ftb-quests-optimizer) - Improves quest performance for servers with caching, smart inventory detection, debounces, and more
+* [Quests Kill Task Tweaks](https://curseforge.com/minecraft/mc-mods/quests-kill-task-tweaks) - Addresses the problem where players don't get credited for killing an entity
 * [FTB XMod Compat](https://curseforge.com/minecraft/mc-mods/ftb-xmod-compat) - JEI/EMI quest integration
 * [What Are They Up To](https://curseforge.com/minecraft/mc-mods/what-are-they-up-to) - Player activity indicators
 * [NeoAuth](https://curseforge.com/minecraft/mc-mods/neoauth) - Reauthentication

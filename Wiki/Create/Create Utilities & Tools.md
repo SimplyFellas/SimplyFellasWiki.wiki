@@ -72,6 +72,18 @@ Experience and enchantment handling using Create. Liquid XP, blaze enchanters, m
 
 ---
 
+## Create: Simple Coins Renewed
+
+Adds 6 new variants of coins that are craftable with sequences. Will be used for a shop in the questbook!
+
+**Features:**
+- 6 coin variants (copper, iron, gold, diamond, emerald, netherite)
+- Craftable with Create sequenced assembly
+- Economy system for quest rewards
+- Integrates with the modpack's quest shop
+
+---
+
 ## Create: Connected
 
 Quality of life blocks: kinetic bridge, fan catalysts, and more.
@@ -196,6 +208,7 @@ Enchant Create blocks. Use Silk Touch with mechanical drills, and more.
 * **Create: Power Loader / Create: Connected**: [Lysine](https://curseforge.com/members/lysine)
 * **Create: Mechanical Spawner**: [oierbravo](https://curseforge.com/members/oierbravo)
 * **Create: Enchantment Industry**: [DragonsPlus](https://curseforge.com/members/dragonsplus)
+* **Create: Simple Coins Renewed**: [UncleTyrone](https://curseforge.com/members/uncletyrone)
 * **Create: Ender Link / Create: Enchantable Machinery**: [Cotrin](https://curseforge.com/members/cotrin)
 * **Create: Better Motors / Create: Better Villager**: [Reggarf](https://curseforge.com/members/reggarf)
 * **Create: Transmission**: [SerpensSolida](https://curseforge.com/members/serpenssolida)
@@ -213,6 +226,7 @@ Enchant Create blocks. Use Silk Touch with mechanical drills, and more.
 * [Create: Power Loader](https://curseforge.com/minecraft/mc-mods/create-power-loader) - Chunkloaders
 * [Create: Mechanical Spawner](https://curseforge.com/minecraft/mc-mods/create-mechanical-spawner) - Mob spawners
 * [Create: Enchantment Industry](https://curseforge.com/minecraft/mc-mods/create-enchantment-industry) - XP and enchantments
+* [Create: Simple Coins Renewed](https://curseforge.com/minecraft/mc-mods/create-simple-coins-renewed) - Adds 6 new variants of coins that are craftable with sequences. Will be used for a shop in the questbook!
 * [Create: Connected](https://curseforge.com/minecraft/mc-mods/create-connected) - QoL blocks
 * [Create: Ender Link](https://curseforge.com/minecraft/mc-mods/create-ender-link) - Ender storage
 * [Create: Better Motors](https://curseforge.com/minecraft/mc-mods/create-better-motors) - Electric motors

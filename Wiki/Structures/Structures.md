@@ -155,6 +155,17 @@ Introduces mythical structures scattered throughout the world that house challen
 
 ---
 
+## Fast Travel Structures
+
+### Waystones
+
+Adds naturally spawning waystones that you can teleport between as well as recipes to craft them and items to use them such as the warp scroll. Waystones spawn naturally throughout the world, typically near villages and other points of interest. Once activated, you can teleport between any waystones you've discovered, making exploration and travel much more convenient. Craft warp scrolls for one-time teleportation or build your own waystone network for permanent fast travel infrastructure.
+
+**Features:**
+- Naturally spawning waystones in the world
+- Craftable waystones and warp scrolls
+- Teleportation between activated waystones
+- Integrates with Journeymap for waystone location display
 
 ---
 
@@ -251,6 +262,9 @@ Introduces mythical structures scattered throughout the world that house challen
   * **Pillager Caravans**: [Obscuria](https://curseforge.com/members/obscuria)
   * **L_Ender's Cataclysm**: [mcl_ender](https://curseforge.com/members/mcl_ender)
 
+* **Fast Travel**:
+  * **Waystones**: [BlayTheNinth](https://curseforge.com/members/blaytheninth)
+
 ### Mods
 
 #### Moog's Structures Mods
@@ -289,6 +303,10 @@ Introduces mythical structures scattered throughout the world that house challen
 #### Mythical Structures & Bosses
 
 * [L_Ender's Cataclysm](https://curseforge.com/minecraft/mc-mods/lendercataclysm) - Adds mythical structures around your world harboring challenging enemies and end-game bosses
+
+#### Fast Travel Structures
+
+* [Waystones](https://curseforge.com/minecraft/mc-mods/waystones) - Adds naturally spawning waystones that you can teleport between as well as recipes to craft them and items to use them such as the warp scroll
 
 </div>
 
