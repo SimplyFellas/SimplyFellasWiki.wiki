@@ -62,9 +62,6 @@ Full map, minimap, and waypoint system. Press `J` for full map, right-click to c
 ### Journeymap Integration
 Integrates FTB Chunks and Waystones into Journeymap. See claimed chunks and waystone locations directly on your map for seamless navigation.
 
-### Journeymap Waypoint Syncing
-Syncs all of your waypoints to the server so if you connect with the same account from a new installation or new device, your waypoints will still remain. Never lose your important locations again.
-
 ### Waystones
 Adds naturally spawning waystones that you can teleport between as well as recipes to craft them and items to use them such as the warp scroll. A convenient fast-travel system integrated with Journeymap.
 
@@ -122,7 +119,6 @@ Organized shader selection interface.
 * **BetterF3**: [CominiXO](https://curseforge.com/members/cominixo)
 * **JourneyMap**: [techbrew](https://curseforge.com/members/techbrew)
 * **Journeymap Integration**: [frankV](https://curseforge.com/members/frankv)
-* **Journeymap Waypoint Syncing**: [NavidRohim](https://curseforge.com/members/navidrohim)
 * **Waystones**: [BlayTheNinth](https://curseforge.com/members/blaytheninth)
 * **Better NBT Tag Tips**: [WallyWhip](https://curseforge.com/members/wallywhip)
 * **AppleSkin**: [squeek502](https://curseforge.com/members/squeek502)
@@ -152,7 +148,6 @@ Organized shader selection interface.
 * [BetterF3](https://curseforge.com/minecraft/mc-mods/betterf3) - Improved debug menu
 * [JourneyMap](https://curseforge.com/minecraft/mc-mods/journeymap) - Map and waypoint system
 * [Journeymap Integration](https://curseforge.com/minecraft/mc-mods/journeymap-integration) - Integrates FTB Chunks and Waystones into Journeymap
-* [Journeymap Waypoint Syncing](https://curseforge.com/minecraft/mc-mods/journeymap-waypoint-syncing) - Syncs all of your waypoints to the server so if you connect with the same account from a new installation or new device, your waypoints will still remain
 * [Waystones](https://curseforge.com/minecraft/mc-mods/waystones) - Adds naturally spawning waystones that you can teleport between as well as recipes to craft them and items to use them such as the warp scroll
 * [Better NBT Tag Tips](https://curseforge.com/minecraft/mc-mods/better-tips-nbt-tag) - Adds tooltips that allow you to hold CTRL to show NBTs and hold shift to show tags for any item
 * [AppleSkin](https://curseforge.com/minecraft/mc-mods/appleskin) - Food information display
