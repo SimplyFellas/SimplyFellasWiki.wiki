@@ -107,6 +107,20 @@ This mod allows you to use the Create tanks with the Sophisticated Backpacks flu
 
 ---
 
+## Trading & Commerce
+
+### Vending Block: Restocked
+
+Adds a vending block that allows trading with other players even while offline. Will be useful for trading for coins and other valuables! Set up automated trading systems where players can buy and sell items without needing to be online.
+
+**Features:**
+- Offline player trading
+- Automated commerce system
+- Coin-based economy integration
+- Player-to-player item exchange
+
+---
+
 
 ---
 
@@ -146,6 +160,7 @@ This mod allows you to use the Create tanks with the Sophisticated Backpacks flu
 * **Sophisticated Backpacks / Sophisticated Backpacks Create Integration / Sophisticated Storage / Sophisticated Storage Create Integration / Sophisticated Storage in Motion**: [P3pp3rF1y](https://curseforge.com/members/p3pp3rf1y)
 * **Create Stuff and Additions Tank Fix**: [swzo](https://curseforge.com/members/swzo)
 * **Trash Cans**: [SuperMartijn642](https://curseforge.com/members/supermartijn642)
+* **Vending Block: Restocked**: [Furglitch](https://curseforge.com/members/furglitch)
 
 ### Mods
 
@@ -161,6 +176,7 @@ This mod allows you to use the Create tanks with the Sophisticated Backpacks flu
 * [Sophisticated Backpacks Create Integration](https://curseforge.com/minecraft/mc-mods/sophisticated-backpacks-create-integration) - Allows you to use sophisticated backpacks with various Create contraptions
 * [Create Stuff and Additions Tank Fix](https://curseforge.com/minecraft/mc-mods/create-stuff-and-addition-tank-fix) - Allows you to use the Create tanks with the Sophisticated Backpacks fluid upgrades
 * [Trash Cans](https://curseforge.com/minecraft/mc-mods/trash-cans) - Adds trash cans which can be used to void items, liquids, and energy
+* [Vending Block: Restocked](https://curseforge.com/minecraft/mc-mods/vending-block-restocked) - Adds a vending block that allows trading with other players even while offline. Will be useful for trading for coins and other valuables!
 
 </div>
 

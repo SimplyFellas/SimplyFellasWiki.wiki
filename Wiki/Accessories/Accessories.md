@@ -76,6 +76,8 @@ Open your inventory (`E`) to see additional equipment slots around your characte
 
 **Artifacts**: Discover powerful treasure artifacts scattered throughout the world that provide unique passive effects, abilities, and stat bonuses when equipped in accessory slots. Each artifact offers different gameplay benefits, from increased movement speed to damage resistance.
 
+**Baubley Heart Containers**: Equip heart containers to a curios heart amulet to gain additional health. These containers allow you to increase your maximum health beyond the standard 20 hearts, providing more survivability for challenging encounters.
+
 ---
 
 ## Related Guides
@@ -96,6 +98,7 @@ Open your inventory (`E`) to see additional equipment slots around your characte
 * **Curios API & Elytra Slot**: [TheIllusiveC4](https://curseforge.com/members/theillusivec4)
 * **Create: Curios Jetpack & Backtank**: [robinfrt](https://curseforge.com/members/robinfrt)
 * **Artifacts**: [ochotonida](https://curseforge.com/members/ochotonida)
+* **Baubley Heart Containers**: [traverse_joe](https://curseforge.com/members/traverse_joe)
 
 ### Mods
 
@@ -105,6 +108,7 @@ Open your inventory (`E`) to see additional equipment slots around your characte
 * [Elytra Slot](https://curseforge.com/minecraft/mc-mods/elytra-slot) - Adds a dedicated back slot specifically for elytra, allowing you to wear elytra and chestplate simultaneously
 * [Create: Curios Jetpack & Backtank](https://www.curseforge.com/minecraft/mc-mods/create-curios-jetpack) - Allows Create backtanks and jetpacks to be equipped in Curios accessory slots
 * [Artifacts](https://curseforge.com/minecraft/mc-mods/artifacts) - Adds numerous treasure artifacts found throughout the world that provide unique bonuses and abilities when equipped in accessory slots
+* [Baubley Heart Containers](https://curseforge.com/minecraft/mc-mods/baubley-heart-canisters) - Adds the baubles heart containers that can be equipped to a curios heart amulet. Allows you to gain additional health.
 
 </div>
 

@@ -39,6 +39,15 @@ Integrates JEI/EMI as the default recipe viewer for quests.
 ### What Are They Up To
 Visual indicators showing what other players are doing (typing, inventory access, idling). Useful for multiplayer coordination.
 
+### Mighty Mail
+Adds mailboxes that allow you to send packages containing personalized messages along with items to any other player's mailbox. Perfect for sharing resources, sending gifts, or communicating with other players even when they're offline.
+
+**Features:**
+- Player-to-player mailboxes
+- Item and message delivery
+- Offline player support
+- Package system
+
 ---
 
 ## Connection & Authentication
@@ -98,6 +107,7 @@ Prevents mod/datapack tag errors from breaking the game. Better error tolerance.
 * **Inv View**: [RazorPlay01](https://curseforge.com/members/razorplay01)
 * **Compact Help Command**: [Serilum](https://curseforge.com/members/serilum)
 * **Load My F***ing Tags**: [Blodhgarm](https://curseforge.com/members/blodhgarm)
+* **Mighty Mail**: [MrCrayfish](https://curseforge.com/members/mrcrayfish)
 
 ### Mods
 
@@ -118,6 +128,7 @@ Prevents mod/datapack tag errors from breaking the game. Better error tolerance.
 * [Inv View](https://curseforge.com/minecraft/mc-mods/inv-view-forge) - Player inventory viewing
 * [Compact Help Command](https://curseforge.com/minecraft/mc-mods/compact-help-command) - Improved help command
 * [Load My F***ing Tags](https://curseforge.com/minecraft/mc-mods/lmft) - Tag error tolerance
+* [Mighty Mail](https://curseforge.com/minecraft/mc-mods/mighty-mail) - Adds mailboxes that allow you to send packages containing personalized messages along with items to any other player's mailbox.
 
 </div>
 

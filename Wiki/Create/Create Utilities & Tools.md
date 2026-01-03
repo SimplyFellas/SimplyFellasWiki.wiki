@@ -195,6 +195,43 @@ Enchant Create blocks. Use Silk Touch with mechanical drills, and more.
 
 ---
 
+## Create: Encased
+
+Allows you to use all casings on shafts, cogwheels, pipes, and more. Essentially decorating your automation!
+
+**Features:**
+- Casing decoration for all Create components
+- Aesthetic customization
+- Enhanced visual appeal
+- Flexible casing application
+
+---
+
+## Create: Misc & Things
+
+Adds new glue making methods, a spout gun, cards with inscribers and readers, speakers, and more!
+
+**Features:**
+- Alternative glue crafting methods
+- Spout gun for fluid handling
+- Card system with inscribers and readers
+- Speakers for audio output
+- Various utility additions
+
+---
+
+## Create: Drill Drain
+
+Adds an attachment to the drill that drains what you're drilling. Useful for flooded quarries!
+
+**Features:**
+- Drill attachment for fluid drainage
+- Flooded quarry management
+- Automated fluid removal
+- Enhanced drilling capabilities
+
+---
+
 <div class="credits-section">
 
 ## Credits & Attributions
@@ -216,6 +253,9 @@ Enchant Create blocks. Use Silk Touch with mechanical drills, and more.
 * **Create: Trading Floor**: [CakeIsTastyDeveloper](https://curseforge.com/members/cakeistastydeveloper)
 * **Create: Broken Bad**: [jetpacker06](https://curseforge.com/members/jetpacker06)
 * **Create: Ultimine**: [chAoS_UnItY_](https://curseforge.com/members/chaos_unity_)
+* **Create: Encased**: [iglee42](https://curseforge.com/members/iglee42)
+* **Create: Misc & Things**: [To0pa](https://curseforge.com/members/to0pa)
+* **Create: Drill Drain**: [az_tech](https://curseforge.com/members/az_tech)
 
 ### Mods
 
@@ -237,6 +277,9 @@ Enchant Create blocks. Use Silk Touch with mechanical drills, and more.
 * [Create: Broken Bad](https://curseforge.com/minecraft/mc-mods/create-broken-bad) - Chemical processing
 * [Create: Ultimine](https://curseforge.com/minecraft/mc-mods/create-ultimine) - Area mining
 * [Create: Enchantable Machinery](https://curseforge.com/minecraft/mc-mods/create-enchantable-machinery) - Block enchanting
+* [Create: Encased](https://curseforge.com/minecraft/mc-mods/create-encased) - Allows you to use all casings on shafts, cogwheels, pipes, and more. Essentially decorating your automation!
+* [Create: Misc & Things](https://curseforge.com/minecraft/mc-mods/create-misc-and-things) - Adds new glue making methods, a spout gun, cards with inscribers and readers, speakers, and more!
+* [Create: Drill Drain](https://curseforge.com/minecraft/mc-mods/create-drill-drain) - Adds an attachment to the drill that drains what you're drilling. Useful for flooded quarries!
 
 </div>
 

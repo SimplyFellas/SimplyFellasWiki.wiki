@@ -161,6 +161,27 @@ A comprehensive shipbuilding system that allows you to construct and customize v
 
 A comprehensive automation mod that uses compressed air as its primary power source. The mod features pressure generation systems, advanced crafting through pressure chambers, liquid fuel processing, sophisticated logistics networks, and programmable drones for complex automation tasks. PneumaticCraft offers an alternative automation path to Create, with its own unique mechanics and progression system that rewards creative problem-solving.
 
+### Stellaris
+
+Introduces expansive and immersive space exploration. You can discover new moons, planets, galaxies, and more. Adds rockets with launching, advanced technology and machinery, and tons more! Embark on an interplanetary journey with rocket construction, space travel, and exploration of celestial bodies beyond the Overworld.
+
+**Features:**
+- Space exploration and discovery
+- Rocket construction and launching
+- Multiple planets and moons
+- Advanced space technology
+- Interplanetary travel systems
+
+### Productive Metalworks
+
+Adds a foundry multiblock for smelting and casting items. Comes with a resourcepack designed for the modpack that reskins the blocks/items to be like Tinkers' Construct. Provides an alternative metalworking system with multiblock structures for efficient smelting and casting operations.
+
+**Features:**
+- Foundry multiblock structures
+- Smelting and casting systems
+- Tinkers' Construct-style aesthetics
+- Enhanced metalworking capabilities
+
 ---
 
 ## Magic & Alchemy
@@ -244,6 +265,8 @@ Allows you to create chain ropes by right-clicking chains between two blocks lik
 * **Cable Facades**: [thepigcat76](https://curseforge.com/members/thepigcat76)
 * **Almost Unified**: [AlmostReliable](https://curseforge.com/members/almostreliable)
 * **AU: Immersive Engineering**: [Relentless](https://curseforge.com/members/relentless)
+* **Stellaris**: [ExodusTeam](https://curseforge.com/members/exodusteam)
+* **Productive Metalworks**: [LobsterJonn](https://curseforge.com/members/lobsterjonn)
 
 ### Mods
 
@@ -281,6 +304,8 @@ Allows you to create chain ropes by right-clicking chains between two blocks lik
 * [AU: Immersive Engineering](https://curseforge.com/minecraft/mc-mods/almost-unified-ie) - Almost Unified integration that unifies the resources from Immersive Engineering
 * [Immersive Aircraft](https://curseforge.com/minecraft/mc-mods/immersive-aircraft) - This mod adds various types of aircrafts that you can craft from biplanes to airships to more!
 * [Engineered Compatibility](https://curseforge.com/minecraft/mc-mods/engineered-compatibility) - Compatibility pack that integrates Immersive Engineering into a number of different mods
+* [Stellaris](https://curseforge.com/minecraft/mc-mods/stellaris) - Introduces expansive and immersive space exploration. You can discover new moons, planets, galaxies, and more. Adds rockets with launching, advanced technology and machinery, and tons more!
+* [Productive Metalworks](https://curseforge.com/minecraft/mc-mods/productive-metalworks) - Adds a foundry multiblock for smelting and casting items. Comes with a resourcepack designed for the modpack that reskins the blocks/items to be like Tinkers' Construct.
 
 </div>
 

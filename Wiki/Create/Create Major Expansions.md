@@ -71,6 +71,55 @@ Expands automatable recipes significantly. Allows automation of almost every asp
 
 ---
 
+## Create: Deep Dark
+
+Adds a new echo material, new create items/blocks, more recipes, and tons of other additions! Integrates Deep Dark content with Create automation systems.
+
+**Features:**
+- Echo material integration
+- New Create items and blocks
+- Expanded recipe options
+- Deep Dark-themed automation
+
+---
+
+## Create: Iron Works
+
+Adds more recipes, metal types, and items. Expands Create's metalworking capabilities with additional materials and crafting options.
+
+**Features:**
+- Additional metal types
+- Expanded recipes
+- New items and blocks
+- Enhanced metalworking
+
+---
+
+## Create: Metalwork
+
+Adds new fluids, crushed ores, and new ways to craft ingots with higher yields. Optimizes ore processing and metal production.
+
+**Features:**
+- New processing fluids
+- Crushed ore variants
+- Higher yield ingot crafting
+- Improved ore processing
+
+---
+
+## Create: Ore Excavation
+
+Adds hidden ore veins and fluid reservoirs around the world that can be harvested with drilling machines and fluid extractors. Discover and extract valuable resources from underground deposits.
+
+**Features:**
+- Hidden ore vein generation
+- Fluid reservoir deposits
+- Drilling machine extraction
+- Fluid extractor systems
+- Resource discovery gameplay
+
+---
+
 <div class="credits-section">
 
 ## Credits & Attributions
@@ -82,6 +131,9 @@ Expands automatable recipes significantly. Allows automation of almost every asp
 * **Create: Crafts & Additions**: [MRHminer](https://curseforge.com/members/mrhminer)
 * **Create: New Age**: [nullBlade](https://curseforge.com/members/nullblade)
 * **Create: Ultimate Factory**: [robinfrt](https://curseforge.com/members/robinfrt)
+* **Create: Deep Dark / Create: Iron Works**: [robinfrt](https://curseforge.com/members/robinfrt)
+* **Create: Metalwork**: [average_anime](https://curseforge.com/members/average_anime)
+* **Create: Ore Excavation**: [tom54541](https://curseforge.com/members/tom54541)
 
 ### Mods
 
@@ -90,6 +142,10 @@ Expands automatable recipes significantly. Allows automation of almost every asp
 * [Create: Crafts & Additions](https://curseforge.com/minecraft/mc-mods/createaddition) - Electricity and wires
 * [Create: New Age](https://curseforge.com/minecraft/mc-mods/create-new-age) - Multiblock structures with electricity
 * [Create: Ultimate Factory](https://curseforge.com/minecraft/mc-mods/create-ultimate-factory) - Expanded automation recipes
+* [Create: Deep Dark](https://curseforge.com/minecraft/mc-mods/create-deep-dark) - Adds a new echo material, new create items/blocks, more recipes, and tons of other additions!
+* [Create: Iron Works](https://curseforge.com/minecraft/mc-mods/create-ironworks) - Adds more recipes, metal types, and items.
+* [Create: Metalwork](https://curseforge.com/minecraft/mc-mods/create-metalwork) - Adds new fluids, crushed ores, and new ways to craft ingots with higher yields.
+* [Create: Ore Excavation](https://curseforge.com/minecraft/mc-mods/create-ore-excavation) - Adds hidden ore veins and fluid resovoirs around the world that can be harvested with drilling machines and fluid extractors.
 
 </div>
 

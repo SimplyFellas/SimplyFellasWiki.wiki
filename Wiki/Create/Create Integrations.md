@@ -65,13 +65,25 @@ Pump liquid fuel directly into blaze burners. Streamlined fuel management.
 
 ---
 
+## Create: Filters Anywhere
+
+Allows you to use Create filters on Sophisticated Backpacks/Storage, Modular Routers, Tom's Storage Mod, and more! Extends Create's powerful filtering system to other mods.
+
+**Features:**
+- Filter integration with Sophisticated Storage
+- Modular Router filter support
+- Tom's Storage filter compatibility
+- Universal filter system
+
+---
+
 <div class="credits-section">
 
 ## Credits & Attributions
 
 ### Authors
 
-* **Create: Contraption Terminals**: [tom54541](https://curseforge.com/members/tom54541)
+* **Create: Contraption Terminals / Create: Filters Anywhere**: [tom54541](https://curseforge.com/members/tom54541)
 * **CC:C Bridge**: [Sammy_echt](https://curseforge.com/members/sammy_echt)
 * **Create: CC Better Recipes**: [the-can-of-soup](https://modrinth.com/user/the-can-of-soup)
 * **Create: CC Total Logistics**: [xeli](https://modrinth.com/user/xeli)
@@ -84,6 +96,7 @@ Pump liquid fuel directly into blaze burners. Streamlined fuel management.
 * [Create: CC Better Recipes](https://modrinth.com/mod/create-ccbr) - Recipe balancing
 * [Create: CC Total Logistics](https://modrinth.com/mod/create-cc-total-logistics) - Logistics management
 * [Create: Liquid Fuel](https://curseforge.com/minecraft/mc-mods/create-liquid-fuel) - Fuel pumping
+* [Create: Filters Anywhere](https://curseforge.com/minecraft/mc-mods/create-filters-anywhere) - Allows you to use Create filters on Sophisticated Backpacks/Storage, Modular Routers, Tom's Storage Mod, and more!
 
 </div>
 
